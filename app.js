@@ -3513,7 +3513,10 @@ function drawOverlays() {
     }),
     asynchronous: false,
   }));
-  if (CAMPUS_CONTENT.buildingEdges) {
+  // The black rim is drawn on every campus: the tileset outlines its own buildings, so a
+  // shape we draw (Morrill Hall, SDRP) without one reads as a flat, edgeless slab. Only
+  // the wall shading above stays off where buildingEdges is off.
+  {
     overlayEdgePrimitive = scene.primitives.add(new Cesium.Primitive({
       geometryInstances: [...overlays].map(([name, shape]) => overlayEdgeInstance(name, shape)),
       appearance: new Cesium.PerInstanceColorAppearance({
