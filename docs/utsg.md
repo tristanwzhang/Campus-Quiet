@@ -516,3 +516,15 @@ backdrop and the header, chips, picks sheet and legend shift right by 340px. Clo
 backdrop) sets `cq:browse-dismissed` and it stays shut on later visits. Phones, tablets and narrow windows
 are unchanged. Events: `browse_auto_opened` and `browse_auto_dismissed` {campus}; compare dismissals against
 opens to see whether it helps or annoys. Revert by removing the `maybeDockBrowse()` call in loadRoomSchedule.
+
+## Choppy on phones (2026-11-30) -- measure first
+Complaints: the map is choppy, mostly on phones at U of T. Nothing in the pane can reproduce a phone's graphics chip,
+and a laptop-speed profile found no app-side hotspot: the restyle ran 6 times and the drawn shapes were rebuilt twice
+(5 ms total) per load, label placement costs ~0.5 ms a pass, long tasks ~0. The start view has ~16 building tiles and
+~319k triangles; raising the tileset's screen-space error to 32 (or turning dynamic SSE on) left that unchanged and 40
+trimmed it ~14%, so detail is not the lever. Shipped: (1) `placeLabels` skips a pass when the camera, screen size and
+label count are unchanged, for at most 400 ms; (2) real-user measurements, events `frames_startup` (10 s after the
+buildings start loading) and `frames_interaction` (first 3 s of the first drag or pinch), each with frames, p50/p95/worst
+frame gap in ms, slow_pct (frames over 33 ms), device, dpr, cores and memory_gb. Read them in PostHog by school and
+device before changing anything else; the candidates, if the numbers say so, are FXAA off on phones (MSAA stays),
+RENDER_PIXEL_RATIO 1.0 on phones, and the old/new look toggle (design) for U of T.

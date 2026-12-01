@@ -3307,6 +3307,7 @@ async function loadBuildings() {
   try {
     buildingsTileset = scene.primitives.add(await Cesium.createOsmBuildingsAsync(BUILDING_TILESET_OPTIONS));
     performance.mark('buildings-tileset-ready');
+    sampleFrames('frames_startup', 10000);
     buildingsTileset.tileLoad.addEventListener(claimTileBuildings);
     // Waiting for every tile in view before admitting the map is here costs
     // about a second of staring at a loading chip over a map that is already
@@ -3695,9 +3696,21 @@ function addLabel(name, lon, lat, aboveGroundM, absoluteM, quiet = false) {
 // Position every label for the current view, hiding ones that are far away,
 // off screen, or would overlap a nearer label.
 const scratchWindow = new Cesium.Cartesian2();
+// Building tiles keep arriving for seconds after load and each one asks for a redraw, with the camera
+// standing still. Every redraw used to re-sort and re-project every label, which on a phone is work for
+// no change. A pass is skipped when the camera, screen size and label count are exactly as last time,
+// but never for more than LABEL_RECHECK_MS, so a change that arrives with the data still lands.
+const LABEL_RECHECK_MS = 400;
+let lastLabelPass = null;
 function placeLabels() {
-  const camera = viewer.camera.positionWC;
+  const cam = viewer.camera;
+  const camera = cam.positionWC;
   const width = scene.canvas.clientWidth, height = scene.canvas.clientHeight;
+  const now = performance.now();
+  const d = cam.directionWC, u = cam.upWC;
+  const sig = [camera.x, camera.y, camera.z, d.x, d.y, d.z, u.x, u.y, u.z, width, height, labels.length].join();
+  if (lastLabelPass && lastLabelPass.sig === sig && now - lastLabelPass.at < LABEL_RECHECK_MS) return;
+  lastLabelPass = { sig, at: now };
   // Nearest labels win, with two adjustments: study spots (libraries, the
   // Union, dining, gyms, BIF…) count as nearer so they survive crowding, and a
   // label already on screen gets a 15% head start so labels don't flicker.
@@ -3743,6 +3756,38 @@ function placeLabels() {
 }
 
 scene.postRender.addEventListener(placeLabels);
+
+// ─── How smooth is it on real phones ──────────────────────────────────────────
+// People report the map choppy, mostly on phones at U of T, and nothing here can reproduce a phone's
+// graphics chip. So the page measures itself: the gaps between animation frames for the 10 seconds after
+// the buildings start loading, and for the first 3 seconds of the first drag or pinch. Only summary
+// numbers leave the device (no positions, no content). A background tab discards the sample.
+function sampleFrames(eventName, ms) {
+  const gaps = [];
+  let last = null, spoiled = false;
+  const end = performance.now() + ms;
+  const onHide = () => { spoiled = true; };
+  document.addEventListener('visibilitychange', onHide);
+  const report = () => {
+    document.removeEventListener('visibilitychange', onHide);
+    if (spoiled || gaps.length < 5) return;   // a device that managed fewer is worth hearing from, but 5 is the least that says anything
+    const sorted = [...gaps].sort((a, b) => a - b);
+    const at = q => Math.round(sorted[Math.min(sorted.length - 1, Math.floor(q * sorted.length))]);
+    track(eventName, {
+      frames: gaps.length, p50_ms: at(0.5), p95_ms: at(0.95), worst_ms: at(1),
+      slow_pct: Math.round(100 * gaps.filter(g => g > 33).length / gaps.length),
+      device: deviceKind(), dpr: window.devicePixelRatio || 1,
+      cores: navigator.hardwareConcurrency ?? null, memory_gb: navigator.deviceMemory ?? null,
+    });
+  };
+  const tick = t => {
+    if (last !== null) gaps.push(t - last);
+    last = t;
+    if (t < end && !document.hidden) requestAnimationFrame(tick); else report();
+  };
+  requestAnimationFrame(tick);
+}
+scene.canvas.addEventListener('pointerdown', () => sampleFrames('frames_interaction', 3000), { once: true });
 
 // ─── Buildings OpenStreetMap never named ──────────────────────────────────────
 // The 3D buildings are OSM data matched by name, and on this campus that misses
