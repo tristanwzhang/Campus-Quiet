@@ -62,6 +62,19 @@ HOURS_FILE = ROOT / "data" / "osu" / "building_hours.json"
 CACHE_DIR = ROOT / "data" / "osu" / ".cache"
 ROOMS_FILE = ROOT / "data" / "osu" / "rooms.json"
 
+# Places a class is timetabled in that nobody can go and study in. The estimate
+# here is "how full is it against what it seats", which is meaningless for a
+# venue: Ohio Stadium (code ST) seats 1800 and carries six timetabled seats at
+# its peak, so it reported as open and essentially empty all week -- an
+# invitation to walk to the stadium and sit down.
+#
+# Dropped at the source rather than hidden in app.js, so it leaves the map, the
+# browse list and the no-JavaScript list that crawlers read, all at once.
+# Keyed by the scheduling code, which is stable; names are not.
+NOT_A_STUDY_SPACE = {
+    "ST": "Ohio Stadium",
+}
+
 API = "https://content.osu.edu/v2/classes/search"
 TERM = "1268"          # Autumn 2026
 TERM_LABEL = "2026/autumn"
@@ -287,7 +300,11 @@ def main():
             seats[code][day][h] += weight * cap
 
     buildings = {}
+    skipped_venues = []
     for code, days in counts.items():
+        if code in NOT_A_STUDY_SPACE:
+            skipped_venues.append(NOT_A_STUDY_SPACE[code])
+            continue
         name = name_by_code.get(code) or code_names.get(code, code)
         used = {d: [round(v, 2) for v in vals] for d, vals in days.items() if any(vals)}
         if not used:
@@ -357,6 +374,8 @@ def main():
     print(f"rooms written:     {len(rooms)} in {len(by_building)} buildings "
           f"-> {ROOMS_FILE.relative_to(ROOT)}")
 
+    if skipped_venues:
+        print(f"not a study space, left out: {', '.join(sorted(skipped_venues))}")
     joined = sum(1 for e in buildings.values() if e["hasHours"])
     print(f"\nsections kept:     {len(seen_sections)}")
     print(f"meetings used:     {stats['meetings_used']}  "
