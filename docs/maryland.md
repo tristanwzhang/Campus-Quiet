@@ -1132,3 +1132,28 @@ plausible against its summer pattern (weekdays from 6am) and is unverified.
 
 20 searches used. The key was passed inline for the single command and was not
 written anywhere; it should be rotated, since it was pasted into the conversation.
+
+## Only list rooms a student can use (2026-12-01)
+
+A user pointed out that the free-room list included "rooms you cannot possibly be allowed to use". True:
+Testudo lists every room a class meets in (721), but only about half are **General Purpose Classrooms**
+(GPCs), the centrally scheduled rooms the Registrar says are unlocked during standard operating hours. The
+rest are departmental labs, studios, offices and residence-hall seminar rooms.
+
+- **Source:** UMD's 25Live public location search (`25live.collegenet.com/25live/data/umd/run/list/listdata.json`,
+  no login, filtered by `name=<building code>`). Each room has an official category and a **maximum
+  capacity**. `scripts/build_umd_gpc.py` fetches it into `data/umd/gpc_rooms.json` (334 rooms) and filters
+  `rooms.json` to the 326 that have classes; `build_umd_class_estimates.py` re-applies the filter offline after
+  every sweep. It refuses to write if fewer than 250 rooms come back.
+- **Rule:** keep a room 25Live calls a General Purpose or Computer Classroom (plus one Martin Hall room named
+  "GP Classrm"). A room 25Live does not list is dropped: unknown beats wrong.
+- **Seats:** now printed, from 25Live's room capacity (not Testudo's section cap, which was the reason none were
+  shown before).
+- **Hours:** the Provost's page gives GPC hours as Mon-Fri 7am-10pm, closed weekends and university holidays
+  (`provost.umd.edu/resources/classroom-search`). `CAMPUS_CONTENT.umd.classroomHours` makes every room read
+  "Locked" outside that, and when the building itself is closed (holidays flow through the building's hours).
+  Between 9 and 10pm our UMPD-based building rule says closed while the Provost says open; we err closed.
+- **Buildings left with no rooms** (A. V. Williams, McKeldin, Eppley, residence halls...) say "No general-purpose
+  classrooms in this building." instead of "nothing scheduled".
+- Not checked: whether a GPC is actually unlocked (the Registrar says it is during standard hours, and that an
+  approved event can still be booked in one).

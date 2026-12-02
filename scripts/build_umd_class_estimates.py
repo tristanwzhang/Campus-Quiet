@@ -458,11 +458,11 @@ def main():
     # the door is unlocked, so whatever reads this file has to say "no class
     # scheduled", not "free".
     #
-    # No `capacity` is written, unlike Columbus. Ohio State publishes the ROOM's
-    # capacity; Testudo publishes the SECTION's seat cap, and the largest
-    # section timetabled in a room is only a floor on how many seats it has.
-    # Printing "seats 35" for a room that holds 60 would be a confident wrong
-    # answer, and app.js already drops the clause when the number is absent.
+    # No `capacity` is written HERE: Testudo publishes the SECTION's seat cap, and
+    # the largest section timetabled in a room is only a floor on how many seats
+    # it has. Printing "seats 35" for a room that holds 60 would be a confident
+    # wrong answer. build_umd_gpc.py adds the room's own official capacity from
+    # 25Live afterwards, and app.js drops the clause when the number is absent.
     room_rows = {}
     for (code, room, day, start, end), (_weight, _seats) in slots.items():
         if code not in names:
@@ -498,6 +498,17 @@ def main():
                 "published by Testudo, so none are given.",
         "buildings": by_building,
     }, indent=1) + "\n")
+
+    # Keep only the classrooms a student can walk into (the university's
+    # general-purpose classrooms) and give them their official capacity. Uses the
+    # committed roster, so it needs no network and is safe offline.
+    from build_umd_gpc import GPC_FILE, apply_to_rooms_file
+    if GPC_FILE.exists():
+        kept, dropped = apply_to_rooms_file()
+        print(f"rooms filtered to general-purpose classrooms: kept {kept}, left out {dropped}")
+    else:
+        print("!! data/umd/gpc_rooms.json missing -- run scripts/build_umd_gpc.py; "
+              "rooms.json still lists labs and offices", file=sys.stderr)
 
     # The code table, so build_umd_buildings.py joins to the state GIS on the
     # university's own building numbers without asking Testudo all over again.

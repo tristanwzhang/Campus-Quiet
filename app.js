@@ -2053,6 +2053,12 @@ const CAMPUS_CONTENT = {
           // this is the only check there will be. Off for the launched campuses until
           // their owner decides to turn it on.
           hoursReports: true,
+          // The Provost's page on general-purpose classrooms (provost.umd.edu/resources/
+          // classroom-search, read 2026-12-01): "Monday-Friday 7AM-10PM. Saturday, Sunday,
+          // University Holidays: Closed". The room list is only those rooms (see
+          // scripts/build_umd_gpc.py), so outside these hours none of them is open to anyone.
+          classroomHours: { from: 7, to: 22, weekdays: ['monday', 'tuesday', 'wednesday', 'thursday', 'friday'],
+                            label: '7am–10pm, Monday to Friday' },
           // data/<campus>/ground.json: terrain sampled on an 80 m grid. One ground
           // height was fine for Illinois (about 3 m of relief) and wrong for College
           // Park, where the 60 buildings span -12.8 m to +20.7 m: the buildings the
@@ -2210,10 +2216,29 @@ function roomFreeFor(room, day, time) {
   return next === undefined ? Infinity : next - time;
 }
 
+/**
+ * Why a classroom in this building cannot be walked into at this moment, or null
+ * when it can (or when we have no rule to say it cannot). A room with no class in
+ * it at 3am is not free, it is locked, and listing it as free is listing a room
+ * nobody is allowed to use.
+ */
+function classroomsLockedWhy(building, when) {
+  const h = CAMPUS_CONTENT.classroomHours;
+  if (!h) return null;
+  const { date, day, time } = when ?? campusNow();
+  if (!h.weekdays.includes(day) || time < h.from || time >= h.to) {
+    return `General-purpose classrooms are open ${h.label}.`;
+  }
+  // Holidays and closures come through the building's own hours.
+  if (hoursStatus(building, date, time).state === 'closed') return 'This building is closed right now.';
+  return null;
+}
+
 /** { free, total } rooms with no class scheduled in them right now. */
 function roomsFreeIn(building, when) {
   const entry = roomSchedule?.[building];
-  if (!entry) return null;
+  if (!entry || !entry.rooms || !Object.keys(entry.rooms).length) return null;
+  if (classroomsLockedWhy(building, when)) return null;
   const { day, time } = when ?? campusNow();
   const rooms = Object.values(entry.rooms ?? {});
   const free = rooms.filter(r => roomFreeFor(r, day, time) !== null).length;
@@ -2575,21 +2600,29 @@ function renderBrowseRooms(body, title, sub, back, seatWheels = true) {
   const rooms = Object.entries(entry?.rooms ?? {})
     .map(([fid, r]) => ({ fid, cap: r.capacity, free: roomFreeFor(r, day, time) }))
     .sort((a, b) => (b.free ?? -1) - (a.free ?? -1));
-  const freeCount = rooms.filter(r => r.free !== null).length;
-  sub.textContent = rooms.length
-    ? `${freeCount} of ${rooms.length} with no class scheduled`
-    : 'No classroom schedule for this building';
+  const locked = classroomsLockedWhy(n, browseWhen());
+  const freeCount = locked ? 0 : rooms.filter(r => r.free !== null).length;
+  sub.textContent = !rooms.length ? (entry?.note || 'No classroom schedule for this building')
+    : locked ? locked
+    : `${freeCount} of ${rooms.length} with no class scheduled`;
 
   let html = rooms.map(r => {
     const id = r.fid.replace(entry.code, '').replace(/^0+/, '') || r.fid;
+    const seats = r.cap ? ` · seats ${r.cap}` : '';
+    // Locked outranks everything: a room with no class in it behind a locked door is not free.
+    const note = locked ? `Not open now${seats}`
+      : r.free === null ? `Class in progress${seats}` : `No class for ${shortFor(r.free)}${seats}`;
+    const shut = locked || r.free === null;
     return `<div class="room-row"><span><span class="room-id">${id}</span>`
-      + `<span class="room-for">${r.free === null ? 'Class in progress'
-          : `No class for ${shortFor(r.free)}`}${r.cap ? ` · seats ${r.cap}` : ''}</span></span>`
-      + `<span class="badge ${r.free === null ? 'badge-closed' : 'badge-open'}">`
-      + `${r.free === null ? 'In use' : 'Free'}</span></div>`;
+      + `<span class="room-for">${note}</span></span>`
+      + `<span class="badge ${shut ? 'badge-closed' : 'badge-open'}">`
+      + `${locked ? 'Locked' : r.free === null ? 'In use' : 'Free'}</span></div>`;
   }).join('');
-  if (!rooms.length) html = '<div class="browse-foot">Nothing scheduled here, so there is no room list to show.</div>';
-  else html += '<div class="browse-foot">From the registrar\'s class schedule. A room with no class '
+  if (!rooms.length) html = `<div class="browse-foot">${entry?.note ?? 'Nothing scheduled here, so there is no room list to show.'}</div>`;
+  else if (CAMPUS_CONTENT.classroomHours) {
+    html += '<div class="browse-foot">General-purpose classrooms only, from the registrar\'s class schedule. '
+          + 'Free means no class is scheduled; an event can still be booked in one.</div>';
+  } else html += '<div class="browse-foot">From the registrar\'s class schedule. A room with no class '
              + 'may still be locked — this says nobody is timetabled in it.</div>';
   body.innerHTML = html;
   body.scrollTop = 0;

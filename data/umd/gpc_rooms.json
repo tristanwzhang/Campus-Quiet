@@ -1,0 +1,1344 @@
+{
+ "built_at": "2026-12-02T00:58:05+00:00",
+ "source": "University of Maryland 25Live public location search",
+ "sourceUrl": "https://25live.collegenet.com/25live/data/umd/run/list/listdata.json",
+ "rule": "category contains General Purpose Classroom or Computer Classroom",
+ "rooms": {
+  "AJC2119": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 1",
+   "capacity": 36
+  },
+  "AJC2121": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 46
+  },
+  "AJC2132": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 46
+  },
+  "AJC2134": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 1",
+   "capacity": 36
+  },
+  "ANS0402": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 36
+  },
+  "ANS0408": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 100
+  },
+  "ANS0412": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 45
+  },
+  "ARC0204": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 300
+  },
+  "ARC1101": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "ARC1103": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "ARC1105": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "ARC1123": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 20
+  },
+  "ARC1125": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 20
+  },
+  "ARC1127": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 20
+  },
+  "ARM0126": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 352
+  },
+  "ARM0131": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 274
+  },
+  "ARM0135": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 272
+  },
+  "ASY1213": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "ASY2203": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 201
+  },
+  "ASY2309": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 110
+  },
+  "ASY3203": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 47
+  },
+  "ASY3207": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 35
+  },
+  "ASY3211": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 46
+  },
+  "ASY3215": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 33
+  },
+  "ASY3217": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 20
+  },
+  "ASY3219": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 28
+  },
+  "ASY3221": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 26
+  },
+  "ATL0201": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 24
+  },
+  "ATL1106": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 25
+  },
+  "ATL1109": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 25
+  },
+  "ATL1113": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 80
+  },
+  "ATL1114": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 40
+  },
+  "ATL1410": {
+   "category": "Computer Classroom, General Purpose Classroom, Region 2",
+   "capacity": 30
+  },
+  "ATL1434": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 34
+  },
+  "ATL2316": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 23
+  },
+  "ATL2324": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 148
+  },
+  "ATL2330": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 20
+  },
+  "ATL2352": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 20
+  },
+  "ATL2400": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 100
+  },
+  "ATL2416": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 27
+  },
+  "ATL2428": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 40
+  },
+  "BPS0283": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 45
+  },
+  "BPS1228": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 20
+  },
+  "BPS1232": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 22
+  },
+  "BPS1234": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 21
+  },
+  "BPS1236": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 35
+  },
+  "BPS1238": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 40
+  },
+  "BPS1243": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 102
+  },
+  "BPS1250": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 154
+  },
+  "BRB1101": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 461
+  },
+  "CCC1100": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 96
+  },
+  "CCC1105": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 25
+  },
+  "CCC1111": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 50
+  },
+  "CCC1115": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 25
+  },
+  "CCC1200": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 40
+  },
+  "CCC1205": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 96
+  },
+  "CHE2108": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 94
+  },
+  "CHE2110": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 114
+  },
+  "CHE2116": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 20
+  },
+  "CHE2118": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 45
+  },
+  "CHE2136": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 38
+  },
+  "CHE2140": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 22
+  },
+  "CHE2145": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 26
+  },
+  "CHM1224": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 45
+  },
+  "CHM1228": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 45
+  },
+  "CHM1402": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 132
+  },
+  "CHM1407": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 350
+  },
+  "CHM2201": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 40
+  },
+  "CSI1115": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 145
+  },
+  "CSI1121": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 50
+  },
+  "CSI1122": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 50
+  },
+  "CSI2107": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "CSI2117": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 88
+  },
+  "CSI2118": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 38
+  },
+  "CSI2120": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 40
+  },
+  "CSI3117": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 88
+  },
+  "CSI3118": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 36
+  },
+  "CSI3120": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 40
+  },
+  "EDU1107": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "EDU1121": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "EDU1315": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 28
+  },
+  "EDU2101": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 22
+  },
+  "EDU2102": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 22
+  },
+  "EDU2119": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "EDU3233": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 25
+  },
+  "EDU3236": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 24
+  },
+  "EDU3315": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 38
+  },
+  "EGR0108": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 55
+  },
+  "EGR0135": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 40
+  },
+  "EGR1102": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 25
+  },
+  "EGR1104": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "EGR1108": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 53
+  },
+  "EGR1110": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 20
+  },
+  "EGR1202": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 194
+  },
+  "EGR2116": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "EGR2154": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 35
+  },
+  "EGR3102": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 25
+  },
+  "EGR3106": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 43
+  },
+  "EGR3111": {
+   "category": "Region 1",
+   "capacity": 18
+  },
+  "EGR3114": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 25
+  },
+  "ESJ0202": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 334
+  },
+  "ESJ0215": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 78
+  },
+  "ESJ0224": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 244
+  },
+  "ESJ1202": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 132
+  },
+  "ESJ1215": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 78
+  },
+  "ESJ1224": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 156
+  },
+  "ESJ1309": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 42
+  },
+  "ESJ2204": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 156
+  },
+  "ESJ2208": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 161
+  },
+  "ESJ2212": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 78
+  },
+  "ESJ2309": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 60
+  },
+  "ESJB0320": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 36
+  },
+  "ESJB0322": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 40
+  },
+  "ESJB0324": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 40
+  },
+  "HBK0103": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 49
+  },
+  "HBK0105": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 37
+  },
+  "HBK0108": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 20
+  },
+  "HBK0109": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 44
+  },
+  "HBK0115": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 42
+  },
+  "HBK0123": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 30
+  },
+  "HBK0125": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 25
+  },
+  "HBK0302H": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 40
+  },
+  "HBK1108": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 32
+  },
+  "HBK1112": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 32
+  },
+  "HJP0226": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 258
+  },
+  "HJP2217": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 36
+  },
+  "HJP2242": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 60
+  },
+  "IRB0318": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 1",
+   "capacity": 100
+  },
+  "IRB0324": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 1",
+   "capacity": 300
+  },
+  "IRB1116": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 1",
+   "capacity": 96
+  },
+  "IRB1207": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 1",
+   "capacity": 54
+  },
+  "IRB2107": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 1",
+   "capacity": 54
+  },
+  "IRB2207": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 1",
+   "capacity": 54
+  },
+  "JMP1109": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 36
+  },
+  "JMP1202": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 38
+  },
+  "JMP2202": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 37
+  },
+  "JMZ0103": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 32
+  },
+  "JMZ0118": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 26
+  },
+  "JMZ0120": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 25
+  },
+  "JMZ0122": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "JMZ0125": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 33
+  },
+  "JMZ0205": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 25
+  },
+  "JMZ0208": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 20
+  },
+  "JMZ0220": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 170
+  },
+  "JMZ1103": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 20
+  },
+  "JMZ1104": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 16
+  },
+  "JMZ1117": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 27
+  },
+  "JMZ1120": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 26
+  },
+  "JMZ1122": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "JMZ1124": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 25
+  },
+  "JMZ1215": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 20
+  },
+  "JMZ1224": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 20
+  },
+  "JMZ1226": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 18
+  },
+  "JMZ2120": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 26
+  },
+  "JMZ2122": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 31
+  },
+  "JMZ2123": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 31
+  },
+  "JMZ2125": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 21
+  },
+  "JMZ2206": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 30
+  },
+  "JMZ2207": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 20
+  },
+  "JMZ3120": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 29
+  },
+  "JMZ3122": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 22
+  },
+  "JMZ3203": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 25
+  },
+  "JMZ3205": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "KEB1110": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 100
+  },
+  "KEB1200": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 40
+  },
+  "KEY0100": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "KEY0102": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "KEY0103": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 35
+  },
+  "KEY0106": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 240
+  },
+  "KEY0116": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "KEY0117": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 20
+  },
+  "KEY0119": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 20
+  },
+  "KEY0120": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 22
+  },
+  "KEY0121": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 22
+  },
+  "KEY0123": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 20
+  },
+  "KEY0124": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 18
+  },
+  "KEY0125": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 26
+  },
+  "KEY0126": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 46
+  },
+  "KNI1103": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 30
+  },
+  "KNI1105": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 30
+  },
+  "KNI1206": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 27
+  },
+  "LEF0135": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 31
+  },
+  "LEF1171": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 24
+  },
+  "LEF1201": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 30
+  },
+  "LEF1220": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 30
+  },
+  "LEF1221": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 20
+  },
+  "LEF1222": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 20
+  },
+  "LEF2166": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 48
+  },
+  "LEF2205": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 240
+  },
+  "MCB1207": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 96
+  },
+  "MMH0100": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 48
+  },
+  "MMH0108": {
+   "category": "General Purpose Classroom, TERP Classroom",
+   "capacity": 24
+  },
+  "MMH1304": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 36
+  },
+  "MMH1400": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 193
+  },
+  "MTH0101": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 34
+  },
+  "MTH0102": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 27
+  },
+  "MTH0103": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 34
+  },
+  "MTH0104": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 27
+  },
+  "MTH0105": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 32
+  },
+  "MTH0106": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 35
+  },
+  "MTH0201": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 35
+  },
+  "MTH0302": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTH0303": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 35
+  },
+  "MTH0304": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 35
+  },
+  "MTH0305": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 33
+  },
+  "MTH0306": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 34
+  },
+  "MTH0307": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 32
+  },
+  "MTH0401": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTH0402": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 31
+  },
+  "MTH0403": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTH0405": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTH0407": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTH0409": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTH0411": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTH1308": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 27
+  },
+  "MTH1311": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 26
+  },
+  "MTH1313": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTHB0421": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 48
+  },
+  "MTHB0423": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTHB0425": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTHB0427": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTHB0429": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "MTHB0431": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 18
+  },
+  "PAC1809": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 26
+  },
+  "PAC1815": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 20
+  },
+  "PHY0405": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 44
+  },
+  "PHY1201": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 65
+  },
+  "PHY1204": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 42
+  },
+  "PHY1219": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 30
+  },
+  "PHY1402": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 49
+  },
+  "PHY1410": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 142
+  },
+  "PHY1412": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 284
+  },
+  "PHY2106": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 48
+  },
+  "PHY2122": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 47
+  },
+  "PHY2124": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 36
+  },
+  "PHY2208": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 40
+  },
+  "PHY2211": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 36
+  },
+  "PHY2213": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 46
+  },
+  "PHY2214": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 48
+  },
+  "PHY4221": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 54
+  },
+  "PHY4222": {
+   "category": "General Purpose Classroom, Region 1",
+   "capacity": 21
+  },
+  "PLS1111": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 30
+  },
+  "PLS1113": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 30
+  },
+  "PLS1115": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 22
+  },
+  "PLS1117": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 30
+  },
+  "PLS1119": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 34
+  },
+  "PLS1129": {
+   "category": "Computer Classroom, General Purpose Classroom, Region 2",
+   "capacity": 30
+  },
+  "PLS1130": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 75
+  },
+  "PLS1140": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 100
+  },
+  "PLS1146": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 22
+  },
+  "PLS1158": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 38
+  },
+  "PLS1164": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 38
+  },
+  "PLS1172": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 19
+  },
+  "PLS1176": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 19
+  },
+  "PLS1180": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 19
+  },
+  "PLS1184": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 19
+  },
+  "SHM2102": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 184
+  },
+  "SKN0104": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 44
+  },
+  "SKN0200": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 280
+  },
+  "SKN1112": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 20
+  },
+  "SKN1115": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "SPH0301": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 16
+  },
+  "SPH0302": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 48
+  },
+  "SPH0303": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 30
+  },
+  "SPH0305": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 30
+  },
+  "SPH0307": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 33
+  },
+  "SPH0308": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 48
+  },
+  "SPH1301": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 48
+  },
+  "SPH1302": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 2",
+   "capacity": 48
+  },
+  "SPH1303": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 70
+  },
+  "SPH1312": {
+   "category": "General Purpose Classroom, Region 2",
+   "capacity": 200
+  },
+  "SQH1101": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 40
+  },
+  "SQH1103": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 40
+  },
+  "SQH1105": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 40
+  },
+  "SQH1107": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 35
+  },
+  "SQH1111": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 26
+  },
+  "SQH1117": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 55
+  },
+  "SQH1119": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 63
+  },
+  "SQH1120": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 83
+  },
+  "SQH1121": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 35
+  },
+  "SQH1123": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 26
+  },
+  "SQH1125": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 16
+  },
+  "SQH2113": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 20
+  },
+  "SQH2120": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 34
+  },
+  "SYM0200": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 99
+  },
+  "SYM0209": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 28
+  },
+  "SYM0215": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 35
+  },
+  "TLF0103": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 25
+  },
+  "TLF0110": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 25
+  },
+  "TLF1101": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 32
+  },
+  "TLF1103": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "TMH0225": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 48
+  },
+  "TMH0301": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 3",
+   "capacity": 152
+  },
+  "TWS0201": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 40
+  },
+  "TWS0205": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 40
+  },
+  "TWS0207": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 40
+  },
+  "TWS0214": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "TWS0221": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 40
+  },
+  "TWS0223": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 40
+  },
+  "TWS0234": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 40
+  },
+  "TWS0236": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 48
+  },
+  "TWS0310": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 107
+  },
+  "TWS0320": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 110
+  },
+  "TWS1100": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 96
+  },
+  "TWS1105": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 30
+  },
+  "TWS1106": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 38
+  },
+  "TWS1107": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 50
+  },
+  "TWS1310": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 78
+  },
+  "TWS1313": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 25
+  },
+  "TWS1320": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 30
+  },
+  "TWS1321": {
+   "category": "General Purpose Classroom, TERP Classroom, Region 4",
+   "capacity": 25
+  },
+  "TYD0101": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "TYD0102": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 32
+  },
+  "TYD0111": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 40
+  },
+  "TYD0117": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 102
+  },
+  "TYD0130": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 502
+  },
+  "TYD1101": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 38
+  },
+  "TYD1102": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 38
+  },
+  "TYD1108": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 26
+  },
+  "TYD1114": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 33
+  },
+  "TYD1118": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 48
+  },
+  "TYD1132": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 40
+  },
+  "TYD2102": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 49
+  },
+  "TYD2106": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 50
+  },
+  "TYD2109": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 48
+  },
+  "TYD2111": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 40
+  },
+  "VMH1203": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 50
+  },
+  "VMH1207": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 50
+  },
+  "VMH2211": {
+   "category": "General Purpose Classroom, Region 4",
+   "capacity": 18
+  },
+  "WDS0104": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 30
+  },
+  "WDS1102": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 25
+  },
+  "WDS1114": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 35
+  },
+  "WDS1127": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 19
+  },
+  "WDS1131": {
+   "category": "General Purpose Classroom, Region 3",
+   "capacity": 20
+  }
+ }
+}
