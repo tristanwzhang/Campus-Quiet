@@ -1157,3 +1157,31 @@ rest are departmental labs, studios, offices and residence-hall seminar rooms.
   classrooms in this building." instead of "nothing scheduled".
 - Not checked: whether a GPC is actually unlocked (the Registrar says it is during standard hours, and that an
   approved event can still be booked in one).
+
+## Room bookings and final exams (2026-12-02)
+
+A UMD commenter asked why we don't read the room-booking site. We did for library study rooms (LibCal) but
+not for classrooms. 25Live (the university's classroom scheduling system) answers publicly, no login:
+
+    https://25live.collegenet.com/25live/data/umd/run/availability/availabilitydata.json?start_dt=<date>T00:00:00
+        &comptype=availability&compsubject=location&page_size=500&include=closed+blackouts+pending+related+empty
+
+One call returns every room for the day (~1,500 bookings on a class day). It sends no CORS headers, so
+`api/classrooms.mjs` proxies it (5 minute cache, dates limited to yesterday..+6 weeks, `available:false` when
+a day has under 50 bookings so an unloaded day never reads as "all free").
+
+- **event_type_id:** 22/24/25 class sections, 23 and 75 exams, 39 room out of service, `(Private)` has no type
+  (details hidden), `Closed` 22:00-23:00 is the room's overnight closing (ignored), anything else is a
+  reservation (review sessions, supplemental instruction, office hours, student orgs, presentations).
+  Event titles are NOT passed to the page, only the kind.
+- **Finals:** 551 exam bookings in 179 rooms on Mon 14 Dec. After the last class day (11 Dec) the weekly class
+  pattern no longer applies, so bookings are the ONLY source; with no booking data the rooms read "Unknown",
+  never free. The date wheels now run to the last exam day (`termEnd`).
+- **Class days:** a room is busy if EITHER the weekly Testudo pattern OR 25Live says so. They disagree: on
+  Thu 3 Dec Testudo had classes in 25Live's rooms that 25Live did not (e.g. SQH 1101 at 2pm, from AAST 200 and
+  AAAS 100), never on any Thursday we sampled, while 25Live almost never has one Testudo lacks. We could not tell
+  which is right (the Testudo sweep is from Oct 19; sections may have moved), so the union errs toward "in use".
+  Worth a re-sweep of Testudo to see how many rooms moved.
+- **Flag:** `CAMPUS_CONTENT.umd.classroomBookings`. Other campuses are unchanged.
+- Not done: using the booking system's own overnight "Closed" entries instead of the Provost's 7am-10pm rule
+  (they agree), and the map's busyness colours still use the weekly pattern in finals week.

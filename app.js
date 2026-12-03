@@ -2059,6 +2059,10 @@ const CAMPUS_CONTENT = {
           // scripts/build_umd_gpc.py), so outside these hours none of them is open to anyone.
           classroomHours: { from: 7, to: 22, weekdays: ['monday', 'tuesday', 'wednesday', 'thursday', 'friday'],
                             label: '7am–10pm, Monday to Friday' },
+          // Room bookings for the day (reservations, review sessions, final exams, rooms out of
+          // service) from the university's room-booking system, via api/classrooms.mjs. Merged
+          // with the weekly class pattern on class days; the only source on finals and break days.
+          classroomBookings: true,
           // data/<campus>/ground.json: terrain sampled on an 80 m grid. One ground
           // height was fine for Illinois (about 3 m of relief) and wrong for College
           // Park, where the 60 buildings span -12.8 m to +20.7 m: the buildings the
@@ -2162,6 +2166,7 @@ async function loadRoomSchedule() {
     if (r.ok) {
       roomSchedule = (await r.json()).buildings ?? null;
       if (roomSchedule) showEntry();
+      if (roomSchedule) ensureClassroomBookings(campusNow().date);
     }
   } catch (e) { /* no room data for this campus */ }
   maybeDockBrowse();   // after the 404 too: U of T has no rooms.json but shows the entry above
@@ -2209,12 +2214,66 @@ const roomsMode = () => !!CAMPUS_CONTENT.roomsList && !roomSchedule;
  * How long until a class takes this room, in hours, or null if one is in it now.
  * Infinity means nothing else is scheduled in it today.
  */
-function roomFreeFor(room, day, time) {
-  const spans = room?.busy?.[day] ?? [];
-  for (const [a, b] of spans) if (time >= a && time < b) return null;
-  const next = spans.map(([a]) => a).filter(a => a > time).sort((x, y) => x - y)[0];
-  return next === undefined ? Infinity : next - time;
+// ─── Classroom bookings (Maryland) ───────────────────────────────────────────
+// date -> { at, rooms } where rooms is { room id: [[start, end, kind], ...] }, or rooms:null when
+// the booking system has nothing usable for that day, or { failed:true } when the call failed.
+const classroomBookings = new Map();
+const bookingsInFlight = new Set();
+const BOOKING_REFRESH_MS = 5 * 60 * 1000;
+
+function ensureClassroomBookings(date) {
+  if (!CAMPUS_CONTENT.classroomBookings || !date) return;
+  const have = classroomBookings.get(date);
+  if (have && Date.now() - have.at < BOOKING_REFRESH_MS) return;
+  if (bookingsInFlight.has(date)) return;
+  bookingsInFlight.add(date);
+  fetch(`/api/classrooms?campus=${CAMPUS.id}&date=${date}`)
+    .then(r => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then(b => classroomBookings.set(date, { at: Date.now(), rooms: b.available ? b.rooms : null }))
+    // A failed refresh keeps what we had: an older answer beats none.
+    .catch(() => classroomBookings.set(date, { at: Date.now(), rooms: have?.rooms ?? null, failed: !have?.rooms }))
+    .finally(() => {
+      bookingsInFlight.delete(date);
+      if (browseIsOpen()) renderBrowse({ seatWheels: false });
+    });
 }
+
+/**
+ * Every span a room is taken on a date, as [start, end, kind]: the weekly class pattern (only on
+ * days classes meet; finals and breaks have none) plus the day's bookings. null means we cannot
+ * tell: a finals or break day with no booking data, where the weekly pattern does not apply and
+ * "no spans" would read as "free all day".
+ */
+function roomSpansOn(fid, room, day, date) {
+  const book = classroomBookings.get(date);
+  const classDay = calendarPeriod(date).classesMeet;
+  if (!classDay && !book?.rooms) return null;
+  const weekly = classDay ? (room?.busy?.[day] ?? []).map(([a, b]) => [a, b, 'class']) : [];
+  return [...weekly, ...(book?.rooms?.[fid] ?? [])];
+}
+
+/**
+ * How long until something takes this room, in hours, or null if something has it now.
+ * Infinity means nothing else is scheduled today. `kind` says what has it, and `free` is
+ * undefined when we cannot tell (see roomSpansOn).
+ */
+function roomNow(room, day, time, ctx) {
+  const spans = ctx ? roomSpansOn(ctx.fid, room, day, ctx.date)
+                    : (room?.busy?.[day] ?? []).map(([a, b]) => [a, b, 'class']);
+  if (!spans) return { free: undefined, kind: null };
+  const now = spans.find(([a, b]) => time >= a && time < b);
+  if (now) return { free: null, kind: now[2] };
+  const next = spans.map(([a]) => a).filter(a => a > time).sort((x, y) => x - y)[0];
+  return { free: next === undefined ? Infinity : next - time, kind: null };
+}
+
+function roomFreeFor(room, day, time, ctx) {
+  return roomNow(room, day, time, ctx).free;
+}
+
+const BUSY_TEXT = { class: 'Class in progress', exam: 'Exam in progress', event: 'Reserved',
+                    private: 'Reserved', offline: 'Out of service' };
+const BUSY_BADGE = { class: 'In use', exam: 'In use', event: 'Booked', private: 'Booked', offline: 'Offline' };
 
 /**
  * Why a classroom in this building cannot be walked into at this moment, or null
@@ -2239,10 +2298,12 @@ function roomsFreeIn(building, when) {
   const entry = roomSchedule?.[building];
   if (!entry || !entry.rooms || !Object.keys(entry.rooms).length) return null;
   if (classroomsLockedWhy(building, when)) return null;
-  const { day, time } = when ?? campusNow();
-  const rooms = Object.values(entry.rooms ?? {});
-  const free = rooms.filter(r => roomFreeFor(r, day, time) !== null).length;
-  return { free, total: rooms.length };
+  const { date, day, time } = when ?? campusNow();
+  const rooms = Object.entries(entry.rooms ?? {});
+  const states = rooms.map(([fid, r]) => roomFreeFor(r, day, time, CAMPUS_CONTENT.classroomBookings ? { fid, date } : null));
+  // Every room unknown (finals day, booking data not here) is no count, not "0 free".
+  if (states.every(f => f === undefined)) return null;
+  return { free: states.filter(f => f !== null && f !== undefined).length, total: rooms.length };
 }
 
 function shortFor(hours) {
@@ -2269,7 +2330,8 @@ function browseWhen() {
  */
 function browseDateRange() {
   const today = campusNow().date;
-  const last = ACADEMIC_CALENDAR.classesEnd;
+  // Bookings include final exams, so on a campus that has them the range runs to the last exam day.
+  const last = CAMPUS_CONTENT.classroomBookings ? ACADEMIC_CALENDAR.termEnd : ACADEMIC_CALENDAR.classesEnd;
   return { min: today, max: last > today ? last : today };
 }
 
@@ -2383,6 +2445,12 @@ function browseNote(date) {
     // The calendar's own label usually already ends "— no classes", so this
     // adds the consequence rather than a second dash and a repeat.
     const label = (period.label || 'No classes this day').replace(/\s*—\s*no classes$/i, '');
+    if (CAMPUS_CONTENT.classroomBookings) {
+      const book = classroomBookings.get(date);
+      if (book?.rooms) return `${label}: classes don't meet. Rooms show final exams and other bookings from the university's room-booking system.`;
+      if (book) return `${label}: the room-booking system has nothing for this day yet, so there are no room counts.`;
+      return `${label}: checking the university's room-booking system\u2026`;
+    }
     return `${label}: nothing is timetabled, so there are no room counts.`;
   }
   const dated = Object.values(data.hours?.buildings ?? {}).filter(v => v.dates);
@@ -2423,6 +2491,7 @@ function renderBrowse({ seatWheels = true } = {}) {
   const sub = document.getElementById('browse-sub');
   const back = document.getElementById('browse-back');
   if (!body) return;
+  ensureClassroomBookings(browseWhen().date);
 
   const search = document.getElementById('browse-search');
   if (search) search.hidden = !!browseBuilding;
@@ -2592,34 +2661,44 @@ function renderStudyRoomList(body, title, sub, back) {
 function renderBrowseRooms(body, title, sub, back, seatWheels = true) {
   const n = browseBuilding;
   applyBrowseWhen(seatWheels);
-  const { day, time } = browseWhen();
+  const { date, day, time } = browseWhen();
   const entry = roomSchedule?.[n];
   back.hidden = false;
   title.textContent = pickLabel(n);
 
+  const live = !!CAMPUS_CONTENT.classroomBookings;
   const rooms = Object.entries(entry?.rooms ?? {})
-    .map(([fid, r]) => ({ fid, cap: r.capacity, free: roomFreeFor(r, day, time) }))
+    .map(([fid, r]) => ({ fid, cap: r.capacity, ...roomNow(r, day, time, live ? { fid, date } : null) }))
     .sort((a, b) => (b.free ?? -1) - (a.free ?? -1));
   const locked = classroomsLockedWhy(n, browseWhen());
-  const freeCount = locked ? 0 : rooms.filter(r => r.free !== null).length;
+  const unknown = rooms.length > 0 && rooms.every(r => r.free === undefined);
+  const freeCount = locked ? 0 : rooms.filter(r => r.free !== null && r.free !== undefined).length;
   sub.textContent = !rooms.length ? (entry?.note || 'No classroom schedule for this building')
     : locked ? locked
-    : `${freeCount} of ${rooms.length} with no class scheduled`;
+    : unknown ? 'No booking data for this day yet'
+    : `${freeCount} of ${rooms.length} with ${live ? 'nothing booked' : 'no class scheduled'}`;
 
   let html = rooms.map(r => {
     const id = r.fid.replace(entry.code, '').replace(/^0+/, '') || r.fid;
     const seats = r.cap ? ` · seats ${r.cap}` : '';
-    // Locked outranks everything: a room with no class in it behind a locked door is not free.
+    // Locked outranks everything: a room with nothing in it behind a locked door is not free.
     const note = locked ? `Not open now${seats}`
-      : r.free === null ? `Class in progress${seats}` : `No class for ${shortFor(r.free)}${seats}`;
-    const shut = locked || r.free === null;
+      : r.free === undefined ? `No booking data${seats}`
+      : r.free === null ? `${BUSY_TEXT[r.kind] ?? 'In use'}${seats}`
+      : `${live ? 'Nothing booked for' : 'No class for'} ${shortFor(r.free)}${seats}`;
+    const shut = locked || r.free === null || r.free === undefined;
+    const badge = locked ? 'Locked' : r.free === undefined ? 'Unknown'
+      : r.free === null ? (BUSY_BADGE[r.kind] ?? 'In use') : 'Free';
     return `<div class="room-row"><span><span class="room-id">${id}</span>`
       + `<span class="room-for">${note}</span></span>`
-      + `<span class="badge ${shut ? 'badge-closed' : 'badge-open'}">`
-      + `${locked ? 'Locked' : r.free === null ? 'In use' : 'Free'}</span></div>`;
+      + `<span class="badge ${shut ? 'badge-closed' : 'badge-open'}">${badge}</span></div>`;
   }).join('');
   if (!rooms.length) html = `<div class="browse-foot">${entry?.note ?? 'Nothing scheduled here, so there is no room list to show.'}</div>`;
-  else if (CAMPUS_CONTENT.classroomHours) {
+  else if (live) {
+    html += '<div class="browse-foot">General-purpose classrooms only. Classes come from the registrar\'s schedule; '
+          + 'reservations, exams and rooms out of service come from the university\'s room-booking system, '
+          + 'refreshed every few minutes. Free means nothing is booked; it can still change.</div>';
+  } else if (CAMPUS_CONTENT.classroomHours) {
     html += '<div class="browse-foot">General-purpose classrooms only, from the registrar\'s class schedule. '
           + 'Free means no class is scheduled; an event can still be booked in one.</div>';
   } else html += '<div class="browse-foot">From the registrar\'s class schedule. A room with no class '
