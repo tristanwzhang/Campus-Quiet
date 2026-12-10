@@ -38,7 +38,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT_FILE = ROOT / "data" / "building_hours.json"
 
-SHEET_URL = "https://financeadmin.illinois.edu/wp-content/uploads/2026/10/Fall-2026-Schedule-Updated-10.14.26.xlsx"
+# The facilities office re-uploads a sheet under a NEW file name whenever it edits one. On 2026-12-10 it
+# moved all of them (and added the final-exam sheet), every link below 404'd, and because this was the
+# first step of the weekly job, Ohio State, Maryland and U of T stopped refreshing too -- from 2026-11-22
+# to the day it was noticed. The links are therefore read off the page that lists them (discover_sheets),
+# and the constants are only the fallback when that page cannot be read.
+DES_PAGE = "https://financeadmin.illinois.edu/facility-scheduling-and-resources/daily-event-summaries/"
+SHEET_URL = "https://financeadmin.illinois.edu/wp-content/uploads/2026/11/Fall-2026-Building-Schedule.xlsx"
 SHEET_VALID = ("2026-08-17", "2026-12-10")
 # Stated at the top of the spreadsheet. The script checks the text is still there.
 SHEET_CLOSED_DATES = ["2026-09-07", "2026-11-26", "2026-11-27"]
@@ -52,12 +58,17 @@ AUG_17_23 = ("2026-08-17", "2026-08-23")
 # the fall sheet; their exceptions are written into the building name instead ("Astronomy Building:
 # Locked Dec 19 - Jan 3", "Huff Hall (All Doors) (Spring Break)"). Each header line used below is
 # checked, like the fall one, so a reworded sheet warns rather than being read the old way.
-WINTER_URL = "https://financeadmin.illinois.edu/wp-content/uploads/2026/10/Winter-Break-Building-Schedule-2026-27.xlsx"
+WINTER_URL = "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Winter-Break-Building-Schedule-2026-27.xlsx"
 WINTER = ("2026-12-18", "2027-01-17")   # the sheet runs to Jan 18, which is MLK Day: spring's sheet has it
 WINTER_TEXT = ["Buildings hours from Dec 18 - 23 & Jan 4 - 17 unless exceptions noted below",
                "All buildings closed Thurs, Dec 24 - Sun, Jan 3 & Mon, Jan 18 (MLK Day) unless noted below"]
 WINTER_CLOSED = [f"2026-12-{d}" for d in range(24, 32)] + [f"2027-01-0{d}" for d in range(1, 4)]
-SPRING_URL = "https://financeadmin.illinois.edu/wp-content/uploads/2026/10/Spring-2027-Building-Hours.xlsx"
+# The official Fall final-exam hours (Dec 11-17), posted 2026-12-10. Until then finals week was the
+# ordinary weekly pattern carried forward (extend_through_finals); where this sheet says otherwise it wins.
+FINALS_URL = "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Fall-2026-Final-Exam-Building-Schedule.xlsx"
+FINALS = ("2026-12-11", "2026-12-17")
+FINALS_TEXT = ["Fall 2026 Final Exam Building Hours: December 11-17, 2026"]
+SPRING_URL = "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Spring-2027-Building-Hours.xlsx"
 SPRING = ("2027-01-18", "2027-05-06")
 SPRING_TEXT = ["Spring 2027 Building Hours: January 18, 2027 - May 6, 2027",
                "All buildings locked on January 18 (MLK Day) unless exceptions noted below",
@@ -567,7 +578,8 @@ def add_later_terms(buildings, unreadable, warnings):
     its span UNKNOWN rather than falling back to the term's default.
     """
     unknown_week = {d: None for d in DAYS}
-    for url, (start, end), texts in ((WINTER_URL, WINTER, WINTER_TEXT), (SPRING_URL, SPRING, SPRING_TEXT)):
+    for url, (start, end), texts in ((WINTER_URL, WINTER, WINTER_TEXT), (SPRING_URL, SPRING, SPRING_TEXT),
+                                     (FINALS_URL, FINALS, FINALS_TEXT)):
         try:
             rows = read_term_sheet(url, texts, warnings)
         except Exception as e:
@@ -843,12 +855,47 @@ def extend_through_finals(out, through=FINALS_THROUGH):
     return extended
 
 
+def discover_sheets():
+    """The current .xlsx link for each building-hours sheet, read off the facilities page by the text of
+    the link ("Fall 2026 Building Hours Aug 17th-Dec 10th (excel) as of 12.10.26"). {} if the page
+    cannot be read, in which case the constants above are used."""
+    try:
+        page = get(DES_PAGE).decode("utf-8", "replace")
+    except Exception as e:
+        print(f"Could not read {DES_PAGE}: {e}; using the built-in sheet links")
+        return {}
+    found = {}
+    for href, label in re.findall(r'<a [^>]*href="([^"]+\.xlsx)"[^>]*>(.*?)</a>', page, re.S | re.I):
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", label))).lower()
+        if "(excel)" not in text:
+            continue
+        key = ("finals" if "final exam" in text else "winter" if "winter break" in text
+               else "spring" if "spring" in text else "fall" if "fall" in text else None)
+        if key and key not in found:
+            found[key] = href
+    return found
+
+
 def main():
+    global SHEET_URL, WINTER_URL, SPRING_URL, FINALS_URL
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--sheet-url", default=SHEET_URL)
+    parser.add_argument("--sheet-url", default=None)
     args = parser.parse_args()
 
-    buildings, unreadable, warnings = build_from_sheet(args.sheet_url)
+    links = discover_sheets()
+    SHEET_URL = links.get("fall", SHEET_URL)
+    WINTER_URL = links.get("winter", WINTER_URL)
+    SPRING_URL = links.get("spring", SPRING_URL)
+    FINALS_URL = links.get("finals", FINALS_URL)
+    print("Sheets:", {k: v.rsplit("/", 1)[1] for k, v in links.items()} or "built-in links")
+
+    try:
+        buildings, unreadable, warnings = build_from_sheet(args.sheet_url or SHEET_URL)
+    except Exception as e:
+        # The Fall sheet only covers Aug 17 - Dec 10, which is over by the time it gets taken down. Carry on
+        # to the sheets that cover what is left rather than stopping the whole refresh.
+        buildings, unreadable = {}, []
+        warnings = [f"The Fall building-hours sheet was not read ({e}); its dates have passed or it moved"]
     print(f"Spreadsheet: {len(buildings)} map buildings")
     add_later_terms(buildings, unreadable, warnings)
 

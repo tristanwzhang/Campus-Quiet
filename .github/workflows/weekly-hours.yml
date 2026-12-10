@@ -40,7 +40,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      # continue-on-error like the others: this was the one step that was not, so when Illinois' facilities
+      # office renamed its spreadsheets (2026-12-10) the 404 here skipped every step below it, and no campus
+      # refreshed for about two weeks. A failure is still reported: see the last step.
       - name: Rebuild hours — Illinois
+        id: il
+        continue-on-error: true
         run: python3 scripts/build_hours.py
 
       # Ohio State's libraries publish a rolling 7-day window, the same shape
@@ -49,6 +54,7 @@ jobs:
       # go to "hours unknown". A failure here must not stop Illinois being
       # committed, so it is allowed to fail on its own.
       - name: Rebuild hours — Ohio State
+        id: osu
         continue-on-error: true
         run: python3 scripts/build_osu_hours.py
 
@@ -58,12 +64,14 @@ jobs:
       # is how a break gets noticed while it is still small. Allowed to fail on
       # its own so it cannot take Illinois or Ohio State down with it.
       - name: Rebuild hours — Maryland
+        id: umd
         continue-on-error: true
         run: python3 scripts/build_umd_hours.py
 
       # U of T's library pages carry 84 days of dated hours, a rolling window, so this
       # belongs in the weekly run. Its own step so it cannot take another campus down.
       - name: Rebuild hours — U of T St. George
+        id: utsg
         continue-on-error: true
         run: python3 scripts/build_utsg_hours.py
 
@@ -116,4 +124,19 @@ jobs:
           else
             git commit -m "Refresh building hours"
             git push
+          fi
+
+      # The builds above are allowed to fail so one campus cannot stop the rest or the commit. Once the
+      # commit has happened, make the run red if any of them did, so a dead source is noticed.
+      - name: Report any failed rebuild
+        if: always()
+        run: |
+          failed=""
+          [ "${{ steps.il.outcome }}" = "failure" ] && failed="$failed Illinois"
+          [ "${{ steps.osu.outcome }}" = "failure" ] && failed="$failed OhioState"
+          [ "${{ steps.umd.outcome }}" = "failure" ] && failed="$failed Maryland"
+          [ "${{ steps.utsg.outcome }}" = "failure" ] && failed="$failed UofT"
+          if [ -n "$failed" ]; then
+            echo "::error::Hours rebuild failed for:$failed"
+            exit 1
           fi
