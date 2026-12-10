@@ -328,7 +328,54 @@
      ]
     ]
    }
+  },
+  "Campus Instructional Facility": {
+   "google_title": "Campus Instructional Facility (CIF)",
+   "weekly": {
+    "monday": [
+     [
+      7.0,
+      24.0
+     ]
+    ],
+    "tuesday": [
+     [
+      7.0,
+      24.0
+     ]
+    ],
+    "wednesday": [
+     [
+      7.0,
+      24.0
+     ]
+    ],
+    "thursday": [
+     [
+      7.0,
+      24.0
+     ]
+    ],
+    "friday": [
+     [
+      7.0,
+      22.0
+     ]
+    ],
+    "saturday": [
+     [
+      9.0,
+      22.0
+     ]
+    ],
+    "sunday": [
+     [
+      12.0,
+      24.0
+     ]
+    ]
+   }
   }
  },
- "built_at": "2026-11-16T19:42:21+00:00"
+ "built_at": "2026-12-10T16:57:46+00:00"
 }
