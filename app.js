@@ -605,15 +605,26 @@ const CHECKIN_SURPRISE_STRENGTH = 2.5;  // how hard a lone report against the us
 // Class-schedule estimates only apply on instruction days. On other days the
 // building-type patterns (and Google data) are scaled by CALENDAR_EFFECTS.
 const ACADEMIC_CALENDAR_UIUC = {
-  term: 'Fall 2026',
-  classesStart: '2026-08-24',
-  classesEnd:   '2026-12-09',
-  termEnd:      '2026-12-17',   // last day of final exams
+  // Fall: registrar.illinois.edu/fall-2026-academic-calendar/. Spring 2027 and the winter closure:
+  // the registrar's Spring 2027 calendar and Facilities & Services' Winter Break building schedule
+  // (the same sheet scripts/build_hours.py reads), read 2026-12-10. The registrar marks Spring
+  // "tentative until closer to the beginning of the semester": recheck in January.
+  terms: [
+    { term: 'Fall 2026',   classesStart: '2026-08-24', classesEnd: '2026-12-09', termEnd: '2026-12-17', dataTag: '' },
+    { term: 'Spring 2027', classesStart: '2027-01-19', classesEnd: '2027-05-05', termEnd: '2027-05-13', dataTag: '.spring2027' },
+  ],
   periods: [
     { start: '2026-09-07', end: '2026-09-07', kind: 'holiday', label: 'Labor Day — no classes' },
     { start: '2026-11-21', end: '2026-11-29', kind: 'break',   label: 'Fall Break — no classes' },
     { start: '2026-12-10', end: '2026-12-10', kind: 'reading', label: 'Reading day — no classes' },
     { start: '2026-12-11', end: '2026-12-17', kind: 'finals',  label: 'Finals week' },
+    // "All buildings closed Thurs, Dec 24 - Sun, Jan 3 & Mon, Jan 18 (MLK Day)".
+    { start: '2026-12-24', end: '2027-01-03', kind: 'break',   label: 'Winter break — campus buildings closed' },
+    { start: '2027-01-18', end: '2027-01-18', kind: 'holiday', label: 'MLK Day — campus buildings closed' },
+    { start: '2027-03-13', end: '2027-03-21', kind: 'break',   label: 'Spring Break — no classes' },
+    { start: '2027-05-06', end: '2027-05-06', kind: 'reading', label: 'Reading day — no classes' },
+    // "May 7-13, weekdays only".
+    { start: '2027-05-07', end: '2027-05-13', kind: 'finals',  label: 'Finals week' },
   ],
 };
 
@@ -771,15 +782,33 @@ function campusNow() {
   };
 }
 
+/** The term whose classes-to-exams span contains this date, or null between terms. */
+function termFor(date) {
+  return ACADEMIC_CALENDAR.terms.find(t => date >= t.classesStart && date <= t.termEnd) ?? null;
+}
+
+/**
+ * The term whose class data the page should load: the one in session, else the next one to start
+ * (so the data is ready when classes resume), else the last. Today's data, not a browsed date's.
+ */
+function dataTerm(date) {
+  const terms = ACADEMIC_CALENDAR.terms;
+  return termFor(date) ?? terms.find(t => t.classesStart > date) ?? terms[terms.length - 1];
+}
+
 /** { kind, label, classesMeet } for a YYYY-MM-DD date. */
 function calendarPeriod(date) {
   const cal = ACADEMIC_CALENDAR;
   const special = cal.periods.find(p => date >= p.start && date <= p.end);
   if (special) return { kind: special.kind, label: special.label, classesMeet: false };
-  if (date < cal.classesStart || date > cal.termEnd) {
-    return { kind: 'offterm', label: `Outside the ${cal.term} semester`, classesMeet: false };
+  const term = termFor(date);
+  if (!term) {
+    const first = cal.terms[0], last = cal.terms[cal.terms.length - 1];
+    const label = date < first.classesStart ? `Before the ${first.term} semester`
+      : date > last.termEnd ? `Outside the ${last.term} semester` : 'Between semesters';
+    return { kind: 'offterm', label, classesMeet: false };
   }
-  if (date > cal.classesEnd) return { kind: 'finals', label: 'Finals week', classesMeet: false };
+  if (date > term.classesEnd) return { kind: 'finals', label: 'Finals week', classesMeet: false };
   return { kind: 'normal', label: '', classesMeet: true };
 }
 
@@ -1697,15 +1726,22 @@ const GIS_ALIASES_UIUC = {};   // Illinois publishes no register, so nothing to 
 // December 10 needs no entry — it falls between the last class and the first
 // exam, and calendarPeriod() already treats anything after classesEnd as finals.
 const ACADEMIC_CALENDAR_OSU = {
-  term: 'Autumn 2026',
-  classesStart: '2026-08-25',
-  classesEnd:   '2026-12-09',
-  termEnd:      '2026-12-17',   // last day of final examinations
+  // registrar.osu.edu/academic-calendar/academic-calendar-5-year-view-2023-2028/ ("last updated on
+  // November 18, 2026"), read 2026-12-10. Only the offices-closed days the registrar lists are
+  // closures; it lists nothing for 28-31 December, so none is invented.
+  terms: [
+    { term: 'Autumn 2026', classesStart: '2026-08-25', classesEnd: '2026-12-09', termEnd: '2026-12-17', dataTag: '' },
+    { term: 'Spring 2027', classesStart: '2027-01-11', classesEnd: '2027-04-26', termEnd: '2027-05-04', dataTag: '.spring2027' },
+  ],
   periods: [
     { start: '2026-09-07', end: '2026-09-07', kind: 'holiday', label: 'Labor Day — no classes' },
     { start: '2026-10-15', end: '2026-10-16', kind: 'break',   label: 'Autumn Break — no classes' },
     { start: '2026-11-11', end: '2026-11-11', kind: 'holiday', label: 'Veterans Day — no classes' },
     { start: '2026-11-25', end: '2026-11-27', kind: 'break',   label: 'Thanksgiving Break — no classes' },
+    { start: '2026-12-24', end: '2026-12-25', kind: 'break',   label: 'Winter break — offices closed' },
+    { start: '2027-01-01', end: '2027-01-01', kind: 'holiday', label: 'New Year\u2019s Day — offices closed' },
+    { start: '2027-01-18', end: '2027-01-18', kind: 'holiday', label: 'Martin Luther King Jr. Day — no classes' },
+    { start: '2027-03-15', end: '2027-03-19', kind: 'break',   label: 'Spring Break — no classes' },
   ],
 };
 
@@ -1853,10 +1889,15 @@ const GIS_ALIASES_UMD = {
 // break starts, because that is when the LIBRARY closed. The registrar's dates
 // are the ones that say whether classes meet.
 const ACADEMIC_CALENDAR_UMD = {
-  term: 'Fall 2026',
-  classesStart: '2026-08-31',
-  classesEnd:   '2026-12-11',
-  termEnd:      '2026-12-21',   // last day of final examinations
+  // Fall and Spring: the catalog's Semester Calendar 2026-2027 (academiccatalog.umd.edu/about-university/
+  // academic-calendar/semester-calendar/): Spring classes Jan 27 - May 11, break Mar 14-21, reading day
+  // May 12, exams May 13-20, read 2026-12-10. University-closed days: uhr.umd.edu/employee-resources/
+  // holiday-calendar, the OBSERVED column. Presidents' Day (Feb 15) is observed on Dec 27, 2027, so it
+  // closes nothing this spring. The online Winter Term (Jan 4-22) does not change campus.
+  terms: [
+    { term: 'Fall 2026',   classesStart: '2026-08-31', classesEnd: '2026-12-11', termEnd: '2026-12-21', dataTag: '' },
+    { term: 'Spring 2027', classesStart: '2027-01-27', classesEnd: '2027-05-11', termEnd: '2027-05-20', dataTag: '.spring2027' },
+  ],
   periods: [
     // "University closed" only on the days the HR holiday calendar shuts the university (the build's
     // campusClosedDates); the rest of a break is "no classes", offices open. A visitor said in the
@@ -1868,6 +1909,12 @@ const ACADEMIC_CALENDAR_UMD = {
     { start: '2026-11-26', end: '2026-11-27', kind: 'break',   label: 'Thanksgiving — university closed' },
     { start: '2026-11-28', end: '2026-11-29', kind: 'break',   label: 'Thanksgiving Recess — no classes' },
     { start: '2026-12-25', end: '2026-12-31', kind: 'break',   label: 'Winter break — university closed' },
+    { start: '2027-01-01', end: '2027-01-01', kind: 'holiday', label: 'New Year\u2019s Day — university closed' },
+    { start: '2027-01-18', end: '2027-01-18', kind: 'holiday', label: 'Martin Luther King Jr. Day — university closed' },
+    { start: '2027-03-14', end: '2027-03-14', kind: 'break',   label: 'Spring Break — no classes' },
+    { start: '2027-03-15', end: '2027-03-17', kind: 'break',   label: 'Spring Break — university closed' },
+    { start: '2027-03-18', end: '2027-03-21', kind: 'break',   label: 'Spring Break — no classes' },
+    { start: '2027-05-12', end: '2027-05-12', kind: 'reading', label: 'Reading day — no classes' },
   ],
 };
 
@@ -1969,10 +2016,14 @@ const GIS_ALIASES_UTSG = {};
 // university. Monday December 8 runs the MONDAY timetable ("Makeup Monday"); that
 // is not modelled, so December 8 reads as an ordinary Tuesday.
 const ACADEMIC_CALENDAR_UTSG = {
-  term: 'Fall 2026',
-  classesStart: '2026-09-08',
-  classesEnd:   '2026-12-07',
-  termEnd:      '2026-12-22',   // last day of the F-term exam period
+  // Winter 2027 from the same Engineering "Fall 2026 and Winter 2027" sessional dates, re-read 2026-12-10:
+  // S-term classes begin Jan 11; Family Day (Feb 15) closes the university and the Winter Study Break
+  // runs Feb 15-19; Good Friday (Mar 26) closes it; the last day of Arts & Science classes is Apr 12;
+  // Engineering exams run Apr 15-29. The page says other faculties' exams may fall outside that window.
+  terms: [
+    { term: 'Fall 2026',   classesStart: '2026-09-08', classesEnd: '2026-12-07', termEnd: '2026-12-22', dataTag: '' },
+    { term: 'Winter 2027', classesStart: '2027-01-11', classesEnd: '2027-04-12', termEnd: '2027-04-29', dataTag: '.winter2027' },
+  ],
   periods: [
     { start: '2026-09-07', end: '2026-09-07', kind: 'holiday', label: 'Labour Day \u2014 university closed' },
     { start: '2026-10-12', end: '2026-10-12', kind: 'holiday', label: 'Thanksgiving \u2014 university closed' },
@@ -1981,7 +2032,11 @@ const ACADEMIC_CALENDAR_UTSG = {
     // Illinois' Fall Break, when students leave town, and read Robarts as 10% full while 44 of its
     // computers were in use (owner, 2026-10-26).
     { start: '2026-10-26', end: '2026-10-30', kind: 'studybreak', label: 'Fall Study Break \u2014 no classes' },
+    // "Winter break: University closed" Dec 24 - Jan 3, then Jan 4 and 5 are closed days too.
     { start: '2026-12-24', end: '2027-01-05', kind: 'break',   label: 'Winter break \u2014 university closed' },
+    { start: '2027-02-15', end: '2027-02-15', kind: 'holiday', label: 'Family Day \u2014 university closed' },
+    { start: '2027-02-16', end: '2027-02-19', kind: 'studybreak', label: 'Winter Study Break \u2014 no classes' },
+    { start: '2027-03-26', end: '2027-03-26', kind: 'holiday', label: 'Good Friday \u2014 university closed' },
   ],
 };
 
@@ -1998,7 +2053,9 @@ const CAMPUS_CONTENT = {
           gisAliases: GIS_ALIASES_UIUC, sayWhenShut: false, assumeShutWithoutClasses: false,
           // Exam-season banner. registrar.illinois.edu/fall-2026-academic-calendar/, read 2026-10-25:
           // "Final examination period" December 11-17 (reading day December 10). No campus-wide midterm dates exist.
-          exams: [{ id: 'fa26-finals', name: 'Finals', start: '2026-12-11', end: '2026-12-17' }],
+          exams: [{ id: 'fa26-finals', name: 'Finals', start: '2026-12-11', end: '2026-12-17' },
+                  // "May 7-13, weekdays only" (registrar.illinois.edu Spring 2027 calendar; tentative).
+                  { id: 'sp27-finals', name: 'Finals', start: '2027-05-07', end: '2027-05-13' }],
           // The study sheet's tabs. No Rooms tab here, by the owner's choice (2026-10-24): it would
           // compete with Illini Spots. Quiet = the Library's Study Spaces Directory, which rates each
           // space on its own four-step "Expected Volume" scale (data/library_spaces.json).
@@ -2013,7 +2070,9 @@ const CAMPUS_CONTENT = {
           gisAliases: GIS_ALIASES_OSU, sayWhenShut: true, assumeShutWithoutClasses: false,
           // registrar.osu.edu/academic-calendar/academic-calendar-5-year-view-2023-2028/, read 2026-10-25:
           // semester finals "Friday, December 11, 2026" to "Thursday, December 17, 2026".
-          exams: [{ id: 'au26-finals', name: 'Finals', start: '2026-12-11', end: '2026-12-17' }],
+          exams: [{ id: 'au26-finals', name: 'Finals', start: '2026-12-11', end: '2026-12-17' },
+                  // Spring 2027 final examinations Wed Apr 28 - Tue May 4 (registrar.osu.edu, read 2026-12-10).
+                  { id: 'sp27-finals', name: 'Finals', start: '2027-04-28', end: '2027-05-04' }],
           // No study-spot tabs: Ohio State publishes no noise ratings, and the owner dropped the Rooms
           // tab on every campus (2026-10-25). Its library rooms still show on the Prior Hall panel.
           // ttm.osu.edu/ride-smart, read 2026-10-24: Lyft, $4 off per ride, 7 p.m.-7 a.m., service area.
@@ -2027,7 +2086,9 @@ const CAMPUS_CONTENT = {
           gisAliases: GIS_ALIASES_UMD, sayWhenShut: true, assumeShutWithoutClasses: true,
           // academiccatalog.umd.edu/about-university/academic-calendar/semester-calendar/, read 2026-10-25:
           // "Final Exams December 14-21 (Monday-Monday)", reading day December 12.
-          exams: [{ id: 'fa26-finals', name: 'Finals', start: '2026-12-14', end: '2026-12-21' }],
+          exams: [{ id: 'fa26-finals', name: 'Finals', start: '2026-12-14', end: '2026-12-21' },
+                  // Final exams May 13-20, 2027 (academiccatalog.umd.edu semester calendar, read 2026-12-10).
+                  { id: 'sp27-finals', name: 'Finals', start: '2027-05-13', end: '2027-05-20' }],
           // Name every building the register holds, not only the ones with data.
           // Off for the two live campuses: Ohio State's register has 534 records and
           // turning this on there would change a launched map.
@@ -2092,7 +2153,10 @@ const CAMPUS_CONTENT = {
           // undergrad.engineering.utoronto.ca/event/2026-fall-final-exam-period/ ("December 10 - December 22")
           // and kpe.calendar.utoronto.ca/sessional-dates ("Examination period for KPE and A&S academic
           // courses", December 10-22), read 2026-10-25. Faculties differ slightly (Law starts Dec 4); A&S is the bulk.
-          exams: [{ id: 'f26-exams', name: 'Exams', start: '2026-12-10', end: '2026-12-22' }],
+          exams: [{ id: 'f26-exams', name: 'Exams', start: '2026-12-10', end: '2026-12-22' },
+                  // Engineering's S-term and Y-term exams, Apr 15-29, 2027. Its page says other faculties'
+                  // exams may be held outside that window, so an Arts & Science exam can fall a day either side.
+                  { id: 'w27-exams', name: 'Exams', start: '2027-04-15', end: '2027-04-29' }],
           // Weekday doors, from the six U of T buildings that publish hours AND hold
           // classes (OISE 7-21, Woodsworth 8:30-20, Innis 8-21, Rotman 6:30-21, Student
           // Commons 9-21, Athletic Centre 7-23). The class window alone shut every
@@ -2130,6 +2194,20 @@ const BUILDINGS = CAMPUS_CONTENT.buildings;
 const STUDY_SPOTS = CAMPUS_CONTENT.studySpots;
 const PICK_LABELS = CAMPUS_CONTENT.pickLabels;
 const ACADEMIC_CALENDAR = CAMPUS_CONTENT.calendar;
+// Which term's class data files to load: '' for the first term, '.spring2027' and so on after it. The data
+// is today's term, or the next one when today falls between terms, so it is ready when classes resume.
+const DATA_TAG = dataTerm(campusNow().date).dataTag ?? '';
+
+/**
+ * A class-data file for this term, or, when the term's own file is not built yet, the first term's. A
+ * missing file would otherwise empty the building list (buildings are known partly from the class data), and
+ * between terms the class pattern is not used for estimates anyway. scripts/build_*_class_estimates.py --term
+ * writes the tagged files; docs/calendars.md says when each is due.
+ */
+async function loadTermJson(name) {
+  const own = await loadJson(`${CAMPUS.dataDir}/${name}${DATA_TAG}.json`);
+  return own || !DATA_TAG ? own : loadJson(`${CAMPUS.dataDir}/${name}.json`);
+}
 const GIS_ALIASES = CAMPUS_CONTENT.gisAliases;
 
 
@@ -2162,9 +2240,10 @@ async function loadRoomSchedule() {
     if (lbl) lbl.textContent = 'Study rooms';
   }
   try {
-    const r = await fetch(`${CAMPUS.dataDir}/rooms.json`);
-    if (r.ok) {
-      roomSchedule = (await r.json()).buildings ?? null;
+    const r = await fetch(`${CAMPUS.dataDir}/rooms${DATA_TAG}.json`);
+    const rooms = r.ok ? r : (DATA_TAG ? await fetch(`${CAMPUS.dataDir}/rooms.json`) : r);
+    if (rooms.ok) {
+      roomSchedule = (await rooms.json()).buildings ?? null;
       if (roomSchedule) showEntry();
       if (roomSchedule) ensureClassroomBookings(campusNow().date);
     }
@@ -2330,8 +2409,9 @@ function browseWhen() {
  */
 function browseDateRange() {
   const today = campusNow().date;
+  const term = termFor(today);
   // Bookings include final exams, so on a campus that has them the range runs to the last exam day.
-  const last = CAMPUS_CONTENT.classroomBookings ? ACADEMIC_CALENDAR.termEnd : ACADEMIC_CALENDAR.classesEnd;
+  const last = term ? (CAMPUS_CONTENT.classroomBookings ? term.termEnd : term.classesEnd) : today;
   return { min: today, max: last > today ? last : today };
 }
 
@@ -5938,7 +6018,7 @@ function renderExamBanner() {
   // data arrives.
   const buildingsLoading = loadBuildings();
   const [classActivity, popularTimes, hours, gis, drawTile, directory, ground] = await Promise.all([
-    loadJson(`${CAMPUS.dataDir}/class_activity.json`),
+    loadTermJson('class_activity'),
     loadJson(`${CAMPUS.dataDir}/popular_times.json`),
     loadJson(`${CAMPUS.dataDir}/building_hours.json`),
     // The university's own building register. Only Ohio State has one; the
