@@ -856,13 +856,13 @@ def recwell_spring(skipped):
     return out
 
 
-def add_spring(buildings, skipped):
+def add_spring(buildings, skipped, own):
     """Spring 2027 on top of the Fall entries. Each source is only added where it says what it says: a
     published Spring table, or a statement that covers both terms. Anything else stays unknown."""
     # The campus-wide rule, with the SPRING class windows from rooms.spring2027.json. "During the academic
     # year" covers Spring but not the weeks between terms (those are past the Fall `valid` end, so unknown),
     # and Spring Break's open weekdays are left unknown; the holiday closures already shut these buildings.
-    spring_rule = umpd_rule({**buildings}, skipped, ROOMS_SPRING, CLASS_SPRING, quiet=True)
+    spring_rule = umpd_rule(own, skipped, ROOMS_SPRING, CLASS_SPRING, quiet=True)
     for name, e in spring_rule.items():
         period = {"start": SPRING[0], "end": SPRING_FINALS_END, "weekly": e["weekly"]}
         entry = buildings.get(name)
@@ -1514,10 +1514,11 @@ def main():
         buildings.update(got)
     # Last, and never over a building that publishes its own: the campus rule is
     # the fallback for academic buildings, not a rival to a real schedule.
+    own = dict(buildings)        # the buildings that publish their own hours, before the rule is added
     got = umpd_rule(buildings, skipped)
     print(f"{'campus rule':<10} {len(got)} building(s)")
     buildings.update(got)
-    add_spring(buildings, skipped)
+    add_spring(buildings, skipped, own)
 
     if not buildings:
         print("no hours from any source; leaving the existing file alone", file=sys.stderr)

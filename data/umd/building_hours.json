@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-10T17:06:45+00:00",
+ "built_at": "2026-12-10T17:14:34+00:00",
  "campus": "Maryland \u2014 College Park",
  "term": "2026/fall",
  "campusClosedDates": [
@@ -4905,7 +4905,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Animal Sciences Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -4951,7 +4997,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Architecture Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -4997,7 +5089,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.666666666666668
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.666666666666668
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.666666666666668
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.666666666666668
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Atlantic Building": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5043,7 +5181,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Biology Psychology Building": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5089,7 +5273,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Biosciences Research Building": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5135,7 +5365,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Brendan Iribe Center": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours (closing time from the Computer Science department)",
@@ -5182,7 +5458,53 @@
    "followsCampusClosures": true,
    "generalRule": true,
    "weeklyNote": "7am to 10:00 p.m on weekdays: opening from the general rule, closing published by CS",
-   "closingSourceUrl": "https://www.cs.umd.edu/meeting-event-request"
+   "closingSourceUrl": "https://www.cs.umd.edu/meeting-event-request",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        22.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        22.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        22.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        22.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        22.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Chemical Engineering Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5228,7 +5550,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Chemistry-Biochemistry Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5274,7 +5642,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Computer Science Instructional Center": {
    "source": "Brin Mathematics Research Center visitor information (CSIC)",
@@ -5366,7 +5780,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Education Bldg (Benjamin)": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5412,7 +5872,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        22.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.75
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.75
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Edward St. John Learning and Teaching Center": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5458,7 +5964,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Engineering Classroom Bldg. (Martin)": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5504,7 +6056,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.666666666666668
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Engineering Laboratory Bldg. (Martin)": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5550,7 +6148,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Francis Scott Key Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5596,7 +6240,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Geology Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5642,7 +6332,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "H.J. Patterson Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5688,7 +6424,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Institute for Physical Sciences & Technology": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5734,7 +6516,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "J. M. Patterson Building": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5780,7 +6608,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.666666666666668
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Jeong H. Kim Engineering Building": {
    "source": "College of Engineering building policy",
@@ -5872,7 +6746,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "John S. Toll Physics Building": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5918,7 +6838,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Knight Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -5964,7 +6930,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "LeFrak Hall (Social Sciences)": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6010,7 +7022,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.5
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Marie Mount Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6056,7 +7114,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Microbiology Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6102,7 +7206,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Parren J. Mitchell Art-Sociology Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6148,7 +7298,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Physical Sciences Complex": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6194,7 +7390,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Plant Sciences": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6240,7 +7482,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "School of Public Health": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6286,7 +7574,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.75
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.75
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.75
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.75
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Shoemaker Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6332,7 +7666,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Skinner Bldg.": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6378,7 +7758,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Susquehanna Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6424,7 +7850,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Symons Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6470,7 +7942,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Taliaferro Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6516,7 +8034,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Tawes Fine Arts Bldg.": {
    "source": "English Department building information (Tawes)",
@@ -6608,7 +8172,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.5
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.5
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Tydings Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6654,7 +8264,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.25
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.25
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.25
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.25
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Van Munching Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6700,7 +8356,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "William E. Kirwan Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6746,7 +8448,53 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   },
   "Woods Hall": {
    "source": "UMD Police Building Security Services \u2014 general academic building hours",
@@ -6792,7 +8540,187 @@
    ],
    "followsCampusClosures": true,
    "generalRule": true,
-   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled"
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
+  },
+  "Regents Drive Garage": {
+   "source": "UMD Police Building Security Services \u2014 general academic building hours",
+   "sourceUrl": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+   "code": "RDG",
+   "weekly": {
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [],
+    "thursday": [],
+    "friday": [],
+    "saturday": [],
+    "sunday": []
+   },
+   "valid": [
+    "2027-01-27",
+    "2027-01-27"
+   ],
+   "followsCampusClosures": true,
+   "generalRule": true,
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
+  },
+  "Research Greenhouse Complex": {
+   "source": "UMD Police Building Security Services \u2014 general academic building hours",
+   "sourceUrl": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+   "code": "RGC",
+   "weekly": {
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [],
+    "thursday": [],
+    "friday": [],
+    "saturday": [],
+    "sunday": []
+   },
+   "valid": [
+    "2027-01-27",
+    "2027-01-27"
+   ],
+   "followsCampusClosures": true,
+   "generalRule": true,
+   "weeklyNote": "7am-9pm on weekdays plus the hours classes are scheduled; closed weekends and university holidays unless something is scheduled",
+   "periods": [
+    {
+     "start": "2027-01-27",
+     "end": "2027-05-20",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        21.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
+   "unknownDuring": [
+    [
+     "2027-03-14",
+     "2027-03-21"
+    ]
+   ]
   }
  }
 }

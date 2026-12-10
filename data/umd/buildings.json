@@ -1,5 +1,5 @@
 {
- "built_at": "2026-10-19T15:58:44+00:00",
+ "built_at": "2026-12-10T17:14:48+00:00",
  "campus": "Maryland \u2014 College Park",
  "source": "MD iMAP campus facilities \u2014 UMD Buildings",
  "sourceUrl": "https://mdgeodata.md.gov/imap/rest/services/Structure/MD_CampusFacilities/FeatureServer/2",
@@ -5984,8 +5984,9 @@
   },
   "398": {
    "name": "Research Greenhouse",
-   "code": null,
+   "code": "RGC",
    "aliases": [
+    "Research Greenhouse Complex",
     "Research Greenhouse (398)"
    ],
    "lat": 38.997257,
@@ -15469,7 +15470,7 @@
   },
   "163": {
    "name": "Stamp Student Union",
-   "code": null,
+   "code": "SSU",
    "aliases": [
     "Stamp Student Union (163)"
    ],
@@ -16639,8 +16640,9 @@
   },
   "202": {
    "name": "Regents Drive Parking Garage",
-   "code": null,
+   "code": "RDG",
    "aliases": [
+    "Regents Drive Garage",
     "Regents Drive Parking Garage (202)"
    ],
    "lat": 38.98968,

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-10-20T06:28:20+00:00",
+ "built_at": "2026-12-10T17:13:36+00:00",
  "source": "University of Maryland Schedule of Classes building lookup",
  "sourceUrl": "https://app.testudo.umd.edu/soc/buildings/",
  "codes": {
@@ -203,6 +203,14 @@
    "name": "Queen Ann's Hall",
    "number": "061"
   },
+  "RDG": {
+   "name": "Regents Drive Garage",
+   "number": "202"
+  },
+  "RGC": {
+   "name": "Research Greenhouse Complex",
+   "number": "398"
+  },
   "SHM": {
    "name": "Shoemaker Bldg.",
    "number": "037"
@@ -222,6 +230,10 @@
   "SQH": {
    "name": "Susquehanna Hall",
    "number": "233"
+  },
+  "SSU": {
+   "name": "Stamp Student Union",
+   "number": "163"
   },
   "SYM": {
    "name": "Symons Hall",
@@ -254,6 +266,10 @@
   "YDH": {
    "name": "Yahentamitsi Dining Hall",
    "number": "436"
+  },
+  "ZUP": {
+   "name": "STANLEY R. ZUPNIK HALL",
+   "number": "438"
   }
  }
 }
