@@ -1,0 +1,51 @@
+Course Explorer buildings with no confident match to a map building.
+Add real matches to BUILDING_ALIASES in scripts/build_class_estimates.py.
+
+  656 meetings  n.a.
+  486 meetings  Location Pending
+   54 meetings  1010 W Nevada
+   38 meetings  Dance Studio
+   22 meetings  200 S Wacker
+   20 meetings  1207 W Oregon
+   19 meetings  Veterinary Teaching Hospital
+   17 meetings  Ceramics Kiln House
+   16 meetings  907 1/2 W Nevada
+   15 meetings  Plant Sciences Laboratory
+   13 meetings  Allen Residence Hall
+   12 meetings  1203 1/2 W Nevada
+   12 meetings  Storefront Studio
+   11 meetings  1205 W Oregon
+   11 meetings  Student Dining & Res Program
+   10 meetings  Campus Recreation Center East
+    9 meetings  Weston Hall
+    9 meetings  Richmond Studio
+    8 meetings  Meat Science Laboratory
+    8 meetings  Library
+    8 meetings  901 W Oregon
+    8 meetings  Engineering Sciences Building
+    7 meetings  Irwin Doctoral Hall
+    7 meetings  Chemical and Life Sci Lab
+    7 meetings  Micro & Nanotechnology Lab
+    7 meetings  Art-East Annex, Studio 2
+    6 meetings  Washington DC
+    6 meetings  Krannert Art Museum
+    6 meetings  Illinois Street Residence Lng
+    5 meetings  Child Development Laboratory
+    3 meetings  Noble Hall
+    3 meetings  Early Child Development Lab
+    3 meetings  805 W Pennsylvania
+    2 meetings  Architecture Annex
+    2 meetings  Japan House
+    2 meetings  Inst Gov & Public Affairs Bldg
+    2 meetings  Pennsylvania Lounge Bld - PAR
+    1 meetings  South Farms
+    1 meetings  Chicago IL
+    1 meetings  Children's Research Center
+    1 meetings  FAR Meeting Space
+    1 meetings  Wassaja Hall
+    1 meetings  Agricultural Bioprocess Lab
+    1 meetings  Danville IL
+    1 meetings  Campbell Hall
+    1 meetings  Online
+    1 meetings  Lincoln Avenue Residence Hall
+    1 meetings  Fighting Illini Center for Exc

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-10-27T04:45:54+00:00",
+ "built_at": "2026-12-10T17:02:40+00:00",
  "campus": "University of Toronto \u2014 St. George",
  "source": "map.utoronto.ca (names, numbers, coordinates); OpenStreetMap (footprints)",
  "sourceUrl": "https://map.utoronto.ca/",
@@ -1948,6 +1948,54 @@
    "address": "15 Devonshire Place, Toronto, ON\u00a0M5S 1H8",
    "source": "map.utoronto.ca"
   },
+  "GM": {
+   "name": "Luella Massey Studio Theatre",
+   "code": "GM",
+   "aliases": [],
+   "lat": 43.664356,
+   "lon": -79.401115,
+   "outline": [
+    [
+     -79.4011714,
+     43.6642627
+    ],
+    [
+     -79.4010366,
+     43.6642896
+    ],
+    [
+     -79.4010869,
+     43.6644213
+    ],
+    [
+     -79.4011142,
+     43.6644503
+    ],
+    [
+     -79.4011379,
+     43.6644558
+    ],
+    [
+     -79.4011625,
+     43.6644535
+    ],
+    [
+     -79.4011949,
+     43.6644318
+    ],
+    [
+     -79.401196,
+     43.6643998
+    ],
+    [
+     -79.4012217,
+     43.6643943
+    ]
+   ],
+   "number": "091",
+   "address": "4 Glen Morris Street, Toronto, ON M5S 1J1",
+   "source": "map.utoronto.ca"
+  },
   "GO": {
    "name": "Goldring Centre for High Performance Sport",
    "code": "GO",
@@ -3642,12 +3690,12 @@
      43.6611177
     ],
     [
-     -79.3932555,
-     43.6610023
+     -79.393255,
+     43.6610029
     ],
     [
-     -79.3932316,
-     43.6609435
+     -79.3932311,
+     43.6609433
     ],
     [
      -79.3932009,
@@ -4503,48 +4551,6 @@
    ],
    "number": "161",
    "address": "144 College Street, Toronto, ON M5S 3M2",
-   "source": "map.utoronto.ca"
-  },
-  "PR": {
-   "name": "E.J. Pratt Library",
-   "code": "PR",
-   "aliases": [
-    "E. J. Pratt Library"
-   ],
-   "lat": 43.666313,
-   "lon": -79.391396,
-   "outline": [
-    [
-     -79.3914225,
-     43.6661144
-    ],
-    [
-     -79.3910283,
-     43.6662011
-    ],
-    [
-     -79.391042,
-     43.666235
-    ],
-    [
-     -79.3911511,
-     43.6665035
-    ],
-    [
-     -79.3911603,
-     43.6665259
-    ],
-    [
-     -79.3913228,
-     43.6664896
-    ],
-    [
-     -79.3915558,
-     43.6664422
-    ]
-   ],
-   "number": "514",
-   "address": "71 Queen's Park Crescent East, Toronto, ON M5S 1K7",
    "source": "map.utoronto.ca"
   },
   "PT": {
@@ -5608,6 +5614,10 @@
      43.6604103
     ],
     [
+     -79.3953412,
+     43.6603888
+    ],
+    [
      -79.3956244,
      43.6603297
     ],
@@ -5836,9 +5846,7 @@
   "SU": {
    "name": "Student Commons",
    "code": "SU",
-   "aliases": [
-    "UTSU Student Commons"
-   ],
+   "aliases": [],
    "lat": 43.658752,
    "lon": -79.397919,
    "outline": [
@@ -7487,6 +7495,48 @@
    "number": null,
    "address": null,
    "source": "map: 'Registrar | Woodsworth College | WW'"
+  },
+  "PR": {
+   "name": "E.J. Pratt Library",
+   "code": "PR",
+   "aliases": [
+    "E. J. Pratt Library"
+   ],
+   "lat": 43.666313,
+   "lon": -79.391396,
+   "outline": [
+    [
+     -79.3914225,
+     43.6661144
+    ],
+    [
+     -79.3910283,
+     43.6662011
+    ],
+    [
+     -79.391042,
+     43.666235
+    ],
+    [
+     -79.3911511,
+     43.6665035
+    ],
+    [
+     -79.3911603,
+     43.6665259
+    ],
+    [
+     -79.3913228,
+     43.6664896
+    ],
+    [
+     -79.3915558,
+     43.6664422
+    ]
+   ],
+   "number": "514",
+   "address": "71 Queen's Park Crescent East, Toronto, ON M5S 1K7",
+   "source": "map.utoronto.ca"
   }
  }
 }

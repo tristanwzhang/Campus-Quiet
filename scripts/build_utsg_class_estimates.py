@@ -20,7 +20,7 @@ Why this campus is different from the other three:
 counts its type's weight in every clock hour it touches. `seats` is students
 ENROLLED in the distinct sections meeting then.
 
-Fall only (session 20269). Winter is 20271 -- sweep it before January.
+Fall is session 20269, Winter is 20271 (`--session 20271 --suffix .winter2027`).
 
 Usage:  python3 scripts/build_utsg_class_estimates.py [--session 20269]
 """
@@ -119,15 +119,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--session", default="20269")
     ap.add_argument("--offline", action="store_true")
+    # A later term writes class_activity.winter2027.json and meetings.winter2027.json, which app.js loads
+    # once that term is current or next (ACADEMIC_CALENDAR_UTSG.terms[].dataTag). build_utsg_buildings.py
+    # then renames the codes in it to official names, like the first term's.
+    ap.add_argument("--suffix", default="", help="file tag for a later term, e.g. .winter2027")
     args = ap.parse_args()
     DATA.mkdir(parents=True, exist_ok=True)
+    out_file = DATA / f"class_activity{args.suffix}.json"
+    raw_file = DATA / f"meetings{args.suffix}.json"
 
-    if args.offline and RAW_FILE.exists():
-        raw = json.loads(RAW_FILE.read_text())
+    if args.offline and raw_file.exists():
+        raw = json.loads(raw_file.read_text())
         rows = raw["meetings"]
     else:
         rows, n = sweep(args.session)
-        RAW_FILE.write_text(json.dumps({
+        raw_file.write_text(json.dumps({
             "session": args.session, "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "courses": n, "meetings": rows}) + "\n")
 
@@ -172,7 +178,7 @@ def main():
             "seats": s_used, "seatsPeak": round(max(max(v) for v in s_used.values()), 1),
         }
 
-    OUT_FILE.write_text(json.dumps({
+    out_file.write_text(json.dumps({
         "term": SESSIONS.get(args.session, args.session),
         "campus": "University of Toronto — St. George",
         "source": "University of Toronto Timetable Builder",

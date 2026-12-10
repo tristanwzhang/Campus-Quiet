@@ -199,6 +199,10 @@ CAMPUS_CLOSED = [
     "2026-12-29",   # Winter Break
     "2026-12-30",   # Veteran's Day, observed
     "2026-12-31",   # Winter Break
+    # Spring 2027, same calendar, OBSERVED column (read 2026-12-10): New Year's Day, Martin Luther King
+    # Day, and the three Spring Break days HR calls university holidays (Mar 15 and 16, plus Election Day
+    # observed Mar 17). Presidents' Day is observed on Dec 27, 2027, so Feb 15 closes nothing.
+    "2027-01-01", "2027-01-18", "2027-03-15", "2027-03-16", "2027-03-17",
 ]
 
 # No classes, but the university is open and the doors are very likely
@@ -210,11 +214,22 @@ CAMPUS_CLOSED = [
 # no-class days, which is two published sources rather than a judgement:
 # Fall Break is 12-13 October and only the 12th is a holiday; the Thanksgiving
 # recess starts Wednesday the 25th and only the 26th and 27th are holidays.
-CLASSES_OUT = ["2026-10-13", "2026-11-25"]
+CLASSES_OUT = ["2026-10-13", "2026-11-25",
+               # Spring: the rest of Spring Break's weekdays (offices open) and the reading day, May 12.
+               "2027-03-18", "2027-03-19", "2027-05-12"]
 
 TERM = "2026/fall"
 TERM_RANGE = ["2026-08-31", "2026-12-11"]    # first and last day of classes
 FINALS_END = "2026-12-21"                    # last day of final examinations
+
+# Spring 2027, from the catalog's semester calendar (read 2026-12-10).
+SPRING = ["2027-01-27", "2027-05-11"]        # first and last day of classes
+SPRING_FINALS_END = "2027-05-20"             # last day of final examinations
+SPRING_BREAK = ["2027-03-14", "2027-03-21"]  # RecWell prints no hours for it, so it is left unknown
+BETWEEN = ["2026-12-22", "2027-01-26"]       # after Fall finals, before Spring classes: not "the academic year"
+SPRING_TAB = "Spring Semester"
+ROOMS_SPRING = ROOT / "data" / "umd" / "rooms.spring2027.json"
+CLASS_SPRING = ROOT / "data" / "umd" / "class_activity.spring2027.json"
 
 
 def fetch(url, tries=4, timeout=30):
@@ -768,6 +783,125 @@ def health(skipped):
     }}
 
 
+# ── Spring 2027, layered on the Fall entries as dated periods ─────────────────
+
+_RANGE_ROW = re.compile(r"^([A-Za-z]+) (\d{1,2})\s+to\s+(?:([A-Za-z]+) )?(\d{1,2})$")
+
+
+def _cell_ranges(cell):
+    """'3pm to 5:30pm and 9pm to 11pm' -> [[15, 17.5], [21, 23]]; one range or Closed as span() reads it;
+    None when any part cannot be read."""
+    text = re.sub(r"\s*\(.*?\)\s*", " ", cell).strip()
+    parts = [t.strip() for t in re.split(r"\s+and\s+", text)]
+    got = [span(t) for t in parts]
+    if any(g is None for g in got):
+        return None
+    return [g for g in got if g]
+
+
+def recwell_spring(skipped):
+    """RecWell's Spring Semester tab for Eppley, Ritchie and the Armory, as periods per building. Eppley
+    and Ritchie have one row per facility that holds all term; the Armory has one row per DATE RANGE, and
+    the gap between its ranges stays unknown."""
+    out = {}
+    for url, (name, code, row_name) in RECWELL.items():
+        raw = fetch(url)
+        panels = re.findall(r'<div data-title="([^"]*)">(.*?)(?=<div data-title="|\Z)', raw or "", re.S)
+        panel = next((body for title, body in panels if title.strip() == SPRING_TAB), None)
+        table = re.search(r"<table.*?</table>", panel or "", re.S)
+        rows = rows_of(table.group(0)) if table else []
+        if len(rows) < 2:
+            skipped.append(f"{name}: no {SPRING_TAB!r} table")
+            continue
+        header = rows[0]
+        dated = any(_RANGE_ROW.match(r[0]) for r in rows[1:])
+        periods = []
+        if dated:
+            groups = [day_group(h) for h in (header if len(header) == len(rows[1]) - 1 else header[1:])]
+            for row in rows[1:]:
+                m = _RANGE_ROW.match(row[0].strip())
+                if not m:
+                    continue
+                start = as_iso(f"{m.group(1)} {m.group(2)}", 2027)
+                end = as_iso(f"{m.group(3) or m.group(1)} {m.group(4)}", 2027)
+                weekly, ok = empty_week(), True
+                for i, cell in enumerate(row[1:]):
+                    rs = _cell_ranges(cell)
+                    if i >= len(groups) or groups[i] is None or rs is None:
+                        skipped.append(f"{name} {row[0]!r} -> {cell[:34]!r}")
+                        ok = False
+                        continue
+                    for d in groups[i]:
+                        weekly[d] = rs
+                if start and end and ok:
+                    periods.append({"start": start, "end": end, "weekly": weekly})
+        else:
+            groups = [day_group(h) for h in header[1:]]
+            weekly, got = empty_week(), False
+            for row in rows[1:]:
+                if row[0].strip().lower() != row_name.lower():
+                    continue
+                for i, cell in enumerate(row[1:]):
+                    rs = _cell_ranges(cell)
+                    if i < len(groups) and groups[i] is not None and rs is not None:
+                        for d in groups[i]:
+                            weekly[d] = rs
+                        got = True
+                    else:
+                        skipped.append(f"{name} spring {header[1 + i] if i + 1 < len(header) else i}: {cell[:34]!r}")
+            if got:
+                periods.append({"start": SPRING[0], "end": SPRING_FINALS_END, "weekly": weekly})
+        if periods:
+            out[name] = {"periods": periods, "unknownDuring": [list(SPRING_BREAK)]}
+    return out
+
+
+def add_spring(buildings, skipped):
+    """Spring 2027 on top of the Fall entries. Each source is only added where it says what it says: a
+    published Spring table, or a statement that covers both terms. Anything else stays unknown."""
+    # The campus-wide rule, with the SPRING class windows from rooms.spring2027.json. "During the academic
+    # year" covers Spring but not the weeks between terms (those are past the Fall `valid` end, so unknown),
+    # and Spring Break's open weekdays are left unknown; the holiday closures already shut these buildings.
+    spring_rule = umpd_rule({**buildings}, skipped, ROOMS_SPRING, CLASS_SPRING, quiet=True)
+    for name, e in spring_rule.items():
+        period = {"start": SPRING[0], "end": SPRING_FINALS_END, "weekly": e["weekly"]}
+        entry = buildings.get(name)
+        if entry is None:
+            entry = buildings[name] = {**e, "valid": [SPRING[0], SPRING[0]], "weekly": empty_week()}
+        elif not entry.get("generalRule"):
+            continue                    # it has a source of its own; the rule is only a fallback
+        entry.setdefault("periods", []).append(period)
+        entry["unknownDuring"] = (entry.get("unknownDuring") or []) + [list(SPRING_BREAK)]
+    if not spring_rule:
+        skipped.append("campus rule: no Spring rooms/class files yet, so Spring is unknown for rule buildings")
+
+    for name, extra in recwell_spring(skipped).items():
+        entry = buildings.get(name)
+        if entry is None:
+            continue
+        entry.setdefault("periods", []).extend(extra["periods"])
+        entry["unknownDuring"] = (entry.get("unknownDuring") or []) + extra["unknownDuring"]
+
+    # The Health Center's first table is headed FALL/SPRING: one pattern for both terms. Its own holiday table
+    # does not list Dec 25 - Jan 1, MLK Day or the Spring Break holidays, so those stay unknown, not closed.
+    hc = buildings.get(HEALTH_BUILDING)
+    if hc:
+        hc["valid"] = [hc["valid"][0], SPRING_FINALS_END]
+        hc["unknownDuring"] = (hc.get("unknownDuring") or []) + [
+            list(BETWEEN), ["2027-01-18", "2027-01-18"], ["2027-03-15", "2027-03-17"]]
+
+    # The pool: RecWell's Winter Session tab says "Closed for the season" and the Spring tab says
+    # "Season Opening April 25" with 11am to 6pm every day. Two published statements bound the closure.
+    pool_entry = buildings.get(POOL_BUILDING)
+    if pool_entry:
+        spring_week = {d: [[11.0, 18.0]] for d in DAYS}
+        pool_entry.setdefault("periods", []).extend([
+            {"start": "2026-12-12", "end": "2027-04-24", "weekly": empty_week()},
+            {"start": "2027-04-25", "end": SPRING[1], "weekly": spring_week},
+        ])
+        pool_entry["valid"] = [pool_entry["valid"][0], SPRING[1]]
+
+
 # ── 6. The outdoor pool ───────────────────────────────────────────────────────
 
 def pool(skipped):
@@ -884,7 +1018,7 @@ PUBLISHED_CLOSING = {
 }
 
 
-def umpd_rule(existing, skipped):
+def umpd_rule(existing, skipped, rooms_file=None, class_file=None, quiet=False):
     """Mon-Fri 7am-9pm, plus the hours classes are scheduled, for each academic
     building that has no hours of its own.
 
@@ -900,12 +1034,13 @@ def umpd_rule(existing, skipped):
     whole of hour 9), because the rule says the doors unlock for "the scheduled
     period", not for the clock hour it touches.
     """
-    if not (DIRECTORY_FILE.exists() and ROOMS_FILE.exists() and CLASS_FILE.exists()):
-        skipped.append("campus rule: needs data/umd/{directory,rooms,class_activity}.json")
+    rooms_file, class_file = rooms_file or ROOMS_FILE, class_file or CLASS_FILE
+    if not (DIRECTORY_FILE.exists() and rooms_file.exists() and class_file.exists()):
+        skipped.append(f"campus rule: needs data/umd/{{directory,{rooms_file.name},{class_file.name}}}")
         return {}
     directory = json.loads(DIRECTORY_FILE.read_text())["buildings"]
-    rooms = json.loads(ROOMS_FILE.read_text())["buildings"]
-    classes = json.loads(CLASS_FILE.read_text())["buildings"]
+    rooms = json.loads(rooms_file.read_text())["buildings"]
+    classes = json.loads(class_file.read_text())["buildings"]
 
     out, why = {}, {"housing": [], "places": [], "unlisted": [], "excluded": [], "has own hours": []}
     for name, v in sorted(classes.items()):
@@ -963,7 +1098,7 @@ def umpd_rule(existing, skipped):
             entry["closingSourceUrl"] = c_["url"]
         out[name] = entry
     for reason, names in why.items():
-        if names:
+        if names and not quiet:
             skipped.append(f"campus rule not applied [{reason}]: {', '.join(names)}")
     return out
 
@@ -1119,14 +1254,33 @@ def cole_tenants(skipped):
                     if i < len(groups) and groups[i] and ranges is not None:
                         for d in groups[i]:
                             weekly[d] = as_ranges(ranges)
+        # The Spring Semester tab, read the same way, becomes a dated period over the Fall pattern.
+        spring_panel = next((body for title, body in panels if title.strip() == SPRING_TAB), None)
+        spring_table = re.search(r"<table.*?</table>", spring_panel or "", re.S)
+        spring_week = empty_week()
+        if spring_table:
+            srows = rows_of(spring_table.group(0))
+            sgroups = [day_group(h) for h in srows[0][1:]] if srows else []
+            for row in srows[1:]:
+                if row[0].strip().lower() != "bike shop":
+                    continue
+                for i, cell in enumerate(row[1:]):
+                    ranges = _cell_ranges(cell)
+                    if i < len(sgroups) and sgroups[i] and ranges is not None:
+                        for d in sgroups[i]:
+                            spring_week[d] = ranges
         if any(weekly.values()):
-            tenants.append({
+            shop = {
                 "name": "RecWell Bike Shop", "where": "Room 0249",
                 "weekly": weekly, "hoursText": hours_text(weekly),
                 "valid": [TERM_RANGE[0], TERM_RANGE[1]], "followsCampusClosures": True,
                 "caveat": "Hours change during finals and breaks.",
                 "sourceUrl": BIKE_SHOP_URL,
-            })
+            }
+            if any(spring_week.values()):
+                shop["periods"] = [{"start": SPRING[0], "end": SPRING_FINALS_END, "weekly": spring_week}]
+                shop["unknownDuring"] = [list(SPRING_BREAK)]
+            tenants.append(shop)
         else:
             skipped.append("Cole: no Bike Shop hours found in the Fall Semester tab")
 
@@ -1142,7 +1296,9 @@ def cole_tenants(skipped):
             tenants.append({
                 "name": "Driskell Center gallery", "where": "Cole, triple doors under the Driskell sign",
                 "weekly": weekly, "hoursText": hours_text(weekly),
-                "valid": [TERM_RANGE[0], FINALS_END],
+                "valid": [TERM_RANGE[0], SPRING_FINALS_END],
+                # Not "the academic year" between the two terms, and Spring Break is a break.
+                "unknownDuring": [list(BETWEEN), list(SPRING_BREAK)],
                 # "closed during university-observed holidays and breaks"
                 "closedDates": sorted(set(CAMPUS_CLOSED + CLASSES_OUT + ["2026-11-25"])),
                 "caveat": "Open during exhibitions only.",
@@ -1361,6 +1517,7 @@ def main():
     got = umpd_rule(buildings, skipped)
     print(f"{'campus rule':<10} {len(got)} building(s)")
     buildings.update(got)
+    add_spring(buildings, skipped)
 
     if not buildings:
         print("no hours from any source; leaving the existing file alone", file=sys.stderr)

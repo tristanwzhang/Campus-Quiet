@@ -296,10 +296,24 @@ def meetings(html, stats):
 
 
 def main():
+    global TERM, TERM_LABEL, OUT_FILE, ROOMS_FILE, CACHE_DIR
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="rebuild from cache only")
     ap.add_argument("--depts", help="comma-separated department codes, for testing")
+    # A later term writes its own files (class_activity.spring2027.json, rooms.spring2027.json), which
+    # app.js loads once that term is the current or next one (ACADEMIC_CALENDAR_*.terms[].dataTag), and
+    # its own cache folder: the cache is keyed by department, not term, so sharing one would hand Fall's
+    # pages to a Spring run.
+    ap.add_argument("--term", help="Testudo term code, e.g. 202701 for Spring 2027")
+    ap.add_argument("--label", help="label written into the files, e.g. 2027/spring")
+    ap.add_argument("--suffix", default="", help="file tag, e.g. .spring2027")
     args = ap.parse_args()
+    if args.term:
+        TERM = args.term
+        TERM_LABEL = args.label or args.term
+        OUT_FILE = OUT_FILE.with_name(f"class_activity{args.suffix}.json")
+        ROOMS_FILE = ROOMS_FILE.with_name(f"rooms{args.suffix}.json")
+        CACHE_DIR = CACHE_DIR / TERM
 
     depts = args.depts.split(",") if args.depts else departments(args.offline)
     if not depts:
@@ -504,7 +518,7 @@ def main():
     # committed roster, so it needs no network and is safe offline.
     from build_umd_gpc import GPC_FILE, apply_to_rooms_file
     if GPC_FILE.exists():
-        kept, dropped = apply_to_rooms_file()
+        kept, dropped = apply_to_rooms_file(ROOMS_FILE)
         print(f"rooms filtered to general-purpose classrooms: kept {kept}, left out {dropped}")
     else:
         print("!! data/umd/gpc_rooms.json missing -- run scripts/build_umd_gpc.py; "

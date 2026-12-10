@@ -190,6 +190,12 @@ def shares_a_name(a, b):
 def main():
     activity = json.loads((DATA / "class_activity.json").read_text())
     meetings = json.loads((DATA / "meetings.json").read_text())["meetings"]
+    # Later terms (class_activity.winter2027.json, meetings.winter2027.json): their codes need records
+    # too, and their keys are renamed the same way below.
+    later = sorted(DATA.glob("class_activity.*.json"))
+    later_activity = {f: json.loads(f.read_text()) for f in later}
+    for f in sorted(DATA.glob("meetings.*.json")):
+        meetings = meetings + json.loads(f.read_text())["meetings"]
     ids = {}
     for m in meetings:
         mm = re.search(r"#!m/(\d+)", m["url"] or "")
@@ -228,7 +234,9 @@ def main():
 
     # Codes come from each record's own `code`, not its key: the keys are names once this
     # script has run, and it must be safe to run twice.
-    codes = sorted({v.get("code", k) for k, v in activity["buildings"].items()} | set(extra))
+    codes = sorted({v.get("code", k) for k, v in activity["buildings"].items()}
+                   | {v.get("code", k) for a in later_activity.values() for k, v in a["buildings"].items()}
+                   | set(extra))
     shapes = footprints()
     print(f"footprints: {len(shapes)}", file=sys.stderr)
 
@@ -288,19 +296,21 @@ def main():
         "sourceUrl": "https://map.utoronto.ca/",
         "buildings": reg}, indent=1) + "\n")
 
-    # Rename class_activity keys code -> official name.
-    renamed, clash = {}, set()
-    for key, v in activity["buildings"].items():
-        code = v.get("code", key)
-        name = records[code]["name"] if code in records else None
-        if not name:
-            continue
-        if name in renamed:
-            clash.add(name)
-            continue
-        renamed[name] = v
-    activity["buildings"] = renamed
-    (DATA / "class_activity.json").write_text(json.dumps(activity, indent=1) + "\n")
+    # Rename class_activity keys code -> official name, in the first term's file and every later term's.
+    clash = set()
+    for path, act in [(DATA / "class_activity.json", activity), *later_activity.items()]:
+        renamed = {}
+        for key, v in act["buildings"].items():
+            code = v.get("code", key)
+            name = records[code]["name"] if code in records else None
+            if not name:
+                continue
+            if name in renamed:
+                clash.add(name)
+                continue
+            renamed[name] = v
+        act["buildings"] = renamed
+        path.write_text(json.dumps(act, indent=1) + "\n")
 
     (DATA / "building_codes.json").write_text(json.dumps({
         "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

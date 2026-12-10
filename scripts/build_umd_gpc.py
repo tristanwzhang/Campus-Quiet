@@ -90,13 +90,14 @@ def build_roster():
     return rooms, seen
 
 
-def apply_to_rooms_file():
+def apply_to_rooms_file(path=None):
     """Drop every room that is not a general-purpose classroom, give the rest the
     room's official capacity, and keep each building's entry so the app can say
     why a building has no list instead of pretending nothing is scheduled there.
     Safe to run twice; safe to call after the class sweep rewrites rooms.json."""
+    path = path or ROOMS_FILE
     gpc = json.loads(GPC_FILE.read_text())["rooms"]
-    doc = json.loads(ROOMS_FILE.read_text())
+    doc = json.loads(path.read_text())
     kept = dropped = 0
     for name, b in doc["buildings"].items():
         keep = {}
@@ -119,7 +120,7 @@ def apply_to_rooms_file():
                    "A room not listed as busy has NO CLASS SCHEDULED, which is not the "
                    "same as unlocked. Seats are the room's official maximum capacity.")
     doc["gpc_only"] = True
-    ROOMS_FILE.write_text(json.dumps(doc, indent=1) + "\n")
+    path.write_text(json.dumps(doc, indent=1) + "\n")
     return kept, dropped
 
 

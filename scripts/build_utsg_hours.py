@@ -178,9 +178,13 @@ WEEKLY_TENANTS = {
 # lists every one of 84 days as open, Christmas included).
 NO_HOLIDAYS_IN_FEED = {8454, 8347}   # Graham (Trinity), checked 2026-10-26: open on Dec 25 in the feed
 
-CAMPUS_CLOSED = (["2026-09-07", "2026-10-12", "2027-02-15"] +
+# Winter 2027 (engineering.calendar.utoronto.ca/sessional-dates, read 2026-12-10): Family Day, Feb 15, and
+# Good Friday, Mar 26, are "University closed". The Winter Study Break, Feb 15-19, has no classes but the
+# university is open, so Feb 16-19 are "classes out" and Feb 15 is both (closed wins).
+CAMPUS_CLOSED = (["2026-09-07", "2026-10-12", "2027-02-15", "2027-03-26"] +
                  [(date(2026, 12, 24) + timedelta(days=i)).isoformat() for i in range(13)])  # to Jan 5
-CLASSES_OUT = [(date(2026, 10, 26) + timedelta(days=i)).isoformat() for i in range(5)]
+CLASSES_OUT = ([(date(2026, 10, 26) + timedelta(days=i)).isoformat() for i in range(5)] +
+               [(date(2027, 2, 16) + timedelta(days=i)).isoformat() for i in range(4)])
 
 
 # Published as a WEEKLY pattern on the unit's own page, read 2026-10-21. No dated feed

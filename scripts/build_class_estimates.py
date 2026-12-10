@@ -184,6 +184,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--term", default="2026/fall", help="e.g. 2026/fall")
     parser.add_argument("--subjects", nargs="*", help="limit to these subject codes")
+    # A later term goes to its own files (class_activity.spring2027.json), which app.js loads once that
+    # term is current or next (ACADEMIC_CALENDAR_UIUC.terms[].dataTag); the first term keeps the plain name.
+    parser.add_argument("--suffix", default="", help="file tag for a later term, e.g. .spring2027")
     args = parser.parse_args()
 
     subjects = args.subjects or list_subjects(args.term)
@@ -229,17 +232,17 @@ def main():
     }
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    (DATA_DIR / "class_activity.json").write_text(json.dumps(out, indent=2))
+    (DATA_DIR / f"class_activity{args.suffix}.json").write_text(json.dumps(out, indent=2))
 
     lines = [f"{count:5d} meetings  {name}" for name, count in
              sorted(unmatched.items(), key=lambda kv: -kv[1])]
-    (DATA_DIR / "unmatched_buildings.txt").write_text(
+    (DATA_DIR / f"unmatched_buildings{args.suffix}.txt").write_text(
         "Course Explorer buildings with no confident match to a map building.\n"
         "Add real matches to BUILDING_ALIASES in scripts/build_class_estimates.py.\n\n"
         + "\n".join(lines) + "\n")
 
     print(f"\n{len(out['buildings'])} buildings matched, {len(unmatched)} unmatched")
-    print(f"Wrote data/class_activity.json and data/unmatched_buildings.txt")
+    print(f"Wrote data/class_activity{args.suffix}.json and data/unmatched_buildings{args.suffix}.txt")
 
 
 if __name__ == "__main__":

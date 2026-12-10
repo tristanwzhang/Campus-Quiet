@@ -159,10 +159,23 @@ def hours_touched(start, end):
 
 
 def main():
+    global TERM, TERM_LABEL, OUT_FILE, ROOMS_FILE, CACHE_DIR
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", action="store_true", help="save raw pages for reuse")
     ap.add_argument("--offline", action="store_true", help="rebuild from cache only")
+    # A later term writes class_activity.spring2027.json / rooms.spring2027.json, which app.js loads once
+    # that term is current or next (ACADEMIC_CALENDAR_OSU.terms[].dataTag), with its own cache folder so
+    # Autumn's saved pages are never read for Spring.
+    ap.add_argument("--term", help="Ohio State term code, e.g. 1272 for Spring 2027")
+    ap.add_argument("--label", help="label written into the files, e.g. 2027/spring")
+    ap.add_argument("--suffix", default="", help="file tag, e.g. .spring2027")
     args = ap.parse_args()
+    if args.term:
+        TERM = args.term
+        TERM_LABEL = args.label or args.term
+        OUT_FILE = OUT_FILE.with_name(f"class_activity{args.suffix}.json")
+        ROOMS_FILE = ROOMS_FILE.with_name(f"rooms{args.suffix}.json")
+        CACHE_DIR = CACHE_DIR / TERM
 
     hours = json.loads(HOURS_FILE.read_text())["buildings"]
     # Skip rather than crash on an hours entry with no building code: a new

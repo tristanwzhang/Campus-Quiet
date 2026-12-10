@@ -1727,8 +1727,7 @@ const GIS_ALIASES_UIUC = {};   // Illinois publishes no register, so nothing to 
 // exam, and calendarPeriod() already treats anything after classesEnd as finals.
 const ACADEMIC_CALENDAR_OSU = {
   // registrar.osu.edu/academic-calendar/academic-calendar-5-year-view-2023-2028/ ("last updated on
-  // November 18, 2026"), read 2026-12-10. Only the offices-closed days the registrar lists are
-  // closures; it lists nothing for 28-31 December, so none is invented.
+  // November 18, 2026"), read 2026-12-10; closures from its Winter Break building-schedule page.
   terms: [
     { term: 'Autumn 2026', classesStart: '2026-08-25', classesEnd: '2026-12-09', termEnd: '2026-12-17', dataTag: '' },
     { term: 'Spring 2027', classesStart: '2027-01-11', classesEnd: '2027-04-26', termEnd: '2027-05-04', dataTag: '.spring2027' },
@@ -1738,7 +1737,9 @@ const ACADEMIC_CALENDAR_OSU = {
     { start: '2026-10-15', end: '2026-10-16', kind: 'break',   label: 'Autumn Break — no classes' },
     { start: '2026-11-11', end: '2026-11-11', kind: 'holiday', label: 'Veterans Day — no classes' },
     { start: '2026-11-25', end: '2026-11-27', kind: 'break',   label: 'Thanksgiving Break — no classes' },
-    { start: '2026-12-24', end: '2026-12-25', kind: 'break',   label: 'Winter break — offices closed' },
+    // Dec 24, 25, 28-31 and Jan 1 are the "University Holidays (no classes, offices closed)" on the registrar's
+    // Winter Break building schedule (the 5-year calendar omits Dec 28-31).
+    { start: '2026-12-24', end: '2026-12-31', kind: 'break',   label: 'Winter break — offices closed' },
     { start: '2027-01-01', end: '2027-01-01', kind: 'holiday', label: 'New Year\u2019s Day — offices closed' },
     { start: '2027-01-18', end: '2027-01-18', kind: 'holiday', label: 'Martin Luther King Jr. Day — no classes' },
     { start: '2027-03-15', end: '2027-03-19', kind: 'break',   label: 'Spring Break — no classes' },

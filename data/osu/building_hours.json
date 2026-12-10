@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-10T16:57:22+00:00",
+ "built_at": "2026-12-10T17:04:12+00:00",
  "campus": "Ohio State",
  "term": "Autumn 2026",
  "campusClosedDates": [
@@ -12,12 +12,19 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01",
+  "2027-01-18"
  ],
  "classesOutDates": [
   "2026-10-15",
   "2026-10-16",
-  "2026-11-25"
+  "2026-11-25",
+  "2027-03-15",
+  "2027-03-16",
+  "2027-03-17",
+  "2027-03-18",
+  "2027-03-19"
  ],
  "buildings": {
   "Ag. Admin.": {
@@ -64,6 +71,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Ag. Engineering": {
@@ -110,6 +157,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Animal Science": {
@@ -156,6 +243,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Arps Hall": {
@@ -207,6 +334,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Baker Systems Engineering": {
@@ -253,6 +420,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Biological Sciences Building": {
@@ -299,6 +506,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Bolz Hall": {
@@ -345,6 +592,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Bricker Hall": {
@@ -391,6 +678,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Caldwell Lab": {
@@ -442,6 +769,51 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        22
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        22
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        22
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        22
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "saturday": [],
+      "sunday": [
+       [
+        12,
+        22
+       ]
+      ]
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Campbell Hall": {
@@ -488,6 +860,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "CBEC": {
@@ -534,6 +946,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Cockins Hall": {
@@ -585,6 +1037,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Cunz Hall": {
@@ -631,6 +1123,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        6.5,
+        18
+       ]
+      ],
+      "tuesday": [
+       [
+        6.5,
+        18
+       ]
+      ],
+      "wednesday": [
+       [
+        6.5,
+        18
+       ]
+      ],
+      "thursday": [
+       [
+        6.5,
+        18
+       ]
+      ],
+      "friday": [
+       [
+        6.5,
+        18
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Denney Hall": {
@@ -677,6 +1209,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Derby Hall": {
@@ -723,6 +1295,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Dreese Lab": {
@@ -769,6 +1381,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Dulles Hall": {
@@ -815,6 +1467,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Eighteenth Avenue, 209 W": {
@@ -861,6 +1553,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Enarson Classroom": {
@@ -917,6 +1649,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Evans Lab": {
@@ -1009,6 +1781,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Hagerty Hall": {
@@ -1060,6 +1872,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        18
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Hayes Hall": {
@@ -1106,6 +1958,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Hitchcock Hall": {
@@ -1162,6 +2054,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Hopkins Hall": {
@@ -1208,6 +2140,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Independence Hall": {
@@ -1264,6 +2236,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Jennings Hall": {
@@ -1310,6 +2322,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Journalism Building": {
@@ -1356,6 +2408,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        24
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        24
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Knowlton Architecture Building": {
@@ -1402,6 +2494,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        10,
+        14
+       ]
+      ],
+      "tuesday": [
+       [
+        10,
+        14
+       ]
+      ],
+      "wednesday": [
+       [
+        10,
+        14
+       ]
+      ],
+      "thursday": [
+       [
+        10,
+        14
+       ]
+      ],
+      "friday": [
+       [
+        10,
+        14
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Kottman Hall": {
@@ -1448,6 +2580,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Lazenby Hall": {
@@ -1494,6 +2666,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "McPherson Lab": {
@@ -1540,6 +2752,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Mendenhall Lab": {
@@ -1586,6 +2838,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Orton Hall": {
@@ -1637,6 +2929,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        19
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        19
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        19
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        19
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Page Hall": {
@@ -1683,6 +3015,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Physical Activity and Educational Services": {
@@ -1734,6 +3106,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        5,
+        19
+       ]
+      ],
+      "tuesday": [
+       [
+        5,
+        19
+       ]
+      ],
+      "wednesday": [
+       [
+        5,
+        19
+       ]
+      ],
+      "thursday": [
+       [
+        5,
+        19
+       ]
+      ],
+      "friday": [
+       [
+        5,
+        19
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Pomerene Hall": {
@@ -1785,6 +3197,51 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        21.5
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        21.5
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        21.5
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        21.5
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        21.5
+       ]
+      ],
+      "saturday": [],
+      "sunday": [
+       [
+        16,
+        21.5
+       ]
+      ]
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Psychology Building": {
@@ -1831,6 +3288,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        20.5
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        20.5
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Ramseyer Hall": {
@@ -1882,6 +3379,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Schoenbaum Hall": {
@@ -1928,6 +3465,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Scott Lab": {
@@ -1974,6 +3551,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Smith Lab": {
@@ -2020,6 +3637,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Stillman Hall": {
@@ -2071,6 +3728,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Sullivant Hall": {
@@ -2127,6 +3824,46 @@
     ]
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Theatre, Film & Media Arts Building": {
@@ -2173,6 +3910,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "Townshend Hall": {
@@ -2219,6 +3996,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "University Hall": {
@@ -2265,6 +4082,46 @@
     "sunday": []
    },
    "followsCampusClosures": true,
+   "periods": [
+    {
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "weekly": {
+      "monday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "tuesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "wednesday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "thursday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "friday": [
+       [
+        7,
+        17
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    }
+   ],
    "extendedThrough": "2026-12-17"
   },
   "18th Avenue Library": {

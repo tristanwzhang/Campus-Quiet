@@ -140,6 +140,28 @@ SOURCE_URL = (
 # (content.osu.edu) rather than typed from a calendar page.
 TERM = ("2026-08-25", "2026-12-09")
 
+# The registrar publishes one of these pages per term and one for Winter Break, in the same layout. Their
+# hours are added as dated PERIODS, so the Autumn weekly pattern and its finals carry-over stay as they are.
+# Winter Break Classroom Pool Building Schedule 2026-2027, read 2026-12-10:
+#   "Winter Break: December 21, 2026 - January 10, 2027"; "University Holidays (no classes, offices closed):
+#   Dec 24, Dec 25, Dec 28-31 (Academic Winter Recess), Jan 1". Those dates carry a year and a dash after
+#   them, which parse_calendar() does not read, so they are typed here.
+_POOL = ("https://registrar.osu.edu/staff-resources/class-catalog-and-space/"
+         "classroom-pool-building-schedule/")
+WINTER_URL = _POOL + "winter-break-classroom-pool-building-schedule-2026-2027/"
+WINTER = ("2026-12-21", "2027-01-10")
+WINTER_CLOSED = ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"]
+# Spring 2027 was not posted on 2026-12-10 (404). The first run after it appears reads it, with no edit:
+# its own calendar lists supply the closures, and 2027-05-04 is the last final-examination day
+# (registrar.osu.edu academic calendar). Classes begin 2027-01-11.
+SPRING_URL = _POOL + "spring-2027-classroom-pool-building-schedule/"
+SPRING = ("2027-01-11", "2027-05-04")
+# From the registrar's academic calendar (5-year view, read 2026-12-10), true whether or not the Spring pool
+# page is up yet: MLK Day is "no classes, offices closed"; Spring Break is listed with no closure, so it is
+# "no classes" only, and the class-timetable fallback must say nothing rather than guess shut.
+SPRING_CLOSED_KNOWN = ["2027-01-18"]
+SPRING_CLASSES_OUT_KNOWN = [f"2027-03-{d}" for d in range(15, 20)]
+
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 
 # "Ag. Engineering (AE) | 590 Woody Hayes Drive"
@@ -187,14 +209,14 @@ MONTHS = {m: i for i, m in enumerate(
      "september", "october", "november", "december"], start=1)}
 
 
-def parse_calendar(lines):
+def parse_calendar(lines, term_start=None):
     """-> {'closed': [YYYY-MM-DD, ...], 'classesOut': [...]} from the page head.
 
     Dates are published without a year. The term start supplies it, and a month
     earlier than the term's own month means the following year, so a spring page
     reads correctly too.
     """
-    term_start = date.fromisoformat(TERM[0])
+    term_start = term_start or date.fromisoformat(TERM[0])
     found = {k: [] for k in CALENDAR_HEADINGS}
     key = None
     for line in lines:
@@ -528,6 +550,38 @@ def main():
             # too. Only the "offices closed" list shuts the doors.
             "followsCampusClosures": True,
         }
+
+    # Winter Break, and Spring once it is posted: the same page layout, added as dated periods.
+    later_notes = []
+    for url, span, fixed_closed in ((WINTER_URL, WINTER, WINTER_CLOSED), (SPRING_URL, SPRING, None)):
+        try:
+            wlines = page_lines(url)
+        except Exception as err:
+            later_notes.append(f"{url.rsplit('/', 2)[1]} not read: {type(err).__name__}")
+            continue
+        wparsed, _ = parse(wlines)
+        wcal = parse_calendar(wlines, date.fromisoformat(span[0]))
+        added = 0
+        for name, b in wparsed.items():
+            if sorted(b["weekly"]) != sorted(DAYS):
+                continue
+            entry = out.get(name)
+            if entry is None:
+                entry = out[name] = {
+                    "source": SOURCE_NAME, "sourceUrl": url, "code": b["code"], "address": b["address"],
+                    "valid": [span[0], span[0]], "weekly": {d: [] for d in DAYS},
+                    "followsCampusClosures": True,
+                }
+            entry.setdefault("periods", []).append(
+                {"start": span[0], "end": span[1], "weekly": {d: b["weekly"][d] for d in DAYS}})
+            added += 1
+        for key, extra in (("closed", fixed_closed or wcal["closed"]), ("classesOut", wcal["classesOut"])):
+            calendar[key] = sorted(set(calendar[key]) | set(extra))
+        print(f"{url.rsplit('/', 2)[1]}: {added} buildings added as dated periods")
+    calendar["closed"] = sorted(set(calendar["closed"]) | set(SPRING_CLOSED_KNOWN))
+    calendar["classesOut"] = sorted(set(calendar["classesOut"]) | set(SPRING_CLASSES_OUT_KNOWN))
+    for note in later_notes:
+        print("  note:", note)
 
     # Key on whatever name the class data already uses for this code, so the two
     # files join. Ohio State's class API calls the union "Ohio Union, New" and
