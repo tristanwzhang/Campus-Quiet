@@ -2782,7 +2782,9 @@ function renderBrowseRooms(body, title, sub, back, seatWheels = true) {
   } else if (CAMPUS_CONTENT.classroomHours) {
     html += '<div class="browse-foot">General-purpose classrooms only, from the registrar\'s class schedule. '
           + 'Free means no class is scheduled; an event can still be booked in one.</div>';
-  } else html += '<div class="browse-foot">From the registrar\'s class schedule. A room with no class '
+  } else if (document.documentElement.dataset.campus === 'osu') html += '<div class="browse-foot">General assignment classrooms only (the ones the Registrar schedules centrally), '
+             + 'from the class schedule. A room with no class may still be locked, or booked for an event.</div>';
+  else html += '<div class="browse-foot">From the registrar\'s class schedule. A room with no class '
              + 'may still be locked — this says nobody is timetabled in it.</div>';
   body.innerHTML = html;
   body.scrollTop = 0;

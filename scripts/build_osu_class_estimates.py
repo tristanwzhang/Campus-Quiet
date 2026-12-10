@@ -387,6 +387,14 @@ def main():
     print(f"rooms written:     {len(rooms)} in {len(by_building)} buildings "
           f"-> {ROOMS_FILE.relative_to(ROOT)}")
 
+    # Keep only the Registrar's general assignment classrooms (see build_osu_ga.py).
+    from build_osu_ga import GA_FILE, apply_to_rooms_file
+    if GA_FILE.exists():
+        kept, dropped = apply_to_rooms_file(ROOMS_FILE, "spring2027" if "spring" in TERM_LABEL else "autumn2026")
+        print(f"rooms filtered to general assignment classrooms: kept {kept}, left out {dropped}")
+    else:
+        print("!! data/osu/ga_rooms.json missing -- run scripts/build_osu_ga.py", file=sys.stderr)
+
     if skipped_venues:
         print(f"not a study space, left out: {', '.join(sorted(skipped_venues))}")
     joined = sum(1 for e in buildings.values() if e["hasHours"])
