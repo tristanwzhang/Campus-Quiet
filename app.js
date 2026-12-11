@@ -4065,6 +4065,28 @@ function placeMissingBuildings() {
 // tiles, "Knowlton Architecture Building" in the class schedule. The register
 // publishes both, so join through it rather than guessing at the names.
 let registerNameIndex = null;
+// The same idea as the register join, but against the names this app already
+// knows — so a building keeps matching when OpenStreetMap edits its name in a
+// way that doesn't change which building it is. A normalised name that means
+// two buildings means nothing, so it is dropped rather than guessed at.
+let knownNameIndex = null;
+function knownNames() {
+  if (knownNameIndex) return knownNameIndex;
+  knownNameIndex = new Map();
+  const ambiguous = new Set();
+  for (const name of knownBuildings()) {
+    const key = normaliseName(name);
+    if (!key || ambiguous.has(key)) continue;
+    if (knownNameIndex.has(key) && knownNameIndex.get(key) !== name) {
+      knownNameIndex.delete(key);
+      ambiguous.add(key);
+      continue;
+    }
+    knownNameIndex.set(key, name);
+  }
+  return knownNameIndex;
+}
+
 function registerNames() {
   if (registerNameIndex) return registerNameIndex;
   registerNameIndex = new Map();
@@ -4096,7 +4118,11 @@ function registerNames() {
 function normaliseName(name) {
   return String(name)
     .toLowerCase()
-    .replace(/\s*\(\d+\)\s*$/, '')   // the register suffixes its own file number
+    // Drop a trailing bracket, not just the register's own file number.
+    // Illinois' dining hall was "Student Dining and Residential Programs
+    // (SDRP)" until OpenStreetMap dropped the "(SDRP)"; after that it matched
+    // nothing, counted as unclaimed, and the rule below hid it entirely.
+    .replace(/\s*\([^)]*\)\s*$/, '')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
 }
@@ -4182,6 +4208,7 @@ function claimTileBuildings(tile) {
 
     let name = tileName && known.has(tileName) ? tileName : null;
     if (!name && tileName) name = join.get(normaliseName(tileName)) ?? null;
+    if (!name && tileName) name = knownNames().get(normaliseName(tileName)) ?? null;
     // A block carrying no name of its own can't contradict one: if it stands
     // inside a footprint the university publishes, that is what it is.
     if (!name && !tileName && lon != null) name = footprintAt(lon, lat) ?? complexAt(lon, lat);
