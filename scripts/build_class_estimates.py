@@ -129,6 +129,10 @@ BUILDING_ALIASES = {
 }
 
 
+def norm_room(n):
+    return re.sub(r"^0+(?=.)", "", n.strip().upper())
+
+
 def get(url, tries=3):
     for attempt in range(tries):
         try:
@@ -175,9 +179,55 @@ def subject_meetings(term, subject):
         end = parse_time(meeting.findtext("end"))
         type_el = meeting.find("type")
         code = type_el.get("code") if type_el is not None else ""
+        room = (meeting.findtext("roomNumber") or "").strip()
         if building and days and start is not None and end is not None and end > start:
-            meetings.append((building, code, days, start, end))
+            meetings.append((building, code, days, start, end, room))
     return meetings
+
+
+def merge(spans):
+    """Overlapping or touching class slots in one room become one stretch."""
+    out = []
+    for a, b in sorted(spans):
+        if out and a <= out[-1][1]:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    return [[round(a, 3), round(b, 3)] for a, b in out]
+
+
+def write_rooms(room_busy, suffix, term):
+    """data/rooms<suffix>.json: only the Registrar's general assignment classrooms, each with the
+    hours a class has it, so the app can say which are free. See build_illinois_ga.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from build_illinois_ga import GA_FILE, NOTE
+    if not GA_FILE.exists():
+        print("!! data/ga_rooms.json missing -- run scripts/build_illinois_ga.py", file=sys.stderr)
+        return
+    roster = json.loads(GA_FILE.read_text())["buildings"]
+    buildings, missing = {}, []
+    on_map = set(BUILDING_ALIASES.values())
+    for name, b in sorted(roster.items()):
+        if name not in on_map:   # Library, Krannert Art Museum: no confident building on the map
+            continue
+        rooms = {}
+        for room, info in b["rooms"].items():
+            days = room_busy.get((name, room), {})
+            rooms[f"{b['code']}{room}"] = {"capacity": info["capacity"],
+                                           "busy": {d: merge(v) for d, v in days.items()}}
+        entry = {"code": b["code"], "rooms": rooms}
+        buildings[name] = entry
+        if not any(room_busy.get((name, r)) for r in b["rooms"]):
+            missing.append(name)
+    (DATA_DIR / f"rooms{suffix}.json").write_text(json.dumps({
+        "term": term, "campus": "Illinois", "gpc_only": True,
+        "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "note": NOTE, "buildings": buildings}, indent=1) + "\n")
+    rooms_n = sum(len(b["rooms"]) for b in buildings.values())
+    with_class = sum(1 for b in buildings.values() for r in b["rooms"].values() if r["busy"])
+    print(f"rooms: {rooms_n} general assignment rooms, {with_class} with a class this term")
+    if missing:
+        print(f"!! no class matched any room in: {', '.join(missing)}  (building names don't join?)", file=sys.stderr)
 
 
 def main():
@@ -202,13 +252,20 @@ def main():
     # hours[osm_building][weekday][hour] = weighted count of meetings in progress
     hours = defaultdict(lambda: defaultdict(lambda: [0.0] * 24))
     unmatched = defaultdict(int)
+    room_busy = defaultdict(lambda: defaultdict(list))   # (building, room) -> day -> [(start, end)]
 
-    for building, code, days, start, end in all_meetings:
+    for building, code, days, start, end, room in all_meetings:
         mapped = BUILDING_ALIASES.get(building)
         if not mapped:
             unmatched[building] += 1
             continue
         weight = TYPE_WEIGHTS.get(code, DEFAULT_WEIGHT)
+        # Rooms are about who has a seat, not how busy the building is, so a class counts here
+        # whatever its weight (online sections have no room and drop out below).
+        if room:
+            for letter in days:
+                if letter in DAY_LETTERS:
+                    room_busy[(mapped, norm_room(room))][DAY_LETTERS[letter]].append((start / 60, end / 60))
         if weight == 0:
             continue
         for letter in days:
@@ -233,6 +290,8 @@ def main():
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     (DATA_DIR / f"class_activity{args.suffix}.json").write_text(json.dumps(out, indent=2))
+
+    write_rooms(room_busy, args.suffix, args.term)
 
     lines = [f"{count:5d} meetings  {name}" for name, count in
              sorted(unmatched.items(), key=lambda kv: -kv[1])]

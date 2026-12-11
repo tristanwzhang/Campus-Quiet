@@ -1,0 +1,1447 @@
+{
+ "built_at": "2026-12-11T01:14:07+00:00",
+ "source": "https://registrar.illinois.edu/faculty-staff/course-catalog-and-scheduling/classroom-capacities/",
+ "buildings": {
+  "Architecture Building": {
+   "code": "ARCH",
+   "rooms": {
+    "120": {
+     "capacity": 130,
+     "type": "Theater"
+    },
+    "301": {
+     "capacity": 21,
+     "type": "Movable Tables & Chairs"
+    },
+    "302": {
+     "capacity": 51,
+     "type": "Theater"
+    }
+   }
+  },
+  "Armory": {
+   "code": "ARMRY",
+   "rooms": {
+    "101": {
+     "capacity": 206,
+     "type": "Theater"
+    },
+    "134": {
+     "capacity": 35,
+     "type": "Gather"
+    },
+    "136": {
+     "capacity": 34,
+     "type": "Movable Tablet Armchairs"
+    },
+    "137": {
+     "capacity": 37,
+     "type": "Movable Tablet Armchairs"
+    },
+    "143": {
+     "capacity": 39,
+     "type": "Movable Tablet Armchairs"
+    },
+    "144": {
+     "capacity": 37,
+     "type": "Movable Tablet Armchairs"
+    },
+    "145": {
+     "capacity": 37,
+     "type": "Movable Tablet Armchairs"
+    },
+    "147": {
+     "capacity": 46,
+     "type": "Theater"
+    },
+    "148": {
+     "capacity": 47,
+     "type": "Movable Tablet Armchairs"
+    },
+    "241": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "242": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "243": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "331": {
+     "capacity": 60,
+     "type": "Movable Tablet Armchairs"
+    },
+    "333": {
+     "capacity": 70,
+     "type": "Movable Tablet Armchairs"
+    },
+    "370": {
+     "capacity": 46,
+     "type": "Movable Tablet Armchairs"
+    },
+    "384": {
+     "capacity": 53,
+     "type": "Movable Tablet Armchairs"
+    },
+    "386": {
+     "capacity": 53,
+     "type": "Movable Tablet Armchairs"
+    },
+    "428": {
+     "capacity": 30,
+     "type": "Group Share"
+    },
+    "429": {
+     "capacity": 40,
+     "type": "Movable Tablet Armchairs"
+    },
+    "430": {
+     "capacity": 40,
+     "type": "Movable Tablet Armchairs"
+    },
+    "432": {
+     "capacity": 60,
+     "type": "Group Share"
+    }
+   }
+  },
+  "Animal Sciences Laboratory": {
+   "code": "ASL",
+   "rooms": {
+    "107": {
+     "capacity": 40,
+     "type": "Moveable Tablet Armchairs"
+    },
+    "131": {
+     "capacity": 72,
+     "type": "Group Share"
+    },
+    "150": {
+     "capacity": 195,
+     "type": "Theater"
+    }
+   }
+  },
+  "Bevier Hall": {
+   "code": "BEV",
+   "rooms": {
+    "103": {
+     "capacity": 40,
+     "type": "Movable Tablet Armchairs"
+    },
+    "108": {
+     "capacity": 60,
+     "type": "Turn and Talk"
+    },
+    "132": {
+     "capacity": 86,
+     "type": "Movable Tablet Armchairs"
+    },
+    "166": {
+     "capacity": 72,
+     "type": "Movable Tablet Armchairs"
+    },
+    "180": {
+     "capacity": 222,
+     "type": "Theater"
+    },
+    "242": {
+     "capacity": 43,
+     "type": "Movable Tablet Armchairs"
+    },
+    "393": {
+     "capacity": 42,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Burrill Hall": {
+   "code": "BUR",
+   "rooms": {
+    "124": {
+     "capacity": 132,
+     "type": "Theater"
+    },
+    "136": {
+     "capacity": 31,
+     "type": "Movable Tablet Armchairs"
+    },
+    "140": {
+     "capacity": 64,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Campus Instructional Facility": {
+   "code": "CIF",
+   "rooms": {
+    "18": {
+     "capacity": 36,
+     "type": "Group Share"
+    },
+    "27/1025": {
+     "capacity": 483,
+     "type": "Theater"
+    },
+    "35": {
+     "capacity": 232,
+     "type": "Group Share"
+    },
+    "36": {
+     "capacity": 24,
+     "type": "Gather"
+    },
+    "1035": {
+     "capacity": 56,
+     "type": "Gather"
+    },
+    "2018": {
+     "capacity": 44,
+     "type": "Turn and Talk"
+    },
+    "2025": {
+     "capacity": 24,
+     "type": "Gather"
+    },
+    "2035": {
+     "capacity": 187,
+     "type": "Classroom-in-the-round"
+    },
+    "2036": {
+     "capacity": 40,
+     "type": "Gather"
+    },
+    "2039": {
+     "capacity": 72,
+     "type": "Gather"
+    },
+    "3018": {
+     "capacity": 44,
+     "type": "Turn and Talk"
+    },
+    "3025": {
+     "capacity": 80,
+     "type": "Turn and Talk"
+    },
+    "3031": {
+     "capacity": 174,
+     "type": "Tiered Pods"
+    },
+    "3038": {
+     "capacity": 40,
+     "type": "Gather"
+    },
+    "3039": {
+     "capacity": 300,
+     "type": "Turn and Talk"
+    },
+    "4018": {
+     "capacity": 36,
+     "type": "Gather"
+    },
+    "4025": {
+     "capacity": 112,
+     "type": "Turn and Talk"
+    },
+    "4029": {
+     "capacity": 144,
+     "type": "Gather"
+    },
+    "4031": {
+     "capacity": 90,
+     "type": "Gather"
+    },
+    "4035": {
+     "capacity": 54,
+     "type": "Gather"
+    },
+    "4036": {
+     "capacity": 36,
+     "type": "Gather"
+    },
+    "4039": {
+     "capacity": 64,
+     "type": "Turn and Talk"
+    }
+   }
+  },
+  "Chemistry Annex": {
+   "code": "CA",
+   "rooms": {
+    "1024": {
+     "capacity": 137,
+     "type": "Theater"
+    }
+   }
+  },
+  "Ceramics Building": {
+   "code": "CB",
+   "rooms": {
+    "214": {
+     "capacity": 24,
+     "type": "Gather"
+    },
+    "218": {
+     "capacity": 94,
+     "type": "Theater"
+    }
+   }
+  },
+  "Digital Computer Laboratory": {
+   "code": "DCL",
+   "rooms": {
+    "1310": {
+     "capacity": 102,
+     "type": "Theater"
+    },
+    "1320": {
+     "capacity": 201,
+     "type": "Tiered"
+    }
+   }
+  },
+  "Davenport Hall": {
+   "code": "DH",
+   "rooms": {
+    "113": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "132": {
+     "capacity": 34,
+     "type": "Movable Tablet Armchairs"
+    },
+    "136": {
+     "capacity": 36,
+     "type": "Movable Tablet Armchairs"
+    },
+    "169": {
+     "capacity": 36,
+     "type": "Movable Tablet Armchairs"
+    },
+    "212": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "214": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "215": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    },
+    "312": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "313": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "329": {
+     "capacity": 42,
+     "type": "Movable Tablet Armchairs"
+    },
+    "336": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "David Kinley Hall": {
+   "code": "DKH",
+   "rooms": {
+    "106": {
+     "capacity": 29,
+     "type": "Movable Tablet Armchairs"
+    },
+    "108": {
+     "capacity": 29,
+     "type": "Movable Tablet Armchairs"
+    },
+    "111": {
+     "capacity": 29,
+     "type": "Movable Tablet Armchairs"
+    },
+    "113": {
+     "capacity": 41,
+     "type": "Movable Tablet Armchairs"
+    },
+    "114": {
+     "capacity": 270,
+     "type": "Theater"
+    },
+    "115": {
+     "capacity": 33,
+     "type": "Movable Tablet Armchairs"
+    },
+    "119": {
+     "capacity": 65,
+     "type": "Theater"
+    },
+    "123": {
+     "capacity": 66,
+     "type": "Theater"
+    },
+    "125": {
+     "capacity": 41,
+     "type": "Movable Tablet Armchairs"
+    },
+    "206": {
+     "capacity": 28,
+     "type": "Movable Tablet Armchairs"
+    },
+    "209": {
+     "capacity": 40,
+     "type": "Movable Tablet Armchairs"
+    },
+    "212": {
+     "capacity": 27,
+     "type": "Movable Tablet Armchairs"
+    },
+    "215": {
+     "capacity": 42,
+     "type": "Movable Tablet Armchairs"
+    },
+    "215B": {
+     "capacity": 42,
+     "type": "Movable Tablet Armchairs"
+    },
+    "219": {
+     "capacity": 27,
+     "type": "Movable Tablet Armchairs"
+    },
+    "222": {
+     "capacity": 27,
+     "type": "Movable Tablet Armchairs"
+    },
+    "223": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "307": {
+     "capacity": 31,
+     "type": "Movable Tablet Armchairs"
+    },
+    "310": {
+     "capacity": 35,
+     "type": "Movable Tablet Armchairs"
+    },
+    "312": {
+     "capacity": 35,
+     "type": "Movable Tablet Armchairs"
+    },
+    "317": {
+     "capacity": 58,
+     "type": "Turn and Talk"
+    },
+    "322": {
+     "capacity": 28,
+     "type": "Movable Tablet Armchairs"
+    },
+    "325": {
+     "capacity": 35,
+     "type": "Movable Tablet Armchairs"
+    },
+    "326": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "English Building": {
+   "code": "EB",
+   "rooms": {
+    "29": {
+     "capacity": 24,
+     "type": "Gather"
+    },
+    "36": {
+     "capacity": 29,
+     "type": "Movable Tablet Armchairs"
+    },
+    "44": {
+     "capacity": 24,
+     "type": "Moveable Tables & Chairs"
+    },
+    "69": {
+     "capacity": 32,
+     "type": "Gather"
+    },
+    "104": {
+     "capacity": 35,
+     "type": "Movable Tablet Armchairs"
+    },
+    "108": {
+     "capacity": 46,
+     "type": "Movable Tablet Armchairs"
+    },
+    "113": {
+     "capacity": 18,
+     "type": "Moveable Tables & Chairs"
+    },
+    "115": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "119": {
+     "capacity": 31,
+     "type": "Movable Tablet Armchairs"
+    },
+    "123": {
+     "capacity": 18,
+     "type": "Moveable Tables & Chairs"
+    },
+    "125": {
+     "capacity": 18,
+     "type": "Moveable Tables & Chairs"
+    },
+    "127": {
+     "capacity": 23,
+     "type": "Movable Tablet Armchairs"
+    },
+    "131": {
+     "capacity": 31,
+     "type": "Movable Tablet Armchairs"
+    },
+    "135": {
+     "capacity": 18,
+     "type": "Moveable Tables & Chairs"
+    },
+    "149": {
+     "capacity": 23,
+     "type": "Gather"
+    },
+    "150": {
+     "capacity": 38,
+     "type": "Movable Tablet Armchairs"
+    },
+    "156": {
+     "capacity": 21,
+     "type": "Movable Tablet Armchairs"
+    },
+    "160": {
+     "capacity": 101,
+     "type": "Theater"
+    },
+    "259": {
+     "capacity": 62,
+     "type": "Movable Tablet Armchairs"
+    },
+    "303": {
+     "capacity": 36,
+     "type": "Movable Tablet Armchairs"
+    },
+    "307": {
+     "capacity": 14,
+     "type": "Movable Tablet Armchairs"
+    },
+    "309": {
+     "capacity": 20,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Education Building": {
+   "code": "EDUC",
+   "rooms": {
+    "2": {
+     "capacity": 126,
+     "type": "Theater"
+    },
+    "37": {
+     "capacity": 32,
+     "type": "Moveable Tables & Chairs"
+    },
+    "162": {
+     "capacity": 43,
+     "type": "Movable Tablet Armchairs"
+    },
+    "166": {
+     "capacity": 45,
+     "type": "Turn and Talk"
+    },
+    "323": {
+     "capacity": 40,
+     "type": "Moveable Tables & Chairs"
+    },
+    "382": {
+     "capacity": 25,
+     "type": "Moveable Tables & Chairs"
+    },
+    "385": {
+     "capacity": 30,
+     "type": "Moveable Tables & Chairs"
+    },
+    "389": {
+     "capacity": 23,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Engineering Hall": {
+   "code": "EH",
+   "rooms": {
+    "106B1": {
+     "capacity": 72,
+     "type": "Theater"
+    },
+    "106B3": {
+     "capacity": 40,
+     "type": "Movable Tablet Armchairs"
+    },
+    "106B6": {
+     "capacity": 32,
+     "type": "Movable Tablet Armchairs"
+    },
+    "106B8": {
+     "capacity": 72,
+     "type": "Theater"
+    }
+   }
+  },
+  "Everitt Laboratory": {
+   "code": "EVRT",
+   "rooms": {
+    "1302": {
+     "capacity": 108,
+     "type": "Group Share"
+    },
+    "1306": {
+     "capacity": 105,
+     "type": "Tiered Pods"
+    },
+    "2101": {
+     "capacity": 63,
+     "type": "Group Share"
+    },
+    "2233": {
+     "capacity": 72,
+     "type": "Gather"
+    },
+    "2310": {
+     "capacity": 116,
+     "type": "Turn and Talk"
+    },
+    "3117": {
+     "capacity": 44,
+     "type": "Gather"
+    },
+    "3217": {
+     "capacity": 45,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Foellinger Auditorium": {
+   "code": "FA",
+   "rooms": {
+    "AUD": {
+     "capacity": 750,
+     "type": "Theater"
+    }
+   }
+  },
+  "Gregory Hall": {
+   "code": "GH",
+   "rooms": {
+    "100": {
+     "capacity": 218,
+     "type": "Theater"
+    },
+    "111": {
+     "capacity": 38,
+     "type": "Movable Tablet Armchairs"
+    },
+    "112": {
+     "capacity": 320,
+     "type": "Theater"
+    },
+    "205": {
+     "capacity": 27,
+     "type": "Movable Tablet Armchairs"
+    },
+    "207": {
+     "capacity": 25,
+     "type": "Movable Tablet Armchairs"
+    },
+    "213": {
+     "capacity": 149,
+     "type": "Theater"
+    },
+    "215": {
+     "capacity": 41,
+     "type": "Moveable Tables & Chairs"
+    },
+    "217": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "219": {
+     "capacity": 40,
+     "type": "Movable Tablet Armchairs"
+    },
+    "221": {
+     "capacity": 25,
+     "type": "Movable Tablet Armchairs"
+    },
+    "223": {
+     "capacity": 95,
+     "type": "Theater"
+    },
+    "307": {
+     "capacity": 40,
+     "type": "Movable Tablet Armchairs"
+    },
+    "311": {
+     "capacity": 35,
+     "type": "Movable Tablet Armchairs"
+    },
+    "313": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "315": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "317": {
+     "capacity": 37,
+     "type": "Movable Tablet Armchairs"
+    },
+    "319": {
+     "capacity": 94,
+     "type": "Theater"
+    },
+    "321": {
+     "capacity": 48,
+     "type": "Movable Tablet Armchairs"
+    },
+    "325": {
+     "capacity": 17,
+     "type": "Movable Tablet Armchairs"
+    },
+    "327": {
+     "capacity": 27,
+     "type": "Movable Tablet Armchairs"
+    },
+    "329": {
+     "capacity": 26,
+     "type": "Movable Tablet Armchairs"
+    },
+    "331": {
+     "capacity": 27,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Henry Administration Building": {
+   "code": "HAB",
+   "rooms": {
+    "137": {
+     "capacity": 36,
+     "type": "Movable Tablet Armchairs"
+    },
+    "138": {
+     "capacity": 48,
+     "type": "Movable Tablet Armchairs"
+    },
+    "140": {
+     "capacity": 36,
+     "type": "Movable Tablet Armchairs"
+    },
+    "142": {
+     "capacity": 24,
+     "type": "Moveable Tables & Chairs"
+    },
+    "143": {
+     "capacity": 36,
+     "type": "Movable Tablet Armchairs"
+    },
+    "148": {
+     "capacity": 24,
+     "type": "Moveable Tables & Chairs"
+    },
+    "149": {
+     "capacity": 36,
+     "type": "Movable Tablet Armchairs"
+    },
+    "152": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    },
+    "154": {
+     "capacity": 24,
+     "type": "Moveable Tables & Chairs"
+    },
+    "156": {
+     "capacity": 48,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Huff Hall": {
+   "code": "HUFF",
+   "rooms": {
+    "112": {
+     "capacity": 141,
+     "type": "Theater"
+    },
+    "209": {
+     "capacity": 44,
+     "type": "Group Share"
+    }
+   }
+  },
+  "Krannert Art Museum": {
+   "code": "KAM",
+   "rooms": {
+    "62": {
+     "capacity": 146,
+     "type": "Theater"
+    }
+   }
+  },
+  "Lincoln Hall": {
+   "code": "LH",
+   "rooms": {
+    "1000": {
+     "capacity": 113,
+     "type": "Theater"
+    },
+    "1002": {
+     "capacity": 92,
+     "type": "Theater"
+    },
+    "1020": {
+     "capacity": 16,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1022": {
+     "capacity": 32,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1024": {
+     "capacity": 28,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1026": {
+     "capacity": 21,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1027": {
+     "capacity": 37,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1028": {
+     "capacity": 32,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1051": {
+     "capacity": 25,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1057": {
+     "capacity": 25,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1060": {
+     "capacity": 32,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1062": {
+     "capacity": 21,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1064": {
+     "capacity": 29,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1065": {
+     "capacity": 37,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1066": {
+     "capacity": 32,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1068": {
+     "capacity": 17,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1090": {
+     "capacity": 92,
+     "type": "Theater"
+    },
+    "1092": {
+     "capacity": 113,
+     "type": "Theater"
+    },
+    "THEAT": {
+     "capacity": 623,
+     "type": "Theater"
+    }
+   }
+  },
+  "Library": {
+   "code": "LIB",
+   "rooms": {
+    "66": {
+     "capacity": 223,
+     "type": "Theater"
+    }
+   }
+  },
+  "Literatures, Cultures & Linguistics Building": {
+   "code": "LCLB",
+   "rooms": {
+    "1018": {
+     "capacity": 13,
+     "type": "Moveable Tables & Chairs"
+    },
+    "1022": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1024": {
+     "capacity": 15,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1030": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1032": {
+     "capacity": 15,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1038": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1040": {
+     "capacity": 15,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1046": {
+     "capacity": 14,
+     "type": "Moveable Tables & Chairs"
+    },
+    "1048": {
+     "capacity": 15,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1110": {
+     "capacity": 15,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1112": {
+     "capacity": 14,
+     "type": "Moveable Tables & Chairs"
+    },
+    "1118": {
+     "capacity": 15,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1120": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1126": {
+     "capacity": 15,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1128": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1134": {
+     "capacity": 15,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1136": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "1140": {
+     "capacity": 13,
+     "type": "Moveable Tables & Chairs"
+    },
+    "G18": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    },
+    "G20": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "G24": {
+     "capacity": 31,
+     "type": "Movable Tablet Armchairs"
+    },
+    "G30": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "G32": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "G36": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "G46": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "G48": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Loomis Laboratory of Physics": {
+   "code": "LMS",
+   "rooms": {
+    "136": {
+     "capacity": 54,
+     "type": "Gather"
+    },
+    "137": {
+     "capacity": 29,
+     "type": "Gather"
+    },
+    "139": {
+     "capacity": 29,
+     "type": "Gather"
+    },
+    "141": {
+     "capacity": 283,
+     "type": "Theater"
+    },
+    "143": {
+     "capacity": 29,
+     "type": "Gather"
+    },
+    "144": {
+     "capacity": 92,
+     "type": "Theater"
+    },
+    "147": {
+     "capacity": 30,
+     "type": "Moveable Tables & Chairs"
+    },
+    "151": {
+     "capacity": 202,
+     "type": "Theater"
+    },
+    "158": {
+     "capacity": 54,
+     "type": "Gather"
+    }
+   }
+  },
+  "Sidney Lu Mechanical Engineering Building": {
+   "code": "LUMEB",
+   "rooms": {
+    "1043": {
+     "capacity": 48,
+     "type": "Gather"
+    },
+    "1047": {
+     "capacity": 41,
+     "type": "Movable Tablet Armchairs"
+    },
+    "2055": {
+     "capacity": 84,
+     "type": "Theater"
+    },
+    "2100": {
+     "capacity": 144,
+     "type": "Moveable Tables & Chairs"
+    },
+    "2200": {
+     "capacity": 48,
+     "type": "Fixed Tables & Chairs"
+    },
+    "3101": {
+     "capacity": 72,
+     "type": "Moveable Tables & Chairs"
+    }
+   }
+  },
+  "Mumford Hall": {
+   "code": "MH",
+   "rooms": {
+    "103": {
+     "capacity": 215,
+     "type": "Theater"
+    },
+    "313": {
+     "capacity": 48,
+     "type": "Movable Tablet Armchairs"
+    },
+    "320": {
+     "capacity": 34,
+     "type": "Movable Tablet Armchairs"
+    },
+    "316N": {
+     "capacity": 27,
+     "type": "Movable Tablet Armchairs"
+    },
+    "316S": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Medical Sciences Building": {
+   "code": "MSB",
+   "rooms": {
+    "274": {
+     "capacity": 142,
+     "type": "Theater"
+    }
+   }
+  },
+  "Materials Science & Engineering Building": {
+   "code": "MSEB",
+   "rooms": {
+    "100": {
+     "capacity": 260,
+     "type": "Theater"
+    },
+    "119": {
+     "capacity": 99,
+     "type": "Theater"
+    },
+    "305": {
+     "capacity": 48,
+     "type": "Movable Tablet Armchairs"
+    },
+    "4101": {
+     "capacity": 48,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Natural History Building": {
+   "code": "NHB",
+   "rooms": {
+    "2078": {
+     "capacity": 38,
+     "type": "Gather"
+    },
+    "2079": {
+     "capacity": 312,
+     "type": "Theater"
+    }
+   }
+  },
+  "Noyes Laboratory": {
+   "code": "NOYES",
+   "rooms": {
+    "100": {
+     "capacity": 342,
+     "type": "Theater"
+    },
+    "157": {
+     "capacity": 72,
+     "type": "Turn and Talk"
+    },
+    "161": {
+     "capacity": 82,
+     "type": "Theater"
+    },
+    "162": {
+     "capacity": 33,
+     "type": "Movable Tablet Armchairs"
+    },
+    "163": {
+     "capacity": 48,
+     "type": "Theater"
+    },
+    "164": {
+     "capacity": 32,
+     "type": "Movable Tablet Armchairs"
+    },
+    "165": {
+     "capacity": 66,
+     "type": "Theater"
+    },
+    "203": {
+     "capacity": 30,
+     "type": "Gather"
+    },
+    "204": {
+     "capacity": 30,
+     "type": "Gather"
+    },
+    "217": {
+     "capacity": 112,
+     "type": "Theater"
+    },
+    "300": {
+     "capacity": 30,
+     "type": "Gather"
+    },
+    "301": {
+     "capacity": 30,
+     "type": "Gather"
+    },
+    "303": {
+     "capacity": 25,
+     "type": "Gather"
+    },
+    "304": {
+     "capacity": 38,
+     "type": "Gather"
+    }
+   }
+  },
+  "National Soybean Research Center": {
+   "code": "NSRC",
+   "rooms": {
+    "149": {
+     "capacity": 249,
+     "type": "Theater"
+    }
+   }
+  },
+  "Psychology Building": {
+   "code": "PSYCH",
+   "rooms": {
+    "11": {
+     "capacity": 30,
+     "type": "Group Share"
+    },
+    "17": {
+     "capacity": 48,
+     "type": "Moveable Tables & Chairs"
+    },
+    "21": {
+     "capacity": 24,
+     "type": "Movable Tablet Armchairs"
+    },
+    "23": {
+     "capacity": 167,
+     "type": "Theater"
+    },
+    "29": {
+     "capacity": 30,
+     "type": "Movable Tablet Armchairs"
+    },
+    "31": {
+     "capacity": 56,
+     "type": "Movable Tablet Armchairs"
+    },
+    "32": {
+     "capacity": 80,
+     "type": "Moveable Tables & Chairs"
+    },
+    "207": {
+     "capacity": 40,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Roger Adams Laboratory": {
+   "code": "RAL",
+   "rooms": {
+    "116": {
+     "capacity": 183,
+     "type": "Theater"
+    }
+   }
+  },
+  "Speech and Hearing Science Building": {
+   "code": "SHS",
+   "rooms": {
+    "110": {
+     "capacity": 48,
+     "type": "Moveable Tables & Chairs"
+    }
+   }
+  },
+  "Siebel Center for Computer Science": {
+   "code": "SIEBL",
+   "rooms": {
+    "1302": {
+     "capacity": 48,
+     "type": "Moveable Tables & Chairs"
+    },
+    "1304": {
+     "capacity": 46,
+     "type": "Moveable Tables & Chairs"
+    },
+    "1404": {
+     "capacity": 200,
+     "type": "Tiered"
+    }
+   }
+  },
+  "Graduate School of Library and Information Science": {
+   "code": "SISB",
+   "rooms": {
+    "13": {
+     "capacity": 23,
+     "type": "Movable Tablet Armchairs"
+    },
+    "109": {
+     "capacity": 21,
+     "type": "Movable Tablet Armchairs"
+    }
+   }
+  },
+  "Steven S. Wymer Hall": {
+   "code": "SWH",
+   "rooms": {
+    "1010": {
+     "capacity": 60,
+     "type": "Turn and Talk"
+    },
+    "1020": {
+     "capacity": 80,
+     "type": "Turn and Talk"
+    },
+    "1060": {
+     "capacity": 60,
+     "type": "Turn and Talk"
+    },
+    "1100": {
+     "capacity": 200,
+     "type": "Tiered"
+    },
+    "2010": {
+     "capacity": 60,
+     "type": "Gather"
+    },
+    "2020": {
+     "capacity": 80,
+     "type": "Turn and Talk"
+    },
+    "2060": {
+     "capacity": 60,
+     "type": "Gather"
+    }
+   }
+  },
+  "Transportation Building": {
+   "code": "TB",
+   "rooms": {
+    "101": {
+     "capacity": 67,
+     "type": "Theater"
+    },
+    "103": {
+     "capacity": 92,
+     "type": "Theater"
+    },
+    "112": {
+     "capacity": 90,
+     "type": "Theater"
+    },
+    "114": {
+     "capacity": 88,
+     "type": "Theater"
+    },
+    "203": {
+     "capacity": 32,
+     "type": "Movable Tablet Armchairs"
+    },
+    "204": {
+     "capacity": 25,
+     "type": "Movable Tablet Armchairs"
+    },
+    "206": {
+     "capacity": 24,
+     "type": "Seminar Table & Moveable Chairs"
+    }
+   }
+  },
+  "Turner Hall": {
+   "code": "TH",
+   "rooms": {
+    "W109": {
+     "capacity": 90,
+     "type": "Fixed Tables & Moveable Chairs"
+    },
+    "W115": {
+     "capacity": 40,
+     "type": "Moveable Tables & Chairs"
+    },
+    "W203": {
+     "capacity": 48,
+     "type": "Moveable Tables & Chairs"
+    }
+   }
+  },
+  "Temple Hoyne Buell Hall": {
+   "code": "THBH",
+   "rooms": {
+    "134": {
+     "capacity": 240,
+     "type": "Theater"
+    }
+   }
+  },
+  "Wohlers Hall": {
+   "code": "WOHLR",
+   "rooms": {
+    "130": {
+     "capacity": 46,
+     "type": "Tiered"
+    },
+    "138": {
+     "capacity": 20,
+     "type": "Movable Tablet Armchairs"
+    },
+    "141": {
+     "capacity": 306,
+     "type": "Theater"
+    },
+    "152": {
+     "capacity": 52,
+     "type": "Moveable Tables & Chairs"
+    },
+    "166": {
+     "capacity": 46,
+     "type": "Tiered"
+    },
+    "170": {
+     "capacity": 21,
+     "type": "Moveable Tablet Armchairs"
+    },
+    "174": {
+     "capacity": 18,
+     "type": "Moveable Tables & Chairs"
+    },
+    "226": {
+     "capacity": 46,
+     "type": "Tiered"
+    },
+    "236": {
+     "capacity": 21,
+     "type": "Moveable Tablet Armchairs"
+    },
+    "241": {
+     "capacity": 68,
+     "type": "Tiered"
+    },
+    "243": {
+     "capacity": 68,
+     "type": "Tiered"
+    },
+    "245": {
+     "capacity": 68,
+     "type": "Tiered"
+    }
+   }
+  }
+ }
+}

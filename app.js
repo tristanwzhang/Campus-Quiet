@@ -2363,8 +2363,9 @@ const BUSY_BADGE = { class: 'In use', exam: 'In use', event: 'Booked', private: 
  */
 function classroomsLockedWhy(building, when) {
   const h = CAMPUS_CONTENT.classroomHours;
-  if (!h) return null;
   const { date, day, time } = when ?? campusNow();
+  // No published classroom hours (Illinois, Ohio State): all we can say is the building itself is shut.
+  if (!h) return hoursStatus(building, date, time).state === 'closed' ? 'This building is closed right now.' : null;
   if (!h.weekdays.includes(day) || time < h.from || time >= h.to) {
     return `General-purpose classrooms are open ${h.label}.`;
   }
@@ -2380,7 +2381,7 @@ function roomsFreeIn(building, when) {
   if (classroomsLockedWhy(building, when)) return null;
   const { date, day, time } = when ?? campusNow();
   const rooms = Object.entries(entry.rooms ?? {});
-  const states = rooms.map(([fid, r]) => roomFreeFor(r, day, time, CAMPUS_CONTENT.classroomBookings ? { fid, date } : null));
+  const states = rooms.map(([fid, r]) => roomFreeFor(r, day, time, { fid, date }));
   // Every room unknown (finals day, booking data not here) is no count, not "0 free".
   if (states.every(f => f === undefined)) return null;
   return { free: states.filter(f => f !== null && f !== undefined).length, total: rooms.length };
@@ -2749,14 +2750,14 @@ function renderBrowseRooms(body, title, sub, back, seatWheels = true) {
 
   const live = !!CAMPUS_CONTENT.classroomBookings;
   const rooms = Object.entries(entry?.rooms ?? {})
-    .map(([fid, r]) => ({ fid, cap: r.capacity, ...roomNow(r, day, time, live ? { fid, date } : null) }))
+    .map(([fid, r]) => ({ fid, cap: r.capacity, ...roomNow(r, day, time, { fid, date }) }))
     .sort((a, b) => (b.free ?? -1) - (a.free ?? -1));
   const locked = classroomsLockedWhy(n, browseWhen());
   const unknown = rooms.length > 0 && rooms.every(r => r.free === undefined);
   const freeCount = locked ? 0 : rooms.filter(r => r.free !== null && r.free !== undefined).length;
   sub.textContent = !rooms.length ? (entry?.note || 'No classroom schedule for this building')
     : locked ? locked
-    : unknown ? 'No booking data for this day yet'
+    : unknown ? (live ? 'No booking data for this day yet' : 'No classes meet today, so there is no schedule to read')
     : `${freeCount} of ${rooms.length} with ${live ? 'nothing booked' : 'no class scheduled'}`;
 
   let html = rooms.map(r => {
@@ -2764,7 +2765,7 @@ function renderBrowseRooms(body, title, sub, back, seatWheels = true) {
     const seats = r.cap ? ` · seats ${r.cap}` : '';
     // Locked outranks everything: a room with nothing in it behind a locked door is not free.
     const note = locked ? `Not open now${seats}`
-      : r.free === undefined ? `No booking data${seats}`
+      : r.free === undefined ? `${live ? 'No booking data' : 'No classes today'}${seats}`
       : r.free === null ? `${BUSY_TEXT[r.kind] ?? 'In use'}${seats}`
       : `${live ? 'Nothing booked for' : 'No class for'} ${shortFor(r.free)}${seats}`;
     const shut = locked || r.free === null || r.free === undefined;
@@ -2782,7 +2783,7 @@ function renderBrowseRooms(body, title, sub, back, seatWheels = true) {
   } else if (CAMPUS_CONTENT.classroomHours) {
     html += '<div class="browse-foot">General-purpose classrooms only, from the registrar\'s class schedule. '
           + 'Free means no class is scheduled; an event can still be booked in one.</div>';
-  } else if (document.documentElement.dataset.campus === 'osu') html += '<div class="browse-foot">General assignment classrooms only (the ones the Registrar schedules centrally), '
+  } else if (['osu', 'uiuc'].includes(CAMPUS.id)) html += '<div class="browse-foot">General assignment classrooms only (the ones the Registrar schedules centrally), '
              + 'from the class schedule. A room with no class may still be locked, or booked for an event.</div>';
   else html += '<div class="browse-foot">From the registrar\'s class schedule. A room with no class '
              + 'may still be locked — this says nobody is timetabled in it.</div>';
