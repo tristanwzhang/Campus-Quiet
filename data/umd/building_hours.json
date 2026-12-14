@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-10T17:16:54+00:00",
+ "built_at": "2026-12-14T01:08:34+00:00",
  "campus": "Maryland \u2014 College Park",
  "term": "2026/fall",
  "campusClosedDates": [
@@ -31,48 +31,6 @@
    "sourceUrl": "https://www.lib.umd.edu/visit/hours",
    "code": "MCK",
    "dates": {
-    "2026-12-06": [
-     [
-      11.0,
-      24.0
-     ]
-    ],
-    "2026-12-07": [
-     [
-      0.0,
-      24.0
-     ]
-    ],
-    "2026-12-08": [
-     [
-      0.0,
-      24.0
-     ]
-    ],
-    "2026-12-09": [
-     [
-      0.0,
-      24.0
-     ]
-    ],
-    "2026-12-10": [
-     [
-      0.0,
-      24.0
-     ]
-    ],
-    "2026-12-11": [
-     [
-      0.0,
-      24.0
-     ]
-    ],
-    "2026-12-12": [
-     [
-      0.0,
-      24.0
-     ]
-    ],
     "2026-12-13": [
      [
       0.0,
@@ -360,11 +318,53 @@
       11.0,
       20.0
      ]
+    ],
+    "2027-02-14": [
+     [
+      11.0,
+      24.0
+     ]
+    ],
+    "2027-02-15": [
+     [
+      0.0,
+      24.0
+     ]
+    ],
+    "2027-02-16": [
+     [
+      0.0,
+      24.0
+     ]
+    ],
+    "2027-02-17": [
+     [
+      0.0,
+      24.0
+     ]
+    ],
+    "2027-02-18": [
+     [
+      0.0,
+      24.0
+     ]
+    ],
+    "2027-02-19": [
+     [
+      0.0,
+      20.0
+     ]
+    ],
+    "2027-02-20": [
+     [
+      11.0,
+      20.0
+     ]
     ]
    },
    "valid": [
-    "2026-12-06",
-    "2027-02-13"
+    "2026-12-13",
+    "2027-02-20"
    ]
   },
   "Undergraduate Library": {
@@ -372,43 +372,6 @@
    "sourceUrl": "https://www.lib.umd.edu/visit/hours",
    "code": "HBK",
    "dates": {
-    "2026-12-06": [],
-    "2026-12-07": [
-     [
-      7.0,
-      22.0
-     ]
-    ],
-    "2026-12-08": [
-     [
-      7.0,
-      22.0
-     ]
-    ],
-    "2026-12-09": [
-     [
-      7.0,
-      22.0
-     ]
-    ],
-    "2026-12-10": [
-     [
-      7.0,
-      22.0
-     ]
-    ],
-    "2026-12-11": [
-     [
-      7.0,
-      24.0
-     ]
-    ],
-    "2026-12-12": [
-     [
-      0.0,
-      24.0
-     ]
-    ],
     "2026-12-13": [
      [
       0.0,
@@ -666,11 +629,43 @@
       22.0
      ]
     ],
-    "2027-02-13": []
+    "2027-02-13": [],
+    "2027-02-14": [],
+    "2027-02-15": [
+     [
+      7.0,
+      22.0
+     ]
+    ],
+    "2027-02-16": [
+     [
+      7.0,
+      22.0
+     ]
+    ],
+    "2027-02-17": [
+     [
+      7.0,
+      22.0
+     ]
+    ],
+    "2027-02-18": [
+     [
+      7.0,
+      22.0
+     ]
+    ],
+    "2027-02-19": [
+     [
+      7.0,
+      22.0
+     ]
+    ],
+    "2027-02-20": []
    },
    "valid": [
-    "2026-12-06",
-    "2027-02-13"
+    "2026-12-13",
+    "2027-02-20"
    ]
   },
   "Stamp Student Union": {
@@ -3821,254 +3816,6 @@
    ],
    "noExtension": true
   },
-  "XFINITY Center": {
-   "source": "Maryland Athletics schedule",
-   "sourceUrl": "https://umterps.com/sports/football/schedule",
-   "eventVenue": true,
-   "weekly": {
-    "monday": [],
-    "tuesday": [],
-    "wednesday": [],
-    "thursday": [],
-    "friday": [],
-    "saturday": [],
-    "sunday": []
-   },
-   "dates": {
-    "2026-11-11": [
-     [
-      19.0,
-      21.0
-     ]
-    ],
-    "2026-11-15": [
-     [
-      13.0,
-      15.0
-     ]
-    ],
-    "2026-11-18": [
-     [
-      18.0,
-      20.0
-     ]
-    ],
-    "2026-11-21": [
-     [
-      12.0,
-      14.0
-     ]
-    ],
-    "2026-11-22": [
-     [
-      13.0,
-      20.0
-     ]
-    ],
-    "2026-11-24": [
-     [
-      19.0,
-      21.0
-     ]
-    ],
-    "2026-12-01": [
-     [
-      18.5,
-      20.5
-     ]
-    ],
-    "2026-12-03": [
-     [
-      19.0,
-      22.0
-     ]
-    ],
-    "2026-12-07": [
-     [
-      19.0,
-      21.0
-     ]
-    ],
-    "2026-12-11": [
-     [
-      19.0,
-      21.0
-     ]
-    ],
-    "2026-12-12": [
-     [
-      13.0,
-      16.0
-     ]
-    ],
-    "2026-12-13": [
-     [
-      12.0,
-      14.0
-     ]
-    ],
-    "2026-12-18": [
-     [
-      11.0,
-      13.0
-     ]
-    ],
-    "2026-12-30": [
-     [
-      16.0,
-      18.0
-     ]
-    ],
-    "2027-01-08": [
-     [
-      20.0,
-      22.0
-     ]
-    ],
-    "2027-01-10": [
-     [
-      13.0,
-      16.0
-     ]
-    ],
-    "2027-01-15": [
-     [
-      19.0,
-      22.0
-     ]
-    ],
-    "2027-01-17": [
-     [
-      16.0,
-      19.0
-     ]
-    ],
-    "2027-01-21": [
-     [
-      19.0,
-      21.0
-     ]
-    ],
-    "2027-01-22": [
-     [
-      19.5,
-      22.5
-     ]
-    ],
-    "2027-01-24": [
-     [
-      12.0,
-      14.0
-     ]
-    ],
-    "2027-01-31": [
-     [
-      16.0,
-      19.0
-     ]
-    ],
-    "2027-02-01": [
-     [
-      19.0,
-      21.0
-     ]
-    ],
-    "2027-02-06": [
-     [
-      18.0,
-      21.0
-     ]
-    ],
-    "2027-02-07": [
-     [
-      13.0,
-      16.0
-     ]
-    ],
-    "2027-02-12": [
-     [
-      19.5,
-      22.5
-     ]
-    ],
-    "2027-02-14": [
-     [
-      12.0,
-      14.0
-     ]
-    ],
-    "2027-02-17": [
-     [
-      19.0,
-      21.0
-     ]
-    ],
-    "2027-02-28": [
-     [
-      12.0,
-      14.0
-     ]
-    ],
-    "2027-03-14": [
-     [
-      13.0,
-      16.0
-     ]
-    ],
-    "2026-11-08": [
-     [
-      13.0,
-      15.0
-     ]
-    ],
-    "2026-10-24": [
-     [
-      18.0,
-      21.0
-     ]
-    ]
-   },
-   "events": {
-    "2026-11-11": "Maryland Volleyball vs Penn State - Military Appreciation Night \u00b7 7pm",
-    "2026-11-15": "Maryland Women's Basketball vs Columbia \u00b7 1pm",
-    "2026-11-18": "Maryland Women's Basketball vs Coppin State \u00b7 6pm",
-    "2026-11-21": "Maryland Women's Basketball vs Morgan State \u00b7 12pm",
-    "2026-11-22": "Maryland Wrestling vs Morgan State \u00b7 1pm ; Maryland Wrestling vs Virginia \u00b7 3pm ; Maryland Wrestling vs Ohio \u00b7 5pm",
-    "2026-11-24": "Maryland Women's Basketball vs Monmouth \u00b7 7pm",
-    "2026-12-01": "Maryland Women's Basketball vs Ball State \u00b7 6:30pm",
-    "2026-12-03": "Maryland Wrestling vs American \u00b7 7pm",
-    "2026-12-07": "Maryland Women's Basketball vs Lehigh \u00b7 7pm",
-    "2026-12-11": "Maryland Women's Basketball vs Michigan \u00b7 7pm",
-    "2026-12-12": "Maryland Gymnastics vs Red vs. Black \u00b7 1pm",
-    "2026-12-13": "Maryland Women's Basketball vs Mount St. Mary's \u00b7 12pm",
-    "2026-12-18": "Maryland Women's Basketball vs UMBC \u00b7 11am",
-    "2026-12-30": "Maryland Women's Basketball vs Minnesota \u00b7 4pm",
-    "2027-01-08": "Maryland Women's Basketball vs USC \u00b7 8pm",
-    "2027-01-10": "Maryland Gymnastics vs Temple University \u00b7 1pm ; Maryland Gymnastics vs LIU \u00b7 1pm ; Maryland Gymnastics vs Centenary College (Louisiana) \u00b7 1pm",
-    "2027-01-15": "Maryland Wrestling vs Michigan State \u00b7 7pm",
-    "2027-01-17": "Maryland Gymnastics vs University of Michigan \u00b7 4pm",
-    "2027-01-21": "Maryland Women's Basketball vs Ohio State \u00b7 7pm",
-    "2027-01-22": "Maryland Wrestling vs #3 Nebraska \u00b7 7:30pm",
-    "2027-01-24": "Maryland Women's Basketball vs UCLA \u00b7 12pm",
-    "2027-01-31": "Maryland Gymnastics vs Penn State University \u00b7 4pm",
-    "2027-02-01": "Maryland Women's Basketball vs Michigan State \u00b7 7pm",
-    "2027-02-06": "Maryland Gymnastics vs University of Iowa \u00b7 6pm",
-    "2027-02-07": "Maryland Wrestling vs Northwestern \u00b7 1pm",
-    "2027-02-12": "Maryland Wrestling vs #14 Rutgers \u00b7 7:30pm",
-    "2027-02-14": "Maryland Women's Basketball vs Nebraska \u00b7 12pm",
-    "2027-02-17": "Maryland Women's Basketball vs Illinois \u00b7 7pm",
-    "2027-02-28": "Maryland Women's Basketball vs Rutgers \u00b7 12pm",
-    "2027-03-14": "Maryland Gymnastics vs Towson University \u00b7 1pm ; Maryland Gymnastics vs George Washington University \u00b7 1pm ; Maryland Gymnastics vs Bowling Green \u00b7 1pm",
-    "2026-11-08": "Maryland Women's Basketball vs George Mason \u00b7 1pm",
-    "2026-10-24": "Maryland Wrestling vs Red vs Black Scrimmage \u00b7 6pm"
-   },
-   "unknownDuring": [],
-   "valid": [
-    "2026-08-31",
-    "2027-03-14"
-   ],
-   "noExtension": true
-  },
   "Field Hockey & Lacrosse Complex": {
    "source": "Maryland Athletics schedule",
    "sourceUrl": "https://umterps.com/sports/football/schedule",
@@ -4261,6 +4008,247 @@
    "valid": [
     "2026-08-31",
     "2026-11-28"
+   ],
+   "noExtension": true
+  },
+  "XFINITY Center": {
+   "source": "Maryland Athletics schedule",
+   "sourceUrl": "https://umterps.com/sports/football/schedule",
+   "eventVenue": true,
+   "weekly": {
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [],
+    "thursday": [],
+    "friday": [],
+    "saturday": [],
+    "sunday": []
+   },
+   "dates": {
+    "2026-11-15": [
+     [
+      13.0,
+      15.0
+     ]
+    ],
+    "2026-11-18": [
+     [
+      18.0,
+      20.0
+     ]
+    ],
+    "2026-11-21": [
+     [
+      12.0,
+      14.0
+     ]
+    ],
+    "2026-11-22": [
+     [
+      13.0,
+      20.0
+     ]
+    ],
+    "2026-11-24": [
+     [
+      19.0,
+      21.0
+     ]
+    ],
+    "2026-12-01": [
+     [
+      18.5,
+      20.5
+     ]
+    ],
+    "2026-12-03": [
+     [
+      19.0,
+      22.0
+     ]
+    ],
+    "2026-12-07": [
+     [
+      19.0,
+      21.0
+     ]
+    ],
+    "2026-12-11": [
+     [
+      19.0,
+      21.0
+     ]
+    ],
+    "2026-12-12": [
+     [
+      13.0,
+      16.0
+     ]
+    ],
+    "2026-12-13": [
+     [
+      12.0,
+      14.0
+     ]
+    ],
+    "2026-12-18": [
+     [
+      11.0,
+      13.0
+     ]
+    ],
+    "2026-12-30": [
+     [
+      16.0,
+      18.0
+     ]
+    ],
+    "2027-01-08": [
+     [
+      20.0,
+      22.0
+     ]
+    ],
+    "2027-01-10": [
+     [
+      13.0,
+      16.0
+     ]
+    ],
+    "2027-01-15": [
+     [
+      19.0,
+      22.0
+     ]
+    ],
+    "2027-01-17": [
+     [
+      16.0,
+      19.0
+     ]
+    ],
+    "2027-01-21": [
+     [
+      19.0,
+      21.0
+     ]
+    ],
+    "2027-01-22": [
+     [
+      19.5,
+      22.5
+     ]
+    ],
+    "2027-01-24": [
+     [
+      12.0,
+      14.0
+     ]
+    ],
+    "2027-01-31": [
+     [
+      16.0,
+      19.0
+     ]
+    ],
+    "2027-02-01": [
+     [
+      19.0,
+      21.0
+     ]
+    ],
+    "2027-02-06": [
+     [
+      18.0,
+      21.0
+     ]
+    ],
+    "2027-02-07": [
+     [
+      13.0,
+      16.0
+     ]
+    ],
+    "2027-02-12": [
+     [
+      19.5,
+      22.5
+     ]
+    ],
+    "2027-02-14": [
+     [
+      12.0,
+      14.0
+     ]
+    ],
+    "2027-02-17": [
+     [
+      19.0,
+      21.0
+     ]
+    ],
+    "2027-02-28": [
+     [
+      12.0,
+      14.0
+     ]
+    ],
+    "2027-03-14": [
+     [
+      13.0,
+      16.0
+     ]
+    ],
+    "2026-11-08": [
+     [
+      13.0,
+      15.0
+     ]
+    ],
+    "2026-10-24": [
+     [
+      18.0,
+      21.0
+     ]
+    ]
+   },
+   "events": {
+    "2026-11-15": "Maryland Women's Basketball vs Columbia \u00b7 1pm",
+    "2026-11-18": "Maryland Women's Basketball vs Coppin State \u00b7 6pm",
+    "2026-11-21": "Maryland Women's Basketball vs Morgan State \u00b7 12pm",
+    "2026-11-22": "Maryland Wrestling vs Morgan State \u00b7 1pm ; Maryland Wrestling vs Virginia \u00b7 3pm ; Maryland Wrestling vs Ohio \u00b7 5pm",
+    "2026-11-24": "Maryland Women's Basketball vs Monmouth \u00b7 7pm",
+    "2026-12-01": "Maryland Women's Basketball vs Ball State \u00b7 6:30pm",
+    "2026-12-03": "Maryland Wrestling vs American \u00b7 7pm",
+    "2026-12-07": "Maryland Women's Basketball vs Lehigh \u00b7 7pm",
+    "2026-12-11": "Maryland Women's Basketball vs Michigan \u00b7 7pm",
+    "2026-12-12": "Maryland Gymnastics vs Red vs. Black \u00b7 1pm",
+    "2026-12-13": "Maryland Women's Basketball vs Mount St. Mary's \u00b7 12pm",
+    "2026-12-18": "Maryland Women's Basketball vs UMBC \u00b7 11am",
+    "2026-12-30": "Maryland Women's Basketball vs Minnesota \u00b7 4pm",
+    "2027-01-08": "Maryland Women's Basketball vs USC \u00b7 8pm",
+    "2027-01-10": "Maryland Gymnastics vs Temple University \u00b7 1pm ; Maryland Gymnastics vs LIU \u00b7 1pm ; Maryland Gymnastics vs Centenary College (Louisiana) \u00b7 1pm",
+    "2027-01-15": "Maryland Wrestling vs Michigan State \u00b7 7pm",
+    "2027-01-17": "Maryland Gymnastics vs University of Michigan \u00b7 4pm",
+    "2027-01-21": "Maryland Women's Basketball vs Ohio State \u00b7 7pm",
+    "2027-01-22": "Maryland Wrestling vs #3 Nebraska \u00b7 7:30pm",
+    "2027-01-24": "Maryland Women's Basketball vs UCLA \u00b7 12pm",
+    "2027-01-31": "Maryland Gymnastics vs Penn State University \u00b7 4pm",
+    "2027-02-01": "Maryland Women's Basketball vs Michigan State \u00b7 7pm",
+    "2027-02-06": "Maryland Gymnastics vs University of Iowa \u00b7 6pm",
+    "2027-02-07": "Maryland Wrestling vs Northwestern \u00b7 1pm",
+    "2027-02-12": "Maryland Wrestling vs #14 Rutgers \u00b7 7:30pm",
+    "2027-02-14": "Maryland Women's Basketball vs Nebraska \u00b7 12pm",
+    "2027-02-17": "Maryland Women's Basketball vs Illinois \u00b7 7pm",
+    "2027-02-28": "Maryland Women's Basketball vs Rutgers \u00b7 12pm",
+    "2027-03-14": "Maryland Gymnastics vs Towson University \u00b7 1pm ; Maryland Gymnastics vs George Washington University \u00b7 1pm ; Maryland Gymnastics vs Bowling Green \u00b7 1pm",
+    "2026-11-08": "Maryland Women's Basketball vs George Mason \u00b7 1pm",
+    "2026-10-24": "Maryland Wrestling vs Red vs Black Scrimmage \u00b7 6pm"
+   },
+   "unknownDuring": [],
+   "valid": [
+    "2026-08-31",
+    "2027-03-14"
    ],
    "noExtension": true
   },
