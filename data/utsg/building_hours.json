@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T01:08:38+00:00",
+ "built_at": "2026-12-15T06:49:54+00:00",
  "campus": "University of Toronto \u2014 St. George",
  "term": "2026/fall",
  "campusClosedDates": [
@@ -2282,7 +2282,7 @@
     "2026-12-17": [
      [
       9.0,
-      20.0
+      17.0
      ]
     ],
     "2026-12-18": [
@@ -8766,12 +8766,6 @@
     "label": "Bora Laskin Law Library",
     "sourceUrl": "https://library.law.utoronto.ca/",
     "dates": {
-     "2026-12-14": [
-      [
-       9,
-       17
-      ]
-     ],
      "2026-12-15": [
       [
        9,
@@ -9065,6 +9059,12 @@
        9,
        17
       ]
+     ],
+     "2027-03-08": [
+      [
+       9,
+       17
+      ]
      ]
     }
    }
@@ -9074,16 +9074,6 @@
     "label": "Howard Ferguson Dining Hall",
     "sourceUrl": "https://www.uc.utoronto.ca/students-current-students-food-howard-ferguson-dining-hall",
     "dates": {
-     "2026-12-14": [
-      [
-       7.5,
-       15
-      ],
-      [
-       16,
-       19.5
-      ]
-     ],
      "2026-12-15": [
       [
        7.5,
@@ -9851,6 +9841,16 @@
        16,
        19.5
       ]
+     ],
+     "2027-03-08": [
+      [
+       7.5,
+       15
+      ],
+      [
+       16,
+       19.5
+      ]
      ]
     }
    }
@@ -9860,12 +9860,6 @@
     "label": "Cat's Eye pub",
     "sourceUrl": "https://www.thecatseye.ca/",
     "dates": {
-     "2026-12-14": [
-      [
-       9,
-       23
-      ]
-     ],
      "2026-12-15": [
       [
        9,
@@ -10135,6 +10129,12 @@
        9,
        23
       ]
+     ],
+     "2027-03-08": [
+      [
+       9,
+       23
+      ]
      ]
     }
    }
@@ -10144,12 +10144,6 @@
     "label": "Kinesiology & Physical Education",
     "sourceUrl": "https://kpe.utoronto.ca/facility/goldring-centre-high-performance-sport",
     "dates": {
-     "2026-12-14": [
-      [
-       7,
-       23
-      ]
-     ],
      "2026-12-15": [
       [
        7,
@@ -10562,6 +10556,12 @@
       [
        9,
        19
+      ]
+     ],
+     "2027-03-08": [
+      [
+       7,
+       23
       ]
      ]
     },

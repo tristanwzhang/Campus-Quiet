@@ -218,21 +218,11 @@
     "friday": [
      [
       8.5,
-      18.0
+      17.0
      ]
     ],
-    "saturday": [
-     [
-      10.0,
-      20.0
-     ]
-    ],
-    "sunday": [
-     [
-      12.0,
-      26.0
-     ]
-    ]
+    "saturday": [],
+    "sunday": []
    }
   },
   "Activities and Recreation Center": {
@@ -332,12 +322,7 @@
   "Campus Instructional Facility": {
    "google_title": "Campus Instructional Facility (CIF)",
    "weekly": {
-    "monday": [
-     [
-      7.0,
-      24.0
-     ]
-    ],
+    "monday": [],
     "tuesday": [
      [
       7.0,
@@ -353,29 +338,14 @@
     "thursday": [
      [
       7.0,
-      24.0
-     ]
-    ],
-    "friday": [
-     [
-      7.0,
       22.0
      ]
     ],
-    "saturday": [
-     [
-      9.0,
-      22.0
-     ]
-    ],
-    "sunday": [
-     [
-      12.0,
-      24.0
-     ]
-    ]
+    "friday": [],
+    "saturday": [],
+    "sunday": []
    }
   }
  },
- "built_at": "2026-12-10T17:17:00+00:00"
+ "built_at": "2026-12-15T06:50:25+00:00"
 }

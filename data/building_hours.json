@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T01:08:20+00:00",
+ "built_at": "2026-12-15T06:50:30+00:00",
  "campusClosedDates": [
   "2026-09-07",
   "2026-11-26",
@@ -1641,7 +1641,7 @@
      }
     },
     {
-     "start": "2026-12-19",
+     "start": "2026-12-18",
      "end": "2027-01-03",
      "weekly": {
       "monday": [],
@@ -2975,12 +2975,7 @@
    ],
    "cardAccess": true,
    "weekly": {
-    "monday": [
-     [
-      7.0,
-      24.0
-     ]
-    ],
+    "monday": [],
     "tuesday": [
      [
       7.0,
@@ -2996,27 +2991,12 @@
     "thursday": [
      [
       7.0,
-      24.0
-     ]
-    ],
-    "friday": [
-     [
-      7.0,
       22.0
      ]
     ],
-    "saturday": [
-     [
-      9.0,
-      22.0
-     ]
-    ],
-    "sunday": [
-     [
-      12.0,
-      24.0
-     ]
-    ]
+    "friday": [],
+    "saturday": [],
+    "sunday": []
    },
    "laterSources": [
     "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Fall-2026-Final-Exam-Building-Schedule.xlsx",
@@ -4095,12 +4075,6 @@
    "source": "University Housing dining schedule",
    "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
    "dates": {
-    "2026-12-13": [
-     [
-      7.0,
-      18.0
-     ]
-    ],
     "2026-12-14": [
      [
       7.0,
@@ -6742,18 +6716,6 @@
    "source": "University Library hours",
    "sourceUrl": "https://www.library.illinois.edu/library-hours/",
    "dates": {
-    "2026-12-13": [
-     [
-      12.0,
-      26.0
-     ]
-    ],
-    "2026-12-14": [
-     [
-      8.5,
-      26.0
-     ]
-    ],
     "2026-12-15": [
      [
       8.5,
@@ -6778,7 +6740,14 @@
       17.0
      ]
     ],
-    "2026-12-19": []
+    "2026-12-19": [],
+    "2026-12-20": [],
+    "2026-12-21": [
+     [
+      8.5,
+      17.0
+     ]
+    ]
    },
    "weekly": {
     "monday": [
@@ -6808,21 +6777,11 @@
     "friday": [
      [
       8.5,
-      18.0
+      17.0
      ]
     ],
-    "saturday": [
-     [
-      10.0,
-      20.0
-     ]
-    ],
-    "sunday": [
-     [
-      12.0,
-      26.0
-     ]
-    ]
+    "saturday": [],
+    "sunday": []
    },
    "valid": [
     "2026-08-24",
@@ -7094,18 +7053,6 @@
    "source": "University Library hours",
    "sourceUrl": "https://www.library.illinois.edu/library-hours/",
    "dates": {
-    "2026-12-13": [
-     [
-      0,
-      24
-     ]
-    ],
-    "2026-12-14": [
-     [
-      0,
-      24
-     ]
-    ],
     "2026-12-15": [
      [
       0,
@@ -7130,7 +7077,14 @@
       17.0
      ]
     ],
-    "2026-12-19": []
+    "2026-12-19": [],
+    "2026-12-20": [],
+    "2026-12-21": [
+     [
+      8.0,
+      17.0
+     ]
+    ]
    },
    "weekly": {
     "monday": [
@@ -8168,16 +8122,6 @@
    "source": "University Housing dining schedule",
    "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
    "dates": {
-    "2026-12-13": [
-     [
-      9.0,
-      14.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
     "2026-12-14": [
      [
       7.0,
@@ -8320,16 +8264,6 @@
    "source": "University Housing dining schedule",
    "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
    "dates": {
-    "2026-12-13": [
-     [
-      9.0,
-      14.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
     "2026-12-14": [
      [
       7.0,
@@ -9385,16 +9319,6 @@
    "source": "University Housing dining schedule",
    "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
    "dates": {
-    "2026-12-13": [
-     [
-      10.5,
-      13.5
-     ],
-     [
-      16.5,
-      19.0
-     ]
-    ],
     "2026-12-14": [
      [
       10.5,
@@ -10245,18 +10169,6 @@
    "source": "University Library hours",
    "sourceUrl": "https://www.library.illinois.edu/library-hours/",
    "dates": {
-    "2026-12-13": [
-     [
-      13.0,
-      24.0
-     ]
-    ],
-    "2026-12-14": [
-     [
-      8.5,
-      24.0
-     ]
-    ],
     "2026-12-15": [
      [
       8.5,
@@ -10281,7 +10193,14 @@
       17.0
      ]
     ],
-    "2026-12-19": []
+    "2026-12-19": [],
+    "2026-12-20": [],
+    "2026-12-21": [
+     [
+      8.5,
+      17.0
+     ]
+    ]
    },
    "weekly": {
     "monday": [
@@ -10651,6 +10570,19 @@
         17.5
        ]
       ],
+      "saturday": [],
+      "sunday": []
+     }
+    },
+    {
+     "start": "2026-12-22",
+     "end": "2027-01-04",
+     "weekly": {
+      "monday": [],
+      "tuesday": [],
+      "wednesday": [],
+      "thursday": [],
+      "friday": [],
       "saturday": [],
       "sunday": []
      }
@@ -12771,16 +12703,6 @@
    "source": "University Housing dining schedule",
    "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
    "dates": {
-    "2026-12-13": [
-     [
-      10.5,
-      14.5
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
     "2026-12-14": [
      [
       7.0,
@@ -13925,7 +13847,7 @@
     },
     {
      "start": "2026-12-20",
-     "end": "2027-01-11",
+     "end": "2027-01-10",
      "weekly": {
       "monday": [],
       "tuesday": [],
@@ -13937,7 +13859,7 @@
      }
     },
     {
-     "start": "2027-01-12",
+     "start": "2027-01-11",
      "end": "2027-01-17",
      "weekly": {
       "monday": [
@@ -16506,6 +16428,100 @@
      }
     },
     {
+     "start": "2027-01-04",
+     "end": "2027-01-17",
+     "weekly": {
+      "monday": [
+       [
+        7.0,
+        19.0
+       ]
+      ],
+      "tuesday": [
+       [
+        7.0,
+        19.0
+       ]
+      ],
+      "wednesday": [
+       [
+        7.0,
+        19.0
+       ]
+      ],
+      "thursday": [
+       [
+        7.0,
+        19.0
+       ]
+      ],
+      "friday": [
+       [
+        7.0,
+        19.0
+       ]
+      ],
+      "saturday": [],
+      "sunday": []
+     }
+    },
+    {
+     "start": "2027-01-04",
+     "end": "2027-01-17",
+     "weekly": {
+      "monday": [
+       [
+        8.0,
+        17.0
+       ]
+      ],
+      "tuesday": [
+       [
+        8.0,
+        17.0
+       ]
+      ],
+      "wednesday": [
+       [
+        8.0,
+        17.0
+       ]
+      ],
+      "thursday": [
+       [
+        8.0,
+        17.0
+       ]
+      ],
+      "friday": [
+       [
+        8.0,
+        17.0
+       ]
+      ],
+      "saturday": [
+       [
+        8.0,
+        12.0
+       ]
+      ],
+      "sunday": []
+     }
+    },
+    {
+     "start": "2026-12-18",
+     "end": "2027-01-17",
+     "weekly": {
+      "monday": null,
+      "tuesday": null,
+      "wednesday": null,
+      "thursday": null,
+      "friday": null,
+      "saturday": null,
+      "sunday": null
+     }
+    },
+    {
      "start": "2027-03-13",
      "end": "2027-03-21",
      "weekly": {
@@ -16657,7 +16673,8 @@
    },
    "laterSources": [
     "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Fall-2026-Final-Exam-Building-Schedule.xlsx",
-    "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Spring-2027-Building-Hours.xlsx"
+    "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Spring-2027-Building-Hours.xlsx",
+    "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Winter-Break-Building-Schedule-2026-27.xlsx"
    ],
    "dates": {
     "2026-12-24": [
