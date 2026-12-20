@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T06:50:30+00:00",
+ "built_at": "2026-12-20T15:19:53+00:00",
  "campusClosedDates": [
   "2026-09-07",
   "2026-11-26",
@@ -4071,36 +4071,6 @@
    ],
    "extendedThrough": "2026-12-17"
   },
-  "Corner Caf\u00e9": {
-   "source": "University Housing dining schedule",
-   "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
-   "dates": {
-    "2026-12-14": [
-     [
-      7.0,
-      18.0
-     ]
-    ],
-    "2026-12-15": [
-     [
-      7.0,
-      18.0
-     ]
-    ],
-    "2026-12-16": [
-     [
-      7.0,
-      18.0
-     ]
-    ],
-    "2026-12-17": [
-     [
-      7.0,
-      18.0
-     ]
-    ]
-   }
-  },
   "Davenport Hall": {
    "source": "Campus building hours spreadsheet",
    "sourceUrl": "https://financeadmin.illinois.edu/wp-content/uploads/2026/11/Fall-2026-Building-Schedule.xlsx",
@@ -6716,38 +6686,28 @@
    "source": "University Library hours",
    "sourceUrl": "https://www.library.illinois.edu/library-hours/",
    "dates": {
-    "2026-12-15": [
-     [
-      8.5,
-      26.0
-     ]
-    ],
-    "2026-12-16": [
-     [
-      8.5,
-      26.0
-     ]
-    ],
-    "2026-12-17": [
-     [
-      8.5,
-      26.0
-     ]
-    ],
-    "2026-12-18": [
-     [
-      8.5,
-      17.0
-     ]
-    ],
-    "2026-12-19": [],
     "2026-12-20": [],
     "2026-12-21": [
      [
       8.5,
       17.0
      ]
-    ]
+    ],
+    "2026-12-22": [
+     [
+      8.5,
+      17.0
+     ]
+    ],
+    "2026-12-23": [
+     [
+      8.5,
+      17.0
+     ]
+    ],
+    "2026-12-24": [],
+    "2026-12-25": [],
+    "2026-12-26": []
    },
    "weekly": {
     "monday": [
@@ -7053,38 +7013,28 @@
    "source": "University Library hours",
    "sourceUrl": "https://www.library.illinois.edu/library-hours/",
    "dates": {
-    "2026-12-15": [
-     [
-      0,
-      24
-     ]
-    ],
-    "2026-12-16": [
-     [
-      0,
-      24
-     ]
-    ],
-    "2026-12-17": [
-     [
-      0,
-      24
-     ]
-    ],
-    "2026-12-18": [
-     [
-      0.0,
-      17.0
-     ]
-    ],
-    "2026-12-19": [],
     "2026-12-20": [],
     "2026-12-21": [
      [
       8.0,
       17.0
      ]
-    ]
+    ],
+    "2026-12-22": [
+     [
+      8.0,
+      17.0
+     ]
+    ],
+    "2026-12-23": [
+     [
+      8.0,
+      17.0
+     ]
+    ],
+    "2026-12-24": [],
+    "2026-12-25": [],
+    "2026-12-26": []
    },
    "weekly": {
     "monday": [
@@ -8118,78 +8068,6 @@
    ],
    "extendedThrough": "2026-12-17"
   },
-  "ISR Dining Center": {
-   "source": "University Housing dining schedule",
-   "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
-   "dates": {
-    "2026-12-14": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-15": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-16": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-17": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-18": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.0
-     ]
-    ]
-   }
-  },
   "Ice Arena": {
    "source": "Google Maps listing",
    "valid": [
@@ -8259,78 +8137,6 @@
     ]
    ],
    "extendedThrough": "2026-12-17"
-  },
-  "Ikenberry Dining Hall": {
-   "source": "University Housing dining schedule",
-   "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
-   "dates": {
-    "2026-12-14": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      15.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-15": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      15.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-16": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      15.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-17": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      15.0
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-18": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      15.0
-     ]
-    ]
-   }
   },
   "Illini Union": {
    "source": "Campus building hours spreadsheet",
@@ -9315,58 +9121,6 @@
    ],
    "extendedThrough": "2026-12-17"
   },
-  "Lincoln/Allen Dining Hall": {
-   "source": "University Housing dining schedule",
-   "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
-   "dates": {
-    "2026-12-14": [
-     [
-      10.5,
-      15.0
-     ],
-     [
-      16.5,
-      19.0
-     ]
-    ],
-    "2026-12-15": [
-     [
-      10.5,
-      15.0
-     ],
-     [
-      16.5,
-      19.0
-     ]
-    ],
-    "2026-12-16": [
-     [
-      10.5,
-      15.0
-     ],
-     [
-      16.5,
-      19.0
-     ]
-    ],
-    "2026-12-17": [
-     [
-      10.5,
-      15.0
-     ],
-     [
-      16.5,
-      19.0
-     ]
-    ],
-    "2026-12-18": [
-     [
-      10.5,
-      15.0
-     ]
-    ]
-   }
-  },
   "Literatures, Cultures & Linguistics Building": {
    "source": "Campus building hours spreadsheet",
    "sourceUrl": "https://financeadmin.illinois.edu/wp-content/uploads/2026/11/Fall-2026-Building-Schedule.xlsx",
@@ -10169,38 +9923,28 @@
    "source": "University Library hours",
    "sourceUrl": "https://www.library.illinois.edu/library-hours/",
    "dates": {
-    "2026-12-15": [
-     [
-      8.5,
-      24.0
-     ]
-    ],
-    "2026-12-16": [
-     [
-      8.5,
-      24.0
-     ]
-    ],
-    "2026-12-17": [
-     [
-      8.5,
-      24.0
-     ]
-    ],
-    "2026-12-18": [
-     [
-      8.5,
-      17.0
-     ]
-    ],
-    "2026-12-19": [],
     "2026-12-20": [],
     "2026-12-21": [
      [
       8.5,
       17.0
      ]
-    ]
+    ],
+    "2026-12-22": [
+     [
+      8.5,
+      17.0
+     ]
+    ],
+    "2026-12-23": [
+     [
+      8.5,
+      17.0
+     ]
+    ],
+    "2026-12-24": [],
+    "2026-12-25": [],
+    "2026-12-26": []
    },
    "weekly": {
     "monday": [
@@ -12698,78 +12442,6 @@
     "https://financeadmin.illinois.edu/wp-content/uploads/2026/12/Fall-2026-Final-Exam-Building-Schedule.xlsx"
    ],
    "extendedThrough": "2026-12-17"
-  },
-  "PAR Dining Hall": {
-   "source": "University Housing dining schedule",
-   "sourceUrl": "https://web.housing.illinois.edu/diningmenus",
-   "dates": {
-    "2026-12-14": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.5
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-15": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.5
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-16": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.5
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-17": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.5
-     ],
-     [
-      16.5,
-      20.0
-     ]
-    ],
-    "2026-12-18": [
-     [
-      7.0,
-      10.0
-     ],
-     [
-      10.5,
-      14.5
-     ]
-    ]
-   }
   },
   "Psychology Building": {
    "source": "Campus building hours spreadsheet",
