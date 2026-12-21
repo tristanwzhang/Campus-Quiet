@@ -21,30 +21,10 @@
       18.0
      ]
     ],
-    "thursday": [
-     [
-      8.0,
-      18.0
-     ]
-    ],
-    "friday": [
-     [
-      8.0,
-      18.0
-     ]
-    ],
-    "saturday": [
-     [
-      11.0,
-      16.0
-     ]
-    ],
-    "sunday": [
-     [
-      11.0,
-      16.0
-     ]
-    ]
+    "thursday": [],
+    "friday": [],
+    "saturday": [],
+    "sunday": []
    }
   },
   "Illini Union": {
@@ -146,46 +126,26 @@
    "weekly": {
     "monday": [
      [
-      0,
-      24
+      8.0,
+      17.0
      ]
     ],
     "tuesday": [
      [
-      0,
-      24
+      8.0,
+      17.0
      ]
     ],
     "wednesday": [
      [
-      0,
-      24
+      8.0,
+      17.0
      ]
     ],
-    "thursday": [
-     [
-      0,
-      24
-     ]
-    ],
-    "friday": [
-     [
-      0,
-      24
-     ]
-    ],
-    "saturday": [
-     [
-      10.0,
-      24.0
-     ]
-    ],
-    "sunday": [
-     [
-      10.0,
-      24.0
-     ]
-    ]
+    "thursday": [],
+    "friday": [],
+    "saturday": [],
+    "sunday": []
    }
   },
   "Funk Library": {
@@ -194,33 +154,23 @@
     "monday": [
      [
       8.5,
-      26.0
+      17.0
      ]
     ],
     "tuesday": [
      [
       8.5,
-      26.0
+      17.0
      ]
     ],
     "wednesday": [
      [
       8.5,
-      26.0
-     ]
-    ],
-    "thursday": [
-     [
-      8.5,
-      26.0
-     ]
-    ],
-    "friday": [
-     [
-      8.5,
       17.0
      ]
     ],
+    "thursday": [],
+    "friday": [],
     "saturday": [],
     "sunday": []
    }
@@ -228,48 +178,13 @@
   "Activities and Recreation Center": {
    "google_title": "Activities and Recreation Center",
    "weekly": {
-    "monday": [
-     [
-      6.0,
-      23.0
-     ]
-    ],
-    "tuesday": [
-     [
-      6.0,
-      23.0
-     ]
-    ],
-    "wednesday": [
-     [
-      6.0,
-      23.0
-     ]
-    ],
-    "thursday": [
-     [
-      6.0,
-      23.0
-     ]
-    ],
-    "friday": [
-     [
-      6.0,
-      22.0
-     ]
-    ],
-    "saturday": [
-     [
-      9.0,
-      22.0
-     ]
-    ],
-    "sunday": [
-     [
-      9.0,
-      22.0
-     ]
-    ]
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [],
+    "thursday": [],
+    "friday": [],
+    "saturday": [],
+    "sunday": []
    }
   },
   "Campus Recreation Center East": {
@@ -277,44 +192,34 @@
    "weekly": {
     "monday": [
      [
-      7.0,
-      23.0
+      11.0,
+      18.0
      ]
     ],
     "tuesday": [
      [
-      7.0,
-      23.0
+      11.0,
+      18.0
      ]
     ],
     "wednesday": [
      [
-      7.0,
-      23.0
+      11.0,
+      18.0
      ]
     ],
-    "thursday": [
-     [
-      7.0,
-      23.0
-     ]
-    ],
-    "friday": [
-     [
-      7.0,
-      21.0
-     ]
-    ],
+    "thursday": [],
+    "friday": [],
     "saturday": [
      [
       11.0,
-      18.0
+      15.0
      ]
     ],
     "sunday": [
      [
       11.0,
-      18.0
+      15.0
      ]
     ]
    }
@@ -323,29 +228,14 @@
    "google_title": "Campus Instructional Facility (CIF)",
    "weekly": {
     "monday": [],
-    "tuesday": [
-     [
-      7.0,
-      24.0
-     ]
-    ],
-    "wednesday": [
-     [
-      7.0,
-      24.0
-     ]
-    ],
-    "thursday": [
-     [
-      7.0,
-      22.0
-     ]
-    ],
+    "tuesday": [],
+    "wednesday": [],
+    "thursday": [],
     "friday": [],
     "saturday": [],
     "sunday": []
    }
   }
  },
- "built_at": "2026-12-15T06:50:25+00:00"
+ "built_at": "2026-12-21T19:14:00+00:00"
 }
