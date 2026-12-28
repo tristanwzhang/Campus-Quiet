@@ -3,24 +3,9 @@
   "Illini Union Bookstore": {
    "google_title": "Illini Union Bookstore",
    "weekly": {
-    "monday": [
-     [
-      8.0,
-      18.0
-     ]
-    ],
-    "tuesday": [
-     [
-      8.0,
-      18.0
-     ]
-    ],
-    "wednesday": [
-     [
-      8.0,
-      18.0
-     ]
-    ],
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [],
     "thursday": [],
     "friday": [],
     "saturday": [],
@@ -124,24 +109,9 @@
   "Grainger Engineering Library": {
    "google_title": "Grainger Engineering Library Information Center",
    "weekly": {
-    "monday": [
-     [
-      8.0,
-      17.0
-     ]
-    ],
-    "tuesday": [
-     [
-      8.0,
-      17.0
-     ]
-    ],
-    "wednesday": [
-     [
-      8.0,
-      17.0
-     ]
-    ],
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [],
     "thursday": [],
     "friday": [],
     "saturday": [],
@@ -151,24 +121,9 @@
   "Funk Library": {
    "google_title": "Funk Agricultural, Consumer, and Environmental Sciences Library (Funk ACES)",
    "weekly": {
-    "monday": [
-     [
-      8.5,
-      17.0
-     ]
-    ],
-    "tuesday": [
-     [
-      8.5,
-      17.0
-     ]
-    ],
-    "wednesday": [
-     [
-      8.5,
-      17.0
-     ]
-    ],
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [],
     "thursday": [],
     "friday": [],
     "saturday": [],
@@ -237,5 +192,5 @@
    }
   }
  },
- "built_at": "2026-12-21T19:14:00+00:00"
+ "built_at": "2026-12-28T20:12:37+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T16:22:57+00:00",
+ "built_at": "2026-12-28T20:12:25+00:00",
  "campus": "University of Toronto \u2014 St. George",
  "term": "2026/fall",
  "campusClosedDates": [
@@ -9299,12 +9299,6 @@
     "label": "Howard Ferguson Dining Hall",
     "sourceUrl": "https://www.uc.utoronto.ca/students-current-students-food-howard-ferguson-dining-hall",
     "dates": {
-     "2026-12-27": [
-      [
-       9,
-       19.5
-      ]
-     ],
      "2026-12-28": [
       [
        9,
@@ -10088,6 +10082,16 @@
        16,
        19.5
       ]
+     ],
+     "2027-03-21": [
+      [
+       9,
+       15
+      ],
+      [
+       16,
+       19.5
+      ]
      ]
     }
    }
@@ -10826,6 +10830,12 @@
       ]
      ],
      "2027-03-20": [
+      [
+       9,
+       19
+      ]
+     ],
+     "2027-03-21": [
       [
        9,
        19
